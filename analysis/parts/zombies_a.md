@@ -71,6 +71,11 @@ per zombie type; below is every behavioural change.
 - **TRAFFIC_CONE** (`79DB17` / `79E66A` / `79DC24`):
   - If `mFollowerZombieID[0] == 4`: attack rect (20,0,50,115), phase `PHASE_NEWSPAPER_READING`,
     newspaper shield 200, `mVariant=false`, `AttachShield()`, body health 1500.
+    **Restored-source fix (`--EAGRACE_1.9.7-FIX`)**: the original binary kept the plain
+    `REANIM_ZOMBIE` body + `anim_cone`, which has no `Zombie_paper_paper` / `Zombie_paper_hands`
+    tracks (`AttachShield` is a no-op) and no `anim_gasp` / `anim_walk_nopaper` animations, so
+    the newspaper model was missing (and after paper loss the head disappeared). The source now
+    replaces the body reanim with `REANIM_ZOMBIE_NEWSPAPER`, hides hair and clears the cone helm.
   - Else: `Rand(5)` if `EagraceVariantUsesFiveRolls()` else `Rand(3)`. Roll 0: `mRelatedZombieID=9`,
     hide hair/head2, `anim_walk2`, attach `REANIM_ZOMBIE_FOOTBALL` head on `anim_head1` with
     (43,-5,0.2,-1,1), phase 101, variant false. Other rolls normal cone.

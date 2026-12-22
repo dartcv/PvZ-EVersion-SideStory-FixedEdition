@@ -399,15 +399,19 @@ void Zombie::ZombieInitialize(int theRow, ZombieType theType, bool theVariant, Z
 
     case ZombieType::ZOMBIE_TRAFFIC_CONE:  //0x52280B  //--EAGRACE_1.9.7: hook 0x79DB17
     {
-        LoadPlainZombieReanim();
-        ReanimShowPrefix("anim_cone", RENDER_GROUP_NORMAL);
-        ReanimShowPrefix("anim_hair", RENDER_GROUP_HIDDEN);
-        mHelmType = HelmType::HELMTYPE_TRAFFIC_CONE;
-        mHelmHealth = 370;
-
         if (mFollowerZombieID[0] == 4)
         {
             //--EAGRACE_1.9.7: cone carrying a newspaper shield (0x79E66A)
+            //--EAGRACE_1.9.7-FIX: the original mod switched the cone's stats to the
+            // newspaper zombie (PHASE_NEWSPAPER_READING / SHIELDTYPE_NEWSPAPER /
+            // newspaper drop) but left the plain REANIM_ZOMBIE body, which has no
+            // Zombie_paper_paper / Zombie_paper_hands tracks and no newspaper
+            // animations (anim_walk_nopaper, anim_gasp) - so no newspaper model was
+            // drawn and the zombie went headless after the newspaper was knocked off.
+            // Swap the body reanimation to REANIM_ZOMBIE_NEWSPAPER so the variant
+            // renders and animates as a proper newspaper zombie.
+            mApp->RemoveReanimation(mBodyReanimID);
+            LoadReanim(ReanimationType::REANIM_ZOMBIE_NEWSPAPER);
             mZombieAttackRect = Rect(20, 0, 50, 115);
             mZombiePhase = ZombiePhase::PHASE_NEWSPAPER_READING;
             mShieldType = ShieldType::SHIELDTYPE_NEWSPAPER;
@@ -415,8 +419,18 @@ void Zombie::ZombieInitialize(int theRow, ZombieType theType, bool theVariant, Z
             mVariant = false;
             AttachShield();
             mBodyHealth = 1500;
+            ReanimShowPrefix("anim_hair", RENDER_GROUP_HIDDEN);
+            mHelmType = HelmType::HELMTYPE_NONE;
+            mHelmHealth = 0;
+            break;
         }
-        else
+
+        LoadPlainZombieReanim();
+        ReanimShowPrefix("anim_cone", RENDER_GROUP_NORMAL);
+        ReanimShowPrefix("anim_hair", RENDER_GROUP_HIDDEN);
+        mHelmType = HelmType::HELMTYPE_TRAFFIC_CONE;
+        mHelmHealth = 370;
+
         {
             bool aFiveRoll = EagraceVariantUsesFiveRolls();
             int aRoll = aFiveRoll ? Rand(5) : Rand(3);

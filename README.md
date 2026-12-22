@@ -20,8 +20,8 @@
 
 | 路径 | 内容 |
 |---|---|
-| `src/` | **还原源码树**（可直接用 VS 2022 打开 `PlantsVsZombies.sln`，也可用 `tools/build_clang_xwin.py` 在 Linux 上用 clang+xwin 交叉编译）。= vanilla-recon + 所有 `//--EAGRACE_1.9.7` 改动（17 个源文件、131 个函数、+3337/-590 行）+ 19 个引擎编译兼容/中文渲染/受击掉帧性能修补文件（+614/-44 行，不改变玩法逻辑）+ 新增内嵌字体资源 `src/fzse_gbk.ttf`；共 36 个文本源文件 +3951/-634 行，完整 diff 见 `analysis/reconstructed_source.patch`，统计见 `analysis/source_diffstat.md` |
-| `build/` | `PlantsVsZombies_clang_x86.exe`：用 `tools/build_clang_xwin.py` 从当前源码构建出的 32 位 Windows exe（clang 23 + xwin CRT/SDK + lld-link，9,489,408 字节），已修复动态中文显示/内嵌方正少儿字体与僵尸受击掉帧并已在 Wine 下测试，可直接放入原游戏目录改名 `PlantsVsZombies.exe` 运行（无需额外复制字体文件） |
+| `src/` | **还原源码树**（可直接用 VS 2022 打开 `PlantsVsZombies.sln`，也可用 `tools/build_clang_xwin.py` 在 Linux 上用 clang+xwin 交叉编译）。= vanilla-recon + 所有 `//--EAGRACE_1.9.7` 改动（17 个源文件、131 个函数、+3351/-590 行）+ 19 个引擎编译兼容/中文渲染/受击掉帧性能修补文件（+614/-44 行，不改变玩法逻辑）+ 新增内嵌字体资源 `src/fzse_gbk.ttf`；共 36 个文本源文件 +3965/-634 行，完整 diff 见 `analysis/reconstructed_source.patch`，统计见 `analysis/source_diffstat.md` |
+| `build/` | `PlantsVsZombies_clang_x86.exe`：用 `tools/build_clang_xwin.py` 从当前源码构建出的 32 位 Windows exe（clang 23 + xwin CRT/SDK + lld-link，9,489,408 字节），已修复动态中文显示/内嵌方正少儿字体、出怪数据表、僵尸受击掉帧及 1-3 路障僵尸的报纸僵尸模型并已在 Wine 下测试，可直接放入原游戏目录改名 `PlantsVsZombies.exe` 运行（无需额外复制字体文件） |
 | `docs/` | 说明文档：`02_source_guide.md`（源码结构与修改指南）、`03_bugs_and_fixes.md`（Bug 清单、证据、修复方式与优先级）、`04_build_and_test.md`（Linux clang/xwin 构建步骤、clang 可变参数坑、Wine 实际测试记录） |
 | `analysis/` | 逆向分析：`00_data_changes.md`（数据表/字符串/常量）、`01_function_diffs.txt`（每个修改点的旧/新汇编）、`hook_map.md`（103 个函数的 Hook 跳转总表）、`04_engine_and_global_changes.md`（引擎级改动与共享常量副作用的重点分析）、`05_reworked_content.md`（内容改动速览）、`lawnstrings_diff.txt`、`parts/`（各子系统的逐函数重构报告）、`checklist.md`（131 个被改函数的清单） |
 | `decompiled/` | `pvz_section_decompiled.c`（Ghidra 对追加节 291 个函数的 C 伪代码原始输出）、`pvz_section_listing.txt`、`slack_listing.txt`（`.text` 尾部代码洞反汇编） |

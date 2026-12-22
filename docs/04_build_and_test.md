@@ -4,7 +4,7 @@
 
 > 结论先说：**171/171 个 active 源文件全部编译通过并成功链接**为 32 位 Windows GUI exe（`build/PlantsVsZombies_clang_x86.exe`，9,489,408 字节）。  
 > 在 Wine 11.23 + Xvfb + llvmpipe 下：能启动到主菜单、进入首次冒险过场（与修复版原 exe 行为一致），跳过首次过场后能实际进入 **1-1 关卡**，选卡、种植豌豆射手、扣除阳光均正常，全程**未生成 `crash.txt`**。  
-> 后续已修复初版动态中文显示为乱码/丢失的问题（源码级 GDI 中文渲染后备 + 内嵌 fzse_gbk.ttf 字体，不依赖 `你妈.dll` 或系统代码页），见第 5 节；出怪数据表修复见第 6 节；僵尸受击掉帧修复见第 7 节。
+> 后续已修复初版动态中文显示为乱码/丢失的问题（源码级 GDI 中文渲染后备 + 内嵌 fzse_gbk.ttf 字体，不依赖 `你妈.dll` 或系统代码页），见第 5 节；出怪数据表修复见第 6 节；僵尸受击掉帧修复见第 7 节；1-3 路障僵尸的报纸僵尸模型修复见第 8 节。
 
 ---
 
@@ -173,7 +173,7 @@ python3 tools/build_clang_xwin.py \
 
 ### 5.3 修复后测试
 
-- 重新用 `tools/build_clang_xwin.py` 构建出 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561…d2a7c63`，含第 6 节的出怪表修复、第 7 节的受击高亮批处理优化及内嵌 `fzse_gbk.ttf`）。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `70366eac…ef90aa37`，含第 5 节内嵌 `fzse_gbk.ttf`、第 6 节出怪表修复、第 7 节受击高亮批处理优化、第 8 节报纸僵尸模型修复）。
 - Wine + Xvfb（ACP=936、中文 locale）下：
   - 主菜单点“迷你游戏”弹出对话框完整显示：**未解锁！ / 进行更多新冒险来解锁迷你游戏。 / 确定**（与修复版原 exe 对照的同一界面一致）。
   - 用临时测试构建（仅把 `GameSelector::Update()` 两处 `GAMEMODE_INTRO` 改为 `GAMEMODE_ADVENTURE`，测完已还原）进入 1-1：关卡提示显示 **点击拾取种子包！**；点击卡片并种植豌豆射手后阳光 350→300，提示变为 **干得漂亮！**；全程无 `crash.txt`。
@@ -203,7 +203,7 @@ python3 tools/build_clang_xwin.py \
   - 1-2：`level=2 mode=0 waves=6`，`allowed 0`，前 5 波全部是普通僵尸(0)；第 6 波（最后一波/旗帜波）为 `0 0 1 0 0 …`，**只固定出 1 只 type 1**，即铁门外观的冲锋摇旗僵尸。
 - 原始 mod exe 对照：用未改逻辑的原始 1.9.7 exe（仅把首次过场分支临时改为直接进冒险）在 Wine 中进入 1-1，从进程内存读取 `Board` 得到 `mLevel=1, mNumWaves=4, mZombieAllowed=[0]`，4 波全是 type 0，与恢复后的源码行为一致。
 - 原版逻辑补充：`Board::IsFlagWave` 对首周目 `mLevel == 1` 有特判直接返回 false，因此 1-1 不触发旗帜波，按原 mod 数据 1-1 本来一只摇旗/铁门僵尸都不出；原 E版中“最后一波只出 1 只铁门外观僵尸”的是从 1-2（首个旗帜波关卡）开始的首周目 2~9 关（因为 mod 表中 1..9 关随机池禁用 `ZOMBIE_FLAG`，只在最后旗帜波由 `PutZombieInWave(ZOMBIE_FLAG)` 固定加入 1 只）。当前构建已与原 mod exe 行为一致。
-- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561d1cd55d3358166f69687a11f8e110086820b96dab382d8a06d2a7c63`）在 Wine 中用 level 2 存档直接进入 1-2 实测：中文菜单/关卡界面正常、无 `crash.txt`。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `70366eac020e34676e1401ffbb9815d0e07351a9f9c970c6aa3087adef90aa37`）在 Wine 中用 level 2 存档直接进入 1-2 实测：中文菜单/关卡界面正常、无 `crash.txt`。
 
 ---
 
@@ -228,11 +228,35 @@ python3 tools/build_clang_xwin.py \
 - 用临时压测构建（在 level 1-2 强制生成 10 只普通僵尸并每 tick 把 `mJustGotShotCounter` 设为 25，使其持续显示受击高亮；每 30 次 `Board::Draw` 记录一次 `GetTickCount()` 到 `perf.txt`；测试后源码已完整还原并重新构建干净 exe）在 Wine + Xvfb + llvmpipe 下对比：
   - 修复前（vanilla `EffectSystem.cpp` + 同样压测逻辑）：30 帧耗时 12,534 ms ≈ **2.4 FPS**；
   - 修复后：1050 帧耗时 23,000 ms ≈ **45.7 FPS**（约 **19 倍** 提升），且截图确认 10 只受击高亮僵尸的普通贴图/白色叠加高亮均正常绘制，无 `crash.txt`。
-- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561d1cd55d3358166f69687a11f8e110086820b96dab382d8a06d2a7c63`）在 Wine 中直接进入 1-2 实测启动/中文界面正常、无 `crash.txt`；未改动 `Zombie`、`Projectile` 或任何出怪/伤害逻辑。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `70366eac020e34676e1401ffbb9815d0e07351a9f9c970c6aa3087adef90aa37`）在 Wine 中直接进入 1-2 实测启动/中文界面正常、无 `crash.txt`；未改动 `Zombie`、`Projectile` 或任何出怪/伤害逻辑（第 8 节的报纸僵尸修复除外，仅替换其 body reanimation）。
 
 ---
 
-## 8. 已知残余问题
+## 8. 1-3 关卡“报纸僵尸”模型缺失修复
+
+### 8.1 原因
+
+- E版 `Zombie::ZombieInitialize` 的 `0x7A014C` hook 会让普通路障僵尸（`ZOMBIE_TRAFFIC_CONE`，关卡 1-3 已开放）约 50% 概率把 `mFollowerZombieID[0]` 设为 4；`case ZOMBIE_TRAFFIC_CONE` 检测到该标记后会把它转成“读报/报纸僵尸”行为：`mZombiePhase=PHASE_NEWSPAPER_READING`、`mShieldType=SHIELDTYPE_NEWSPAPER`、报纸盾 200、`AttachShield()`、`mBodyHealth=1500`，死亡/破盾时也会掉落报纸。
+- 但原 mod 代码在此分支里仍然沿用普通 `REANIM_ZOMBIE`（`Zombie.reanim`）body reanimation，且前面还执行了 `ReanimShowPrefix("anim_cone", ...)`。普通僵尸 reanim 里没有 `Zombie_paper_paper` / `Zombie_paper_hands` 轨道，`AttachShield()` 实际找不到轨道；它也没有 `anim_gasp` / `anim_walk_nopaper` 等报纸僵尸动画。结果就是：有报纸僵尸的判定/掉落/死亡行为，却看不到报纸模型；被打破报纸或受击后还会因为缺失动画轨道出现头/外观消失等异常。
+
+### 8.2 修复
+
+- `src/Lawn/Zombie.cpp` 的 `case ZombieType::ZOMBIE_TRAFFIC_CONE` 中，在 `mFollowerZombieID[0] == 4` 分支里：
+  - 移除刚创建的普通 `REANIM_ZOMBIE` body（`mApp->RemoveReanimation(mBodyReanimID)`），改为 `LoadReanim(ReanimationType::REANIM_ZOMBIE_NEWSPAPER)`；
+  - 继续设置原有报纸僵尸参数：攻击矩形 `(20,0,50,115)`、`PHASE_NEWSPAPER_READING`、报纸盾 200、`mVariant=false`、`AttachShield()`、`mBodyHealth=1500`；
+  - 隐藏 `anim_hair`，清掉无用的路障头盔字段（`mHelmType=NONE`/`mHelmHealth=0`，后续 `0x79E557` 本来也会把其 `mHelmMaxHealth` 置 0）；
+  - 其他分支（普通路障/橄榄球头变体）逻辑保持不变。源代码标记为 `//--EAGRACE_1.9.7-FIX`。
+
+### 8.3 验证
+
+- 临时测试构建强制路障僵尸走 `mFollowerZombieID[0]==4` 分支：
+  - 修复前：僵尸只有路障外观、没有报纸模型；把报纸盾打掉后头部/模型异常（无头/无报纸）。
+  - 修复后：僵尸正常显示为带报纸的读报僵尸（`Zombie_paper.reanim` 的 `Zombie_paper_paper`/`Zombie_paper_hands` 轨道可见），无 `crash.txt`。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `70366eac020e34676e1401ffbb9815d0e07351a9f9c970c6aa3087adef90aa37`）在 Wine 中进入 1-3 实测：右路僵尸群中可见正常报纸僵尸（持报纸）与普通路障/普通僵尸混编，中文与界面正常，无 `crash.txt`。
+
+---
+
+## 9. 已知残余问题
 
 - 首次冒险 `GAMEMODE_INTRO` 演示关卡在本次 Wine/llvmpipe 环境下会进入“游戏结束→再次尝试→重复过场”循环；修复版原 exe 同样如此（见 4.2 第 4 点），如需直接进入 1-1，可在 Windows 正常帧率下运行，或在源码中调整 `GameSelector::Update()` 这两行（会跳过首次过场，不建议默认修改，以保持与原 mod 行为一致）。
 - Linux 交叉构建依赖 `/tmp/opencode/xwin` 这类 xwin 目录和 clang 23 的资源头；换 clang 版本时脚本会自动用 `clang -print-resource-dir` 定位其 `include/vadefs.h`，但仍建议优先使用 MSVC 构建。

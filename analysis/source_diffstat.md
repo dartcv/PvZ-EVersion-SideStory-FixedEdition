@@ -23,10 +23,10 @@
 | `src/Lawn/Widget/GameSelector.cpp` | +4 | -1 | 2 |
 | `src/Lawn/Widget/SeedChooserScreen.cpp` | +34 | -11 | 12 |
 | `src/Lawn/Widget/StoreScreen.cpp` | +12 | -2 | 2 |
-| `src/Lawn/Zombie.cpp` | +1467 | -165 | 159 |
+| `src/Lawn/Zombie.cpp` | +1481 | -165 | 160 |
 | `src/Lawn/Zombie.h` | +1 | -1 | 1 |
 
-小计：**17 个文件，+3337/-590 行**。
+小计：**17 个文件，+3351/-590 行**。
 
 ## 引擎可移植性、中文渲染与性能修补文件（19 个）
 
@@ -56,4 +56,4 @@
 
 ## 合计
 
-共 **36 个源文件**被修改（+3951/-634 行）；另有新增 `src/fzse_gbk.ttf`；完整 unified diff 见 `analysis/reconstructed_source.patch`。
+共 **36 个源文件**被修改（+3965/-634 行）；另有新增 `src/fzse_gbk.ttf`；完整 unified diff 见 `analysis/reconstructed_source.patch`。
