@@ -1,8 +1,8 @@
 # 还原源码改动统计（vs pvz-vanilla-recon）
 
-> 统计范围：`src/` 下所有与 `pvz-vanilla-recon` 不同的 `.cpp/.h/.hpp/.c` 文件。
+> 统计范围：`src/` 下所有与 `pvz-vanilla-recon` 不同的 `.cpp/.h/.hpp/.c/.rc` 文件；另有新增资源文件 `src/fzse_gbk.ttf`（中文基底自带字体，作为 RCDATA 内嵌进 exe，未计入行数）。
 
-> 其中 17 个文件包含 E版 1.9.7 还原改动（带 `//--EAGRACE_1.9.7` 标记）；其余 17 个文件是为了用 clang/Windows 交叉编译通过、修复中文动态文本渲染以及修复僵尸受击掉帧而做的引擎修补（不改变玩法逻辑，详见 `docs/04_build_and_test.md`）。
+> 其中 17 个文件包含 E版 1.9.7 还原改动（带 `//--EAGRACE_1.9.7` 标记）；其余 19 个文件是为了用 clang/Windows 交叉编译通过、修复中文动态文本渲染/内嵌中文字体以及修复僵尸受击掉帧而做的引擎修补（不改变玩法逻辑，详见 `docs/04_build_and_test.md`）。
 
 ## E版改动文件（17 个）
 
@@ -28,7 +28,7 @@
 
 小计：**17 个文件，+3337/-590 行**。
 
-## 引擎可移植性、中文渲染与性能修补文件（17 个）
+## 引擎可移植性、中文渲染与性能修补文件（19 个）
 
 | 文件 | 新增行 | 删除行 | 说明 |
 |---|---:|---:|---|
@@ -41,7 +41,7 @@
 | `src/SexyAppFramework/FModSoundManager.cpp` | +1 | -1 | LoadSound 返回类型与基类一致 |
 | `src/SexyAppFramework/FModSoundManager.h` | +1 | -1 | LoadSound 返回类型与基类一致 |
 | `src/SexyAppFramework/FlashWidget.cpp` | +4 | -4 | 去掉重复 struct DISPPARAMS/EXCEPINFO |
-| `src/SexyAppFramework/ImageFont.cpp` | +445 | -1 | **中文渲染修复**：GBK→UTF-16、懒加载中文字体、TextOutW 绘制、GDI 宽度测量 |
+| `src/SexyAppFramework/ImageFont.cpp` | +508 | -1 | **中文渲染修复**：GBK→UTF-16、内嵌/外置 fzse_gbk.ttf 注册与字体选择、TextOutW 绘制、GDI 宽度测量 |
 | `src/SexyAppFramework/ImageFont.h` | +15 | -0 | **中文渲染修复**：GDI 后备状态与辅助方法声明 |
 | `src/SexyAppFramework/MemoryImage.cpp` | +2 | -0 | 补 DDInterface.h/D3DInterface.h |
 | `src/SexyAppFramework/PerfTimer.cpp` | +1 | -1 | PushPerfRecord 参数加 const |
@@ -49,9 +49,11 @@
 | `src/SexyAppFramework/SysFont.cpp` | +1 | -0 | 补 DDInterface.h |
 | `src/Sexy.TodLib/EffectSystem.cpp` | +55 | -27 | **受击掉帧修复**：普通/ADDITIVE 三角分批提交，避免受击高亮 reanim 每轨道 flush 一次（Wine llvmpipe 压测约 2.4→45.7 FPS） |
 | `src/Sexy.TodLib/EffectSystem.h` | +7 | -0 | **受击掉帧修复**：`TodTriangleGroup` 增加配套 additive 顶点批处理数组与 `DrawBatch` 声明 |
+| `src/SexyAppFramework/LawnProject.rc` | +4 | -0 | 新增 `IDR_FONT_FZSE_GBK RCDATA "..\\fzse_gbk.ttf"`，把中文字体编进 exe |
+| `src/SexyAppFramework/resource.h` | +1 | -0 | 新增 `IDR_FONT_FZSE_GBK` (300) 资源 ID，用于内嵌 `fzse_gbk.ttf` |
 
-小计：**17 个文件，+546/-44 行**。
+小计：**19 个文件，+614/-44 行**。
 
 ## 合计
 
-共 **34 个源文件**被修改（+3883/-634 行）；完整 unified diff 见 `analysis/reconstructed_source.patch`。
+共 **36 个源文件**被修改（+3951/-634 行）；另有新增 `src/fzse_gbk.ttf`；完整 unified diff 见 `analysis/reconstructed_source.patch`。

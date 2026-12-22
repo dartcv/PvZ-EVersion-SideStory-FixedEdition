@@ -52,6 +52,10 @@ END
 
 IDC_CURSOR1             CURSOR                  "..\\Cursor13.cur"
 
+// Embedded Chinese font (from the Chinese PvZ 1.0.0.1051 base game) so that
+// the 方正少儿_GBK face works even when fzse_gbk.ttf is not installed on the PC.
+IDR_FONT_FZSE_GBK       RCDATA                  "..\\fzse_gbk.ttf"
+
 #endif    // ????????? (?????????? ??????, ?????) resources
 /////////////////////////////////////////////////////////////////////////////
 

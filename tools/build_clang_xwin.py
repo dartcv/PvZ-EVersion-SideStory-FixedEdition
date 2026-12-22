@@ -164,6 +164,7 @@ def compile_and_link(args):
                      b"// code_page(936) omitted for llvm-rc", rc_text)
     rc_text = rc_text.replace(b"..\\\\Cursor13.cur", b"../Cursor13.cur")
     rc_text = rc_text.replace(b"..\\\\main_icon.ico", b"../main_icon.ico")
+    rc_text = rc_text.replace(b"..\\\\fzse_gbk.ttf", b"../fzse_gbk.ttf")
     open(rc_build, "wb").write(rc_text)
     res_file = os.path.join(build_dir, "LawnProject.res")
     rc_cmd = [

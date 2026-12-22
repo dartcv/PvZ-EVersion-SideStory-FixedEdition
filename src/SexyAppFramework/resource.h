@@ -4,6 +4,7 @@
 //
 #define IDC_CURSOR1                     102
 #define IDI_ICON1                       103
+#define IDR_FONT_FZSE_GBK               300
 
 // Next default values for new objects
 // 

@@ -2,9 +2,9 @@
 
 本文件记录在**没有原生 MSVC 的 Linux 环境**里，用 clang + xwin（MSVC CRT / Windows SDK）+ lld-link 交叉编译本仓库还原源码，并在 Wine + Xvfb 下实际运行测试的过程、结果与注意事项。
 
-> 结论先说：**171/171 个 active 源文件全部编译通过并成功链接**为 32 位 Windows GUI exe（`build/PlantsVsZombies_clang_x86.exe`，4,102,144 字节）。  
+> 结论先说：**171/171 个 active 源文件全部编译通过并成功链接**为 32 位 Windows GUI exe（`build/PlantsVsZombies_clang_x86.exe`，9,489,408 字节）。  
 > 在 Wine 11.23 + Xvfb + llvmpipe 下：能启动到主菜单、进入首次冒险过场（与修复版原 exe 行为一致），跳过首次过场后能实际进入 **1-1 关卡**，选卡、种植豌豆射手、扣除阳光均正常，全程**未生成 `crash.txt`**。  
-> 后续已修复初版动态中文显示为乱码/丢失的问题（源码级 GDI 中文渲染后备，不依赖 `你妈.dll` 或系统代码页），见第 5 节；出怪数据表修复见第 6 节；僵尸受击掉帧修复见第 7 节。
+> 后续已修复初版动态中文显示为乱码/丢失的问题（源码级 GDI 中文渲染后备 + 内嵌 fzse_gbk.ttf 字体，不依赖 `你妈.dll` 或系统代码页），见第 5 节；出怪数据表修复见第 6 节；僵尸受击掉帧修复见第 7 节。
 
 ---
 
@@ -74,13 +74,13 @@ python3 tools/build_clang_xwin.py \
 
 ### 2.4 MSVC 构建（原方案）
 
-仍然推荐在 Windows 上用 Visual Studio 2022 打开 `src/PlantsVsZombies.sln`，选择 **Release | Win32** 编译。上面的 17 个可移植性/中文渲染/性能修补对 MSVC 也是合法 C++（不会破坏 VS 编译）。Linux 交叉构建只是无 MSVC 环境下的验证/替代方案。
+仍然推荐在 Windows 上用 Visual Studio 2022 打开 `src/PlantsVsZombies.sln`，选择 **Release | Win32** 编译。上面的 19 个可移植性/中文渲染/性能修补对 MSVC 也是合法 C++（不会破坏 VS 编译）。Linux 交叉构建只是无 MSVC 环境下的验证/替代方案。
 
 ---
 
 ## 3. 为编译通过 / 中文显示所做的源码修补
 
-除 E版 1.9.7 还原改动（17 个文件，见 `analysis/source_diffstat.md`）外，为让源码能通过 clang 23（MSVC ABI）并成功链接、修复中文动态文本丢失以及修复僵尸受击掉帧，做了 17 个引擎框架文件的修补（共 +546/-44 行，不改变玩法逻辑，其中大头是 `ImageFont.cpp` 的中文 GDI 后备渲染（见第 5 节）与 `EffectSystem.cpp` 的 ADDITIVE 三角批处理（见第 7 节））。此外在 `LawnApp.cpp`（属 E版 17 文件之一）中把窗口标题字符串恢复为原 mod 的值 `PvZ-Eagrace Max By Henry-joestar   (B&Eteam)  QQgroup:821960155`（原 mod 是在 `.rdata` 里改的字符串，初次还原时漏掉，该改动计入 E版 17 个文件统计）。
+除 E版 1.9.7 还原改动（17 个文件，见 `analysis/source_diffstat.md`）外，为让源码能通过 clang 23（MSVC ABI）并成功链接、修复中文动态文本丢失/字体以及修复僵尸受击掉帧，做了 19 个引擎框架/资源文件的修补（共 +614/-44 行，不改变玩法逻辑，其中大头是 `ImageFont.cpp` 的中文 GDI 后备与内嵌字体内核（见第 5 节）与 `EffectSystem.cpp` 的 ADDITIVE 三角批处理（见第 7 节）），并新增内嵌字体资源 `src/fzse_gbk.ttf`（来自中文基底中文版 1.0.0.1051）。此外在 `LawnApp.cpp`（属 E版 17 文件之一）中把窗口标题字符串恢复为原 mod 的值 `PvZ-Eagrace Max By Henry-joestar   (B&Eteam)  QQgroup:821960155`（原 mod 是在 `.rdata` 里改的字符串，初次还原时漏掉，该改动计入 E版 17 个文件统计）。
 
 | 文件 | 修补 | 原因 |
 |---|---|---|
@@ -94,7 +94,9 @@ python3 tools/build_clang_xwin.py \
 | `Sexy.TodLib/EffectSystem.cpp` | `AddTriangle` 将同图的 ADDITIVE 三角形送入配套批；`DrawGroup` 拆成 `DrawBatch` 依次提交普通批与叠加批 | **受击掉帧修复**：避免受击高亮的 reanim 在 NORMAL/ADDITIVE 间每轨道触发一次 `DrawGroup`（大量 draw call / 软件表面锁），见第 7 节 |
 | `SexyAppFramework/FModSoundManager.h/.cpp` | `LoadSound(const std::string&)` 返回类型 `bool` → `int` | 与基类 `SoundManager` 的虚函数签名不一致（该 cpp 在 Release 构建中被 vcxproj 排除，但头文件仍参与编译） |
 | `SexyAppFramework/FlashWidget.cpp` | 形参列表去掉 `struct DISPPARAMS` / `struct EXCEPINFO` 的 `struct` 前缀 | 与已 typedef 的类型重复定义/不兼容 |
-| `SexyAppFramework/ImageFont.cpp` | 补 `#include "DDImage.h"` 等；实现 GBK→UTF-16 与 GDI 中文渲染后备（`TextOutW`、`GetTextExtentPoint32W`、惰性中文字体选择、DDImage/MemoryImage 两路径绘制） | 初版构建动态中文全部按 Latin-1 位图字形显示成乱码；原中文版 exe 实际通过 GDI 渲染中文文本，详见第 5 节 |
+| `SexyAppFramework/ImageFont.cpp` | 补 `#include "DDImage.h"` 等；实现 GBK→UTF-16 与 GDI 中文渲染后备（`TextOutW`、`GetTextExtentPoint32W`、惰性中文字体选择、DDImage/MemoryImage 两路径绘制）；新增内嵌 `fzse_gbk.ttf` 的 `AddFontMemResourceEx` 注册与临时文件后备 | 初版构建动态中文全部按 Latin-1 位图字形显示成乱码；且外部缺少 `fzse_gbk.ttf` 时方正少儿字体不会生效，详见第 5 节 |
+| `SexyAppFramework/LawnProject.rc` | 新增 `IDR_FONT_FZSE_GBK RCDATA "..\\fzse_gbk.ttf"` 资源条目 | 把中文基底自带的 `fzse_gbk.ttf` 编进 exe，用户只需替换 exe |
+| `SexyAppFramework/resource.h` | 新增 `#define IDR_FONT_FZSE_GBK 300` | 同上 |
 | `SexyAppFramework/ImageFont.h` | 增加中文 GDI 后备所需的状态字段（`mGdiDC`/`mGdiFont`/缓存）与辅助方法声明 | 同上 |
 | `SexyAppFramework/MemoryImage.cpp` | 补 `#include "DDInterface.h"`、`#include "D3DInterface.h"` | 使用相关类型但缺完整定义 |
 | `SexyAppFramework/PerfTimer.cpp` | `PushPerfRecord(PerfRecord &)` → `const PerfRecord &` | 调用处传入 const 对象 |
@@ -160,23 +162,23 @@ python3 tools/build_clang_xwin.py \
 
 - **`SexyAppFramework/ImageFont.h/.cpp`**：新增惰性 GDI 中文后备：
   - 检测到字符串含 `>= 0x80` 字节（GBK 双字节）时，用 `MultiByteToWideChar(936, ...)` 显式按 CP936 转 UTF-16（不依赖系统 `CP_ACP`，非中文 Windows/Wine 前缀下行为一致）。
-  - 惰性创建 Unicode HFONT（`CreateFontIndirectW`）：优先查找并 `AddFontResourceExW(FR_PRIVATE)` 加载 exe 同目录/上级目录/`Windows\Fonts` 的 `fzse_gbk.ttf`（方正少儿_GBK，>=18pt 时使用）；小字号优先 `Microsoft YaHei`（微软雅黑），未安装则退回 `SimSun`（宋体）/ `Arial Unicode MS`。
+  - 惰性创建 Unicode HFONT（`CreateFontIndirectW`）：优先查找并 `AddFontResourceExW(FR_PRIVATE)` 加载 exe 同目录/上级目录/`Windows\Fonts` 的 `fzse_gbk.ttf`（方正少儿_GBK，>=18pt 时使用）；若外部没有该文件，则从 exe 内嵌 RCDATA 资源 `IDR_FONT_FZSE_GBK` 读取 `src/fzse_gbk.ttf`（中文版 1.0.0.1051 基底自带字体），用 `AddFontMemResourceEx` 在进程内注册（失败时回退为写入临时文件后 `AddFontResourceExW(FR_PRIVATE)`）；小字号优先 `Microsoft YaHei`（微软雅黑），未安装则退回 `SimSun`（宋体）/已注册的方正少儿/`Arial Unicode MS`。用户无需在 Windows 上安装字体或复制额外文件即可显示原版字体。
   - `DrawString` 对含中文的字符串走 GDI `TextOutW`：同时实现 `DDImage`（DirectDraw surface `GetDC`）和普通 `MemoryImage`（白/黑双 DIB 求 alpha）两条路径，按 `mAscent` 对齐并处理 `Graphics::mTransX/mTransY` 与裁剪矩形。
   - `StringWidth` 对含中文的字符串用 `GetTextExtentPoint32W` 计算真实宽度；`CharWidthKern` 在换行计算时把 GBK 首字节记为全角汉字宽、尾字节记为 0，避免中文被从双字节中间拆行，使对话框居中/换行布局正常。
   - 析构/`SetPointSize`/`SetScale` 时释放缓存的 HDC/HFONT；复制构造（`Duplicate`）不共享句柄，各自惰性创建。
   - **纯 ASCII 字符串仍走原来的位图 ImageFont**，保留 PvZ 原有字体外观（如用户名 `Mingx!`、`1.9.7 by B&Eteam`）。
 - **`SexyAppFramework/DDImage.h`**：加入 `friend class ImageFont;`，允许中文 GDI 绘制路径调用与 `SysFont` 相同的 `DeleteAllNonSurfaceData()`。
 - **`LawnApp.cpp`**：全工程唯一一个非 ASCII 的 C++ 字符串字面量 `_S("买下这个物品？")`（源码是 UTF-8）改为 GBK 字节十六进制转义 `_S("\xC2\xF2\xCF\xC2\xD5\xE2\xB8\xF6\xCE\xEF\xC6\xB7\xA3\xBF")`，避免按 CP936 解码时出错。
-- 不需要新增源文件（保持 vcxproj 的 active 列表不变）；不依赖 `你妈.dll` / `d3d8.dll`；导入表仍是标准系统 DLL（GDI32 新增 `TextOutW`、`GetTextExtentPoint32W`、`CreateFontIndirectW` 等标准函数）。
+- 不需要新增 C++ 源文件（保持 vcxproj 的 active 列表不变）；新增资源脚本条目与 `src/fzse_gbk.ttf` 字体文件（不参与编译）；不依赖 `你妈.dll` / `d3d8.dll`；导入表仍是标准系统 DLL（GDI32 新增 `TextOutW`、`GetTextExtentPoint32W`、`CreateFontIndirectW`、`AddFontMemResourceEx` 等标准函数）。
 
 ### 5.3 修复后测试
 
-- 重新用 `tools/build_clang_xwin.py` 构建出 `build/PlantsVsZombies_clang_x86.exe`（4,102,144 字节，SHA-256 `a8efa6b8…bf04806a`，含第 6 节的出怪表修复与第 7 节的受击高亮批处理优化）。
+- 重新用 `tools/build_clang_xwin.py` 构建出 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561…d2a7c63`，含第 6 节的出怪表修复、第 7 节的受击高亮批处理优化及内嵌 `fzse_gbk.ttf`）。
 - Wine + Xvfb（ACP=936、中文 locale）下：
   - 主菜单点“迷你游戏”弹出对话框完整显示：**未解锁！ / 进行更多新冒险来解锁迷你游戏。 / 确定**（与修复版原 exe 对照的同一界面一致）。
   - 用临时测试构建（仅把 `GameSelector::Update()` 两处 `GAMEMODE_INTRO` 改为 `GAMEMODE_ADVENTURE`，测完已还原）进入 1-1：关卡提示显示 **点击拾取种子包！**；点击卡片并种植豌豆射手后阳光 350→300，提示变为 **干得漂亮！**；全程无 `crash.txt`。
 - 把 Wine 注册表代码页改回 **ACP=1252 / OEMCP=437**、`LANG=en_US.UTF-8` 后重跑同一个 exe，对话框中文仍然正常显示，证明修复不依赖系统代码页。
-- 为了在 Wine 下看到中文字形，测试前缀的 `C:\windows\Fonts` 里放了原中文基底自带的 `fzse_gbk.ttf`（与 `pvz_cn` 目录一致）；在真实中文 Windows 上即使没有该字体，也会使用系统自带的 Microsoft YaHei / SimSun，无需额外安装字体。
+- **内嵌字体验证**：把 Wine 前缀 `C:\windows\Fonts\fzse_gbk.ttf` 和游戏目录下的 `fzse_gbk.ttf` 都移走（同时确保 Wine 中没有任何中文字体）后运行新 exe，主菜单“迷你游戏”对话框仍完整显示中文，且与安装外部 `fzse_gbk.ttf` 时的字形一致，无 `crash.txt`；若同时放入 `微软雅黑/宋体`（模拟中文 Windows），>=18pt 的标题/按钮用内嵌 `方正少儿_GBK`，小字号用 `Microsoft YaHei`，与原中文版 `你妈.dll` 预置的 12~19pt 雅黑/18~36pt 方正少儿字体表对应。
 
 ---
 
@@ -201,7 +203,7 @@ python3 tools/build_clang_xwin.py \
   - 1-2：`level=2 mode=0 waves=6`，`allowed 0`，前 5 波全部是普通僵尸(0)；第 6 波（最后一波/旗帜波）为 `0 0 1 0 0 …`，**只固定出 1 只 type 1**，即铁门外观的冲锋摇旗僵尸。
 - 原始 mod exe 对照：用未改逻辑的原始 1.9.7 exe（仅把首次过场分支临时改为直接进冒险）在 Wine 中进入 1-1，从进程内存读取 `Board` 得到 `mLevel=1, mNumWaves=4, mZombieAllowed=[0]`，4 波全是 type 0，与恢复后的源码行为一致。
 - 原版逻辑补充：`Board::IsFlagWave` 对首周目 `mLevel == 1` 有特判直接返回 false，因此 1-1 不触发旗帜波，按原 mod 数据 1-1 本来一只摇旗/铁门僵尸都不出；原 E版中“最后一波只出 1 只铁门外观僵尸”的是从 1-2（首个旗帜波关卡）开始的首周目 2~9 关（因为 mod 表中 1..9 关随机池禁用 `ZOMBIE_FLAG`，只在最后旗帜波由 `PutZombieInWave(ZOMBIE_FLAG)` 固定加入 1 只）。当前构建已与原 mod exe 行为一致。
-- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（4,102,144 字节，SHA-256 `a8efa6b8719e77a2e30320a4f52512b8ace467fc07a30e09022a9c21bf04806a`）在 Wine 中用 level 2 存档直接进入 1-2 实测：中文菜单/关卡界面正常、无 `crash.txt`。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561d1cd55d3358166f69687a11f8e110086820b96dab382d8a06d2a7c63`）在 Wine 中用 level 2 存档直接进入 1-2 实测：中文菜单/关卡界面正常、无 `crash.txt`。
 
 ---
 
@@ -226,7 +228,7 @@ python3 tools/build_clang_xwin.py \
 - 用临时压测构建（在 level 1-2 强制生成 10 只普通僵尸并每 tick 把 `mJustGotShotCounter` 设为 25，使其持续显示受击高亮；每 30 次 `Board::Draw` 记录一次 `GetTickCount()` 到 `perf.txt`；测试后源码已完整还原并重新构建干净 exe）在 Wine + Xvfb + llvmpipe 下对比：
   - 修复前（vanilla `EffectSystem.cpp` + 同样压测逻辑）：30 帧耗时 12,534 ms ≈ **2.4 FPS**；
   - 修复后：1050 帧耗时 23,000 ms ≈ **45.7 FPS**（约 **19 倍** 提升），且截图确认 10 只受击高亮僵尸的普通贴图/白色叠加高亮均正常绘制，无 `crash.txt`。
-- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（4,102,144 字节，SHA-256 `a8efa6b8719e77a2e30320a4f52512b8ace467fc07a30e09022a9c21bf04806a`）在 Wine 中直接进入 1-2 实测启动/中文界面正常、无 `crash.txt`；未改动 `Zombie`、`Projectile` 或任何出怪/伤害逻辑。
+- 最终干净构建 `build/PlantsVsZombies_clang_x86.exe`（9,489,408 字节，SHA-256 `f87ec561d1cd55d3358166f69687a11f8e110086820b96dab382d8a06d2a7c63`）在 Wine 中直接进入 1-2 实测启动/中文界面正常、无 `crash.txt`；未改动 `Zombie`、`Projectile` 或任何出怪/伤害逻辑。
 
 ---
 

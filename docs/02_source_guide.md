@@ -45,8 +45,8 @@ rg "EAGRACE_1.9.7-BUG" src      # 逆向中发现的疑似 Bug / 已加的保护
   2. 共享全局是否已按第 2.3 节用 `extern` 引用；
   3. 对照 `analysis/parts/` 报告中的类型说明（部分 PVZ 字段被当 scratch 用时在源码里是 `reinterpret_cast`）。
 - 首次编译建议先 `git init && git add . && git commit`（或复制备份），方便对比。
-- **已验证的 Linux 交叉构建**：本环境没有 MSVC，已用 clang 23（`--target=i686-pc-windows-msvc`）+ xwin CRT/Windows SDK + `llvm-rc` + `lld-link` 将全部 171 个 active 源文件编译并链接为 `build/PlantsVsZombies_clang_x86.exe`，并在 Wine + Xvfb 下测试了启动、主菜单、首次冒险过场、1-1 关卡选卡/种植/阳光扣除、动态中文显示及僵尸受击高亮批处理性能。脚本：`python3 tools/build_clang_xwin.py --xwin /tmp/opencode/xwin`；完整步骤、17 个引擎文件的编译兼容/中文渲染/性能修补清单、clang 的 `vadefs.h` 可变参数坑与测试限制见 `docs/04_build_and_test.md`。
-- **动态中文显示**：初版构建的 `ImageFont` 为纯位图字体导致动态中文乱码/丢失；现已增加源码级 GDI 中文后备（GBK→UTF-16、`TextOutW`、中文 HFONT 选择，不改玩法），不依赖 `你妈.dll` 或系统 ACP。详见 `docs/04_build_and_test.md` 第 5 节。
+- **已验证的 Linux 交叉构建**：本环境没有 MSVC，已用 clang 23（`--target=i686-pc-windows-msvc`）+ xwin CRT/Windows SDK + `llvm-rc` + `lld-link` 将全部 171 个 active 源文件编译并链接为 `build/PlantsVsZombies_clang_x86.exe`，并在 Wine + Xvfb 下测试了启动、主菜单、首次冒险过场、1-1 关卡选卡/种植/阳光扣除、动态中文显示、内嵌方正少儿字体及僵尸受击高亮批处理性能。脚本：`python3 tools/build_clang_xwin.py --xwin /tmp/opencode/xwin`；完整步骤、19 个引擎/资源文件的编译兼容/中文渲染/性能修补清单、clang 的 `vadefs.h` 可变参数坑与测试限制见 `docs/04_build_and_test.md`。
+- **动态中文显示与字体**：初版构建的 `ImageFont` 为纯位图字体导致动态中文乱码/丢失；现已增加源码级 GDI 中文后备（GBK→UTF-16、`TextOutW`、中文 HFONT 选择），并把中文基底自带的 `fzse_gbk.ttf` 作为 `RCDATA` 内嵌进 exe（缺失外部字体时用 `AddFontMemResourceEx` 自动注册），不依赖 `你妈.dll` 或系统 ACP/预装字体。详见 `docs/04_build_and_test.md` 第 5 节。
 
 ## 3. 逆向分析复现（可选）
 - 全部差异表：`analysis/01_function_diffs.txt` / `analysis/diffs.json`；Hook 总表：`analysis/hook_map.md`。

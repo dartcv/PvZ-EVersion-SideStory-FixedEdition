@@ -1,4 +1,5 @@
 #include "ImageFont.h"
+#include "resource.h"
 #include "Graphics.h"
 #include "Image.h"
 #include "DDImage.h"
@@ -93,6 +94,68 @@ struct ImageFontChineseFontEnv
 
 static ImageFontChineseFontEnv gImageFontChineseFontEnv = { false, false, false, false, L"" };
 
+static void ImageFontSelectFzFace()
+{
+	gImageFontChineseFontEnv.mHasFz = true;
+	if (ImageFontFaceExistsW(L"方正少儿_GBK"))
+		gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
+	else if (ImageFontFaceExistsW(L"FZShaoEr-M11"))
+		gImageFontChineseFontEnv.mFzFace = L"FZShaoEr-M11";
+	else
+		gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
+}
+
+// Register the fzse_gbk.ttf copy embedded as an RCDATA resource (from the
+// Chinese 1.0.0.1051 base game).  Without this, machines that do not have
+// fzse_gbk.ttf in the game folder / Windows\Fonts silently fall back to
+// Microsoft YaHei and the original 方正少儿_GBK look never appears.
+static bool ImageFontRegisterEmbeddedFzFont()
+{
+	HRSRC aResInfo = FindResourceW(NULL, MAKEINTRESOURCEW(IDR_FONT_FZSE_GBK), MAKEINTRESOURCEW(10)); // RT_RCDATA (numeric resource type)
+	if (aResInfo == NULL)
+		return false;
+
+	DWORD aSize = SizeofResource(NULL, aResInfo);
+	HGLOBAL aResData = LoadResource(NULL, aResInfo);
+	if (aSize == 0 || aResData == NULL)
+		return false;
+
+	const void* aData = LockResource(aResData);
+	if (aData == NULL)
+		return false;
+
+	DWORD aNumFonts = 0;
+	HANDLE aMemFont = AddFontMemResourceEx((PVOID)aData, aSize, NULL, &aNumFonts);
+	if (aMemFont != NULL && aNumFonts > 0)
+		return true;
+
+	// Fallback for environments where AddFontMemResourceEx is unavailable:
+	// materialize to a temp file and register it privately for this process.
+	wchar_t aTempPath[MAX_PATH + 1];
+	wchar_t aTempFile[MAX_PATH + 1];
+	if (GetTempPathW(MAX_PATH, aTempPath) == 0 || GetTempFileNameW(aTempPath, L"fze", 0, aTempFile) == 0)
+		return false;
+
+	HANDLE aFile = CreateFileW(aTempFile, GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, FILE_ATTRIBUTE_TEMPORARY, NULL);
+	if (aFile == INVALID_HANDLE_VALUE)
+		return false;
+
+	DWORD aWritten = 0;
+	BOOL aWriteOk = WriteFile(aFile, aData, aSize, &aWritten, NULL);
+	CloseHandle(aFile);
+	if (!aWriteOk || aWritten != aSize)
+	{
+		DeleteFileW(aTempFile);
+		return false;
+	}
+
+	if (AddFontResourceExW(aTempFile, FR_PRIVATE, 0) <= 0)
+		return false;
+
+	// Keep the temp file on disk while the process uses the private font.
+	return true;
+}
+
 static void ImageFontTryLoadFzFont()
 {
 	// Try to register fzse_gbk.ttf (shipped with the Chinese base game) if it is
@@ -141,16 +204,16 @@ static void ImageFontTryLoadFzFont()
 		{
 			if (AddFontResourceExW(aCandidates[i], FR_PRIVATE, 0) > 0)
 			{
-				gImageFontChineseFontEnv.mHasFz = true;
-				if (ImageFontFaceExistsW(L"方正少儿_GBK"))
-					gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
-				else if (ImageFontFaceExistsW(L"FZShaoEr-M11"))
-					gImageFontChineseFontEnv.mFzFace = L"FZShaoEr-M11";
-				else
-					gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
+				ImageFontSelectFzFace();
 				return;
 			}
 		}
+	}
+
+	if (ImageFontRegisterEmbeddedFzFont())
+	{
+		ImageFontSelectFzFace();
+		return;
 	}
 
 	if (ImageFontFaceExistsW(L"方正少儿_GBK"))

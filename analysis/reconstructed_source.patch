@@ -6529,8 +6529,9 @@
 
 --- vanilla-recon/SexyAppFramework/ImageFont.cpp
 +++ eagrace-1.9.7/SexyAppFramework/ImageFont.cpp
-@@ -1,12 +1,402 @@
+@@ -1,12 +1,465 @@
  #include "ImageFont.h"
++#include "resource.h"
  #include "Graphics.h"
  #include "Image.h"
 +#include "DDImage.h"
@@ -6625,6 +6626,68 @@
 +
 +static ImageFontChineseFontEnv gImageFontChineseFontEnv = { false, false, false, false, L"" };
 +
++static void ImageFontSelectFzFace()
++{
++	gImageFontChineseFontEnv.mHasFz = true;
++	if (ImageFontFaceExistsW(L"方正少儿_GBK"))
++		gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
++	else if (ImageFontFaceExistsW(L"FZShaoEr-M11"))
++		gImageFontChineseFontEnv.mFzFace = L"FZShaoEr-M11";
++	else
++		gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
++}
++
++// Register the fzse_gbk.ttf copy embedded as an RCDATA resource (from the
++// Chinese 1.0.0.1051 base game).  Without this, machines that do not have
++// fzse_gbk.ttf in the game folder / Windows\Fonts silently fall back to
++// Microsoft YaHei and the original 方正少儿_GBK look never appears.
++static bool ImageFontRegisterEmbeddedFzFont()
++{
++	HRSRC aResInfo = FindResourceW(NULL, MAKEINTRESOURCEW(IDR_FONT_FZSE_GBK), MAKEINTRESOURCEW(10)); // RT_RCDATA (numeric resource type)
++	if (aResInfo == NULL)
++		return false;
++
++	DWORD aSize = SizeofResource(NULL, aResInfo);
++	HGLOBAL aResData = LoadResource(NULL, aResInfo);
++	if (aSize == 0 || aResData == NULL)
++		return false;
++
++	const void* aData = LockResource(aResData);
++	if (aData == NULL)
++		return false;
++
++	DWORD aNumFonts = 0;
++	HANDLE aMemFont = AddFontMemResourceEx((PVOID)aData, aSize, NULL, &aNumFonts);
++	if (aMemFont != NULL && aNumFonts > 0)
++		return true;
++
++	// Fallback for environments where AddFontMemResourceEx is unavailable:
++	// materialize to a temp file and register it privately for this process.
++	wchar_t aTempPath[MAX_PATH + 1];
++	wchar_t aTempFile[MAX_PATH + 1];
++	if (GetTempPathW(MAX_PATH, aTempPath) == 0 || GetTempFileNameW(aTempPath, L"fze", 0, aTempFile) == 0)
++		return false;
++
++	HANDLE aFile = CreateFileW(aTempFile, GENERIC_WRITE, 0, NULL, CREATE_ALWAYS, FILE_ATTRIBUTE_TEMPORARY, NULL);
++	if (aFile == INVALID_HANDLE_VALUE)
++		return false;
++
++	DWORD aWritten = 0;
++	BOOL aWriteOk = WriteFile(aFile, aData, aSize, &aWritten, NULL);
++	CloseHandle(aFile);
++	if (!aWriteOk || aWritten != aSize)
++	{
++		DeleteFileW(aTempFile);
++		return false;
++	}
++
++	if (AddFontResourceExW(aTempFile, FR_PRIVATE, 0) <= 0)
++		return false;
++
++	// Keep the temp file on disk while the process uses the private font.
++	return true;
++}
++
 +static void ImageFontTryLoadFzFont()
 +{
 +	// Try to register fzse_gbk.ttf (shipped with the Chinese base game) if it is
@@ -6673,16 +6736,16 @@
 +		{
 +			if (AddFontResourceExW(aCandidates[i], FR_PRIVATE, 0) > 0)
 +			{
-+				gImageFontChineseFontEnv.mHasFz = true;
-+				if (ImageFontFaceExistsW(L"方正少儿_GBK"))
-+					gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
-+				else if (ImageFontFaceExistsW(L"FZShaoEr-M11"))
-+					gImageFontChineseFontEnv.mFzFace = L"FZShaoEr-M11";
-+				else
-+					gImageFontChineseFontEnv.mFzFace = L"方正少儿_GBK";
++				ImageFontSelectFzFace();
 +				return;
 +			}
 +		}
++	}
++
++	if (ImageFontRegisterEmbeddedFzFont())
++	{
++		ImageFontSelectFzFace();
++		return;
 +	}
 +
 +	if (ImageFontFaceExistsW(L"方正少儿_GBK"))
@@ -6932,7 +6995,7 @@
  ////
  
  DataElement::DataElement() :
-@@ -1121,6 +1511,10 @@
+@@ -1121,6 +1574,10 @@
  
  ImageFont::ImageFont(SexyAppBase* theSexyApp, const std::string& theFontDescFileName)
  {	
@@ -6943,7 +7006,7 @@
  	mScale = 1.0;
  	mFontData = new FontData();
  	mFontData->Ref();
-@@ -1133,6 +1527,10 @@
+@@ -1133,6 +1590,10 @@
  
  ImageFont::ImageFont(Image *theFontImage)
  {
@@ -6954,7 +7017,7 @@
  	mScale = 1.0;
  	mFontData = new FontData();
  	mFontData->Ref();
-@@ -1159,6 +1557,10 @@
+@@ -1159,6 +1620,10 @@
  	mActiveListValid(theImageFont.mActiveListValid),
  	mForceScaledImagesWhite(theImageFont.mForceScaledImagesWhite)
  {
@@ -6965,7 +7028,7 @@
  	mFontData->Ref();	
  	
  	if (mActiveListValid)
-@@ -1167,7 +1569,10 @@
+@@ -1167,7 +1632,10 @@
  
  ImageFont::ImageFont(Image* theFontImage, const std::string& theFontDescFileName)
  {
@@ -6977,7 +7040,7 @@
  	mScale = 1.0;
  	mFontData = new FontData();
  	mFontData->Ref();
-@@ -1179,6 +1584,7 @@
+@@ -1179,6 +1647,7 @@
  
  ImageFont::~ImageFont()
  {
@@ -6985,7 +7048,7 @@
  	mFontData->DeRef();
  }
  
-@@ -1347,6 +1753,13 @@
+@@ -1347,6 +1816,13 @@
  
  int ImageFont::StringWidth(const SexyString& theString)
  {
@@ -6999,7 +7062,7 @@
  	int aWidth = 0;
  	char aPrevChar = 0;
  	for(int i=0; i<(int)theString.length(); i++)
-@@ -1361,6 +1774,24 @@
+@@ -1361,6 +1837,24 @@
  
  int ImageFont::CharWidthKern(char theChar, char thePrevChar)
  {
@@ -7024,7 +7087,7 @@
  	Prepare();
  
  	int aMaxXPos = 0;
-@@ -1667,6 +2098,15 @@
+@@ -1667,6 +2161,15 @@
  
  void ImageFont::DrawString(Graphics* g, int theX, int theY, const SexyString& theString, const Color& theColor, const Rect& theClipRect)
  {
@@ -7040,7 +7103,7 @@
  	DrawStringEx(g, theX, theY, theString, theColor, &theClipRect, NULL, NULL);	
  }
  
-@@ -1678,12 +2118,16 @@
+@@ -1678,12 +2181,16 @@
  void ImageFont::SetPointSize(int thePointSize)
  {
  	mPointSize = thePointSize;
@@ -7288,3 +7351,28 @@
  };
  
  extern bool gTodTriangleDrawAdditive;  //0x6A9EF5
+
+--- vanilla-recon/SexyAppFramework/LawnProject.rc
++++ eagrace-1.9.7/SexyAppFramework/LawnProject.rc
+@@ -52,6 +52,10 @@
+ 
+ IDC_CURSOR1             CURSOR                  "..\\Cursor13.cur"
+ 
++// Embedded Chinese font (from the Chinese PvZ 1.0.0.1051 base game) so that
++// the 方正少儿_GBK face works even when fzse_gbk.ttf is not installed on the PC.
++IDR_FONT_FZSE_GBK       RCDATA                  "..\\fzse_gbk.ttf"
++
+ #endif    // ????????? (?????????? ??????, ?????) resources
+ /////////////////////////////////////////////////////////////////////////////
+ 
+
+--- vanilla-recon/SexyAppFramework/resource.h
++++ eagrace-1.9.7/SexyAppFramework/resource.h
+@@ -4,6 +4,7 @@
+ //
+ #define IDC_CURSOR1                     102
+ #define IDI_ICON1                       103
++#define IDR_FONT_FZSE_GBK               300
+ 
+ // Next default values for new objects
+ // 
