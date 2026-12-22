@@ -14,12 +14,12 @@ The modded EXE was produced by byte-patching the Chinese 1.0.0.1051 base EXE:
 - all code/struct addresses are from the **base** 1.0.0.1051 binary and match the vanilla-recon source annotations.
 
 ## Files / paths
-- Deliverable root: `/mnt/c/Users/mingx/PvZ-EVersion-SideStory-FixedEdition/`
-  - `src/` — the source tree being modified (currently = vanilla-recon + table edits)
+- Deliverable root: this repository root (`src/`, `analysis/`, `decompiled/`, `tools/`, `fixes/`, `build/`, `docs/`)
+  - `src/` — the source tree being modified (vanilla-recon + E版 restoration + engine fixes)
   - `analysis/` — reports
   - `decompiled/pvz_section_decompiled.c` — Ghidra decompilation of every PVZ-section function (0x794000–0x7E4000)
-- Base EXE (Chinese 1.0.0.1051): `/tmp/opencode/pvz_cn/PlantsVsZombies.exe`
-- Modded EXE: `/mnt/c/Users/mingx/Games/E版支线1.9.7修复版/PlantsVsZombies.exe` (copy at `/tmp/opencode/pvz/PlantsVsZombies.exe`)
+- Base EXE (Chinese 1.0.0.1051): `/tmp/opencode/pvz_cn/PlantsVsZombies.exe` (local analysis environment; not in repo)
+- Modded EXE: `<original game dir>/E版支线1.9.7修复版/PlantsVsZombies.exe` (local, not in repo)
 - Pristine source copy: `/tmp/opencode/ref/vanilla-recon/`
 - Tools in `/tmp/opencode/pvz/` (use `/tmp/opencode/venv/bin/python`):
   - `function_diffs.txt` — every diff between base & mod in real `.text`, per function, with OLD/NEW disassembly.
@@ -59,7 +59,7 @@ The modded EXE was produced by byte-patching the Chinese 1.0.0.1051 base EXE:
   usually, but in PvZ's "Updated Base" many functions take `this` in EAX or are `__fastcall`-like; trust disassembly.
 
 ## Conventions for reconstructed source
-- Edit files under `/mnt/c/Users/mingx/PvZ-EVersion-SideStory-FixedEdition/src/` in place (UTF-8, keep existing line endings).
+- Edit files under `src/` in place (UTF-8, keep existing line endings).
 - Mark every mod change with a trailing comment: `//--EAGRACE_1.9.7: <short note>` (similar to upstream's `--VANILLA_FIX`).
 - Keep the original code structure and names. If new helper functions/globals are needed, add them near the code that
   uses them (or in a clearly marked block) and give them descriptive `Eagrace...` names where possible.

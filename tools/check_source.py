@@ -51,16 +51,31 @@ def check(path):
     return problems
 
 def main():
-    orig = '/tmp/opencode/ref/vanilla-recon'
+    # Optional baseline tree for "changed files vs vanilla-recon" reporting.
+    # Pass it as argv[1] or set VANILLA_RECON_DIR. When absent (e.g. on a fresh
+    # GitHub checkout without the upstream tree), check every source file.
+    orig = os.environ.get('VANILLA_RECON_DIR')
+    if len(sys.argv) > 1:
+        orig = sys.argv[1]
+    if not orig:
+        orig = '/tmp/opencode/ref/vanilla-recon'
+    has_baseline = os.path.isdir(orig)
+    if not has_baseline:
+        print("baseline tree not found (%s); checking all source files" % orig)
     changed = []
     for dp, dn, fn in os.walk(ROOT):
         if '.git' in dp: continue
+        rel_dir = os.path.relpath(dp, ROOT).replace(os.sep, '/')
+        if not has_baseline and (
+            rel_dir.startswith('dx8sdk') or rel_dir.startswith('PopcapDocs') or
+            rel_dir.startswith('ImageLib') or rel_dir.startswith('Debug/src')):
+            continue
         for f in fn:
             if not f.endswith(('.cpp', '.h', '.hpp', '.c')): continue
             p = os.path.join(dp, f)
             rel = os.path.relpath(p, ROOT)
             o = os.path.join(orig, rel)
-            if not os.path.exists(o) or open(p, 'rb').read() != open(o, 'rb').read():
+            if (not has_baseline) or (not os.path.exists(o)) or open(p, 'rb').read() != open(o, 'rb').read():
                 changed.append(rel)
     print("changed source files:", len(changed))
     bad = 0
@@ -70,10 +85,12 @@ def main():
         if probs:
             bad += 1
             print("!!", rel, "->", "; ".join(probs))
-        else:
+        elif has_baseline:
             txt = open(p, encoding='utf-8', errors='replace').read()
             print("ok", rel, "markers:", txt.count('--EAGRACE_1.9.7'))
     print("files with problems:", bad)
+    if bad:
+        sys.exit(1)
 
 if __name__ == '__main__':
     main()

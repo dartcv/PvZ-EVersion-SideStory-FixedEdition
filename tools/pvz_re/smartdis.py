@@ -1,5 +1,5 @@
 import pefile, capstone, json, bisect, struct, re, sys
-PATH = "/mnt/c/Users/mingx/Games/E版支线1.9.7修复版/PlantsVsZombies.exe"
+PATH = "/path/to/game/PlantsVsZombies.exe"
 pe = pefile.PE(PATH)
 data = open(PATH,'rb').read()
 base = pe.OPTIONAL_HEADER.ImageBase

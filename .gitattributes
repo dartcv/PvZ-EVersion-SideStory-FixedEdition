@@ -1,0 +1,21 @@
+# Keep binary assets out of text diffs on GitHub
+*.exe binary
+*.dll binary
+*.ttf binary
+*.otf binary
+*.ico binary
+*.cur binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ogg binary
+*.mo3 binary
+*.mp3 binary
+*.wav binary
+*.chm binary
+*.pdf binary
+*.pak binary
+*.bin binary
+*.compiled binary
+*.dat binary
+*.db binary

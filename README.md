@@ -5,7 +5,7 @@
 
 本目录是对已停更的 PvZ 1.0.0.1051 改版 **《植物大战僵尸 E版支线 1.9.7（Eagrace Max / B&Eteam）》** 的逆向分析、源码还原与 Bug 整理。
 
-原游戏位置：`C:\Users\mingx\Games\E版支线1.9.7修复版\`
+原游戏目录：`E版支线1.9.7修复版\`（本机安装路径因机器而异；本仓库不包含其中的 `main.pak` 等受版权保护的游戏资源）
 - `PlantsVsZombies.exe`：SHA-256 `b7ad8ac875851aaca63c61a847b546b0b1544cc9d107410b71e6209557dec05c`（中文 1.0.0.1051 基底 + 约 6.7KB 字节补丁 + 追加 `PVZ` 节 + `.text` 尾部/PE 头代码洞）
 - 基底 exe：中文版 1.0.0.1051，SHA-256 `6f1729369ac9c5f859e8f3b55fe7d513fbc20b5c54127fd3a1c7e500237fde6f`（MD5 `37b729b4056131722a556e646ac915e9`）
 - 其他文件：`main.pak`（2710 个资源条目）、`你妈.dll`（伪装成 GDI32 的“内挂汉化”MFC 代理 DLL，不是玩法逻辑）、`d3d8.dll`（crosire d3d8to9 1.11.0）、`bass.dll`、`PvZ_Tools_v2.3.4.exe`（外部修改器，非本工程内容）
@@ -101,9 +101,27 @@ python3 tools/patch_exe.py 原mod.exe fixed.exe fixes/recommended/all_recommende
 python3 tools/pak_tool.py extract main.pak pak_out
 python3 tools/pak_tool.py pack pak_out new_main.pak --template main.pak
 
-# 4) 源码括号/标记检查
+# 4) 源码括号/标记检查（可选传入 vanilla-recon 基线目录；不传且基线路径不存在时检查全部源文件）
 python3 tools/check_source.py
+# 或: VANILLA_RECON_DIR=/path/to/vanilla-recon python3 tools/check_source.py
 ```
+
+---
+
+## 上传 / 发布到 GitHub
+
+仓库已经整理为可直接推送的状态：
+
+- 默认分支已改为 `main`（本地提交历史保留了还原基线、内嵌字体、报纸僵尸修复等提交）。
+- 添加了 `.gitattributes`（声明二进制资源，避免 GitHub 文本 diff 乱码）、`.gitignore`、`NOTICE.md`、`CHANGELOG.md` 和 `.github/workflows/ci.yml`（自动运行源码括号平衡和 Python 语法检查）。
+- 首次推送示例（先在 GitHub 创建空仓库，不要勾选自动生成 README）：
+
+```bash
+git remote add origin https://github.com/<your-username>/<repo-name>.git
+git push -u origin main
+```
+
+> 发布前请阅读 `NOTICE.md`：仓库包含 PvZ 反编译源码、`fzse_gbk.ttf` 字体、`build/` 和 `fixes/` 下的衍生 exe 等受版权保护内容。若计划公开仓库，建议设为私有，或先从历史中移除这些二进制/版权资源（`git filter-repo` 等）并只保留补丁、工具、文档和你自己编写的修复代码。
 
 ---
 

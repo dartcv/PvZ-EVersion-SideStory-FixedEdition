@@ -1,6 +1,6 @@
 import pefile, struct, json, bisect, re, sys
 sys.path.insert(0,'/tmp/opencode/pvz')
-path="/mnt/c/Users/mingx/Games/E版支线1.9.7修复版/PlantsVsZombies.exe"
+path="/path/to/game/PlantsVsZombies.exe"
 pe=pefile.PE(path); data=open(path,'rb').read(); base=pe.OPTIONAL_HEADER.ImageBase
 funcmap={int(k,16):v for k,v in json.load(open('/tmp/opencode/pvz/funcmap.json')).items()}
 fk=sorted(funcmap)

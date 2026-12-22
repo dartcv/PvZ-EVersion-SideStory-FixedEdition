@@ -190,7 +190,7 @@ python3 tools/build_clang_xwin.py \
 - 排查发现：`src/Lawn/Challenge.cpp` 里的 `gZombieWaves` 和 `gZombieAllowedLevels` 仍然保留着中文基底的数值，没有按 mod exe 恢复。
   - E版 `gZombieDefs` 把 `ZOMBIE_FLAG(1)` 的 `mPickWeight` 从 0 改成 2500，并把外观改成“橄榄球头盔 + 铁栅门盾牌 + 旗帜”的冲锋摇旗僵尸（`Zombie::Zombie` 中 `mHelmType=FOOTBALL, mShieldType=DOOR`，移动速度 3.0），视觉上就像一只铁门僵尸。
   - 基底 `gZombieAllowedLevels` 允许 `ZOMBIE_FLAG` 在 1-50 关出现（原版权重为 0 所以不会随机选中）；E版权重改为 2500 后，只要允许表没恢复，1-1 的随机池就包含普通僵尸(0)和摇旗僵尸(1)，配合 E版 `PickZombieWaves` 的 `(points+9)*2` 点数倍率，每波都会刷出大量铁门外观僵尸。旧构建临时加波次日志实测 1-1：`allowed 0 / allowed 1`，4 波均混有大量 type 1。
-- 修复：直接从原 mod exe（`/mnt/c/Users/mingx/Games/E版支线1.9.7修复版/PlantsVsZombies.exe`）读回完整数据表并写入源码：
+- 修复：直接从原 mod exe（`E版支线1.9.7修复版/PlantsVsZombies.exe`）读回完整数据表并写入源码：
   - `gZombieWaves`（VA `0x6A34E8`，50 个 int）：12 个关卡值与基底不同（12/14/17/19/20、26/28、31/33/36/38、39）。
   - `gZombieAllowedLevels`（VA `0x6A35B0`，33 行 × 51 dword）：213 字节差异全部恢复（含 `ZOMBIE_FLAG` 改为仅第 10 关起允许，1..9 关禁止；`ZOMBIE_DOOR` 等其它行的关卡池也同步恢复）。
   - 同时补齐审计中发现的 `gChallengeDefs` 差异：`0x6A2F04` 的 `GAMEMODE_CHALLENGE_SUNNY_DAY` 图标索引 `1→14`（其余 71 项完全一致）。

@@ -1,6 +1,6 @@
 import pefile, struct, json
 A=open('/tmp/opencode/pvz_cn/PlantsVsZombies.exe','rb').read()
-B=open('/mnt/c/Users/mingx/Games/E版支线1.9.7修复版/PlantsVsZombies.exe','rb').read()
+B=open('/path/to/game/PlantsVsZombies.exe','rb').read()
 pe=pefile.PE('/tmp/opencode/pvz_cn/PlantsVsZombies.exe'); base=0x400000
 def off(va): return pe.get_offset_from_rva(va-base)
 def rd(buf, va, n): o=off(va); return buf[o:o+n]

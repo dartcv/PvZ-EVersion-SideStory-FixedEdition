@@ -4,10 +4,23 @@
 *.ilk
 *.exp
 *.lib
+*.res
+*.rsp
 *.log
 crash.txt
 waves_debug.txt
 perf.txt
+build_clang_xwin/
+xwin/
 __pycache__/
 *.pyc
 .vs/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.bak
+*.orig
+*.rej
