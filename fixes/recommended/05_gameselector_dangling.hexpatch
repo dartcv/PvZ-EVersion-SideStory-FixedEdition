@@ -1,0 +1,4 @@
+# GameSelector::DrawOverlay (0x44AB50): the 5-byte patch at 0x44AC8D (7C 0E C7 44 24 -> 83 F8 09 7C 0B) leaves
+# dangling bytes 0C 06 00 00 00 and corrupts execution for stages >= 9. Restore the original 5 bytes.
+# (Only affects levels >= 81, unreachable in 1.9.7; harmless to revert.)
+0x4ac8d 7c0ec74424

@@ -1,0 +1,3 @@
+# Restore the shared floats (0.79,0.81,0.89,0.91) at 0x679648. NOTE: this also reverts the mod's zombie speed buffs
+# in PickRandomSpeed; use only if the shared-constant side effects on Zombie::Animate / UpdateBoss are worse.
+0x279648 713d4a3f295c4f3f0ad7633f3cf5683f

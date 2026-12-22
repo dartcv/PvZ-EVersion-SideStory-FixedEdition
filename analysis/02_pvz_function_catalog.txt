@@ -1,0 +1,1192 @@
+
+### 00794100 FUN_00794100 lines=19 insns=52 entries_hooked_direct=2
+    HOOK 0053801A jmp in Zombie::SetupWaterTrack+0x117a
+    HOOK 0053801A jmp->PVZ in Zombie::SetupWaterTrack+0x117a
+    CALLS: 0x6522fc:sub_006522FC
+    JUMPS: 0x7941a0:loc_007941A0, 0x538020:Zombie::SetupWaterTrack+0x1180
+
+### 007949DC FUN_007949dc lines=15 insns=72 entries_hooked_direct=1
+    HOOK 00651CB6 jmp in sub_00651CB6+0x0
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x794aa6:loc_00794AA6, 0x798bb0:loc_00798BB0
+
+### 00794AAB thunk_FUN_004672aa lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x651cbb:slack_00651CBB
+
+### 00794AC2 FUN_00794ac2 lines=65 insns=10 entries_hooked_direct=1
+    HOOK 00523298 jmp in Zombie::ZombieInitialize+0xd18
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x533000:Zombie::AttachShield
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 00794B0B FUN_00794b0b lines=18 insns=6 entries_hooked_direct=0
+    JUMPS: 0x7993f3:loc_007993F3, 0x45dc59:Plant::PlantInitialize+0xf9
+
+### 00794B18 thunk_FUN_0045dc59 lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x45dc59:Plant::PlantInitialize+0xf9
+
+### 00794B4F FUN_00794b4f lines=34 insns=5 entries_hooked_direct=2
+    HOOK 004633A1 jmp in Plant::UpdateAbilities+0x251
+    HOOK 004633A1 jmp->PVZ in Plant::UpdateAbilities+0x251
+    JUMPS: 0x4633a6:Plant::UpdateAbilities+0x256
+
+### 00794B66 FUN_00794b66 lines=31 insns=39 entries_hooked_direct=1
+    HOOK 00523333 jmp in Zombie::ZombieInitialize+0xdb3
+    CALLS: 0x473a40:Reanimation::AssignRenderGroupToPrefix
+    JUMPS: 0x523abf:Zombie::ZombieInitialize+0x153f
+
+### 00794BF6 FUN_00794bf6 lines=24 insns=27 entries_hooked_direct=1
+    HOOK 00651D85 jmp in sub_00651D85+0x0
+    CALLS: 0x4266c0:Challenge::GraveDangerSpawnRandomGrave
+    JUMPS: 0x651d8b:slack_00651D8B, 0x651da2:slack_00651DA2, 0x42692e:Challenge::SpawnZombieWave+0xde
+
+### 00795E00 FUN_00795e00 lines=29 insns=6 entries_hooked_direct=2
+    HOOK 0046CFC5 jmp in Projectile::CheckForCollision+0x145
+    HOOK 0046CFC5 jmp->PVZ in Projectile::CheckForCollision+0x145
+    JUMPS: 0x46cfcf:Projectile::CheckForCollision+0x14f
+
+### 00795E18 FUN_00795e18 lines=17 insns=6 entries_hooked_direct=2
+    HOOK 00527988 jmp in Zombie::UpdateZombieGatlingHead+0x238
+    HOOK 00527988 jmp->PVZ in Zombie::UpdateZombieGatlingHead+0x238
+    JUMPS: 0x52798f:Zombie::UpdateZombieGatlingHead+0x23f
+
+### 00795E3E FUN_00795e3e lines=10 insns=6 entries_hooked_direct=2
+    HOOK 0052783D jmp in Zombie::UpdateZombieGatlingHead+0xed
+    HOOK 0052783D jmp->PVZ in Zombie::UpdateZombieGatlingHead+0xed
+    JUMPS: 0x79e29d:loc_0079E29D, 0x527848:Zombie::UpdateZombieGatlingHead+0xf8
+
+### 00796000 FUN_00796000 lines=14 insns=2 entries_hooked_direct=2
+    HOOK 0045DCA8 jmp in Plant::PlantInitialize+0x148
+    HOOK 0045DCA8 jmp->PVZ in Plant::PlantInitialize+0x148
+    JUMPS: 0x7e20ef:loc_007E20EF
+
+### 0079600C FUN_0079600c lines=443 insns=74 entries_hooked_direct=0
+    CALLS: 0x7d0000:FUN_007d0000, 0x7d01a0:FUN_007d01a0, 0x7d00b0:FUN_007d00b0, 0x7d00d0:FUN_007d00d0, 0x404450:AlmanacDialog::MouseDown+0x750, 0x459010:MessageWidget::SetLabel
+    JUMPS: 0x45dcae:Plant::PlantInitialize+0x14e
+
+### 007961F0 FUN_007961f0 lines=47 insns=15 entries_hooked_direct=2
+    HOOK 0052F100 jmp in Zombie::UpdateAnimSpeed+0xb0
+    HOOK 0052F100 jmp->PVZ in Zombie::UpdateAnimSpeed+0xb0
+    CALLS: 0x52eff0:Zombie::ApplyAnimRate
+    JUMPS: 0x52f105:Zombie::UpdateAnimSpeed+0xb5
+
+### 00796225 FUN_00796225 lines=17 insns=6 entries_hooked_direct=2
+    HOOK 00425A9B jmp in Challenge::InitZombieWaves+0x25b
+    HOOK 00425A9B jmp->PVZ in Challenge::InitZombieWaves+0x25b
+    JUMPS: 0x425aa1:Challenge::InitZombieWaves+0x261
+
+### 00796250 FUN_00796250 lines=123 insns=20 entries_hooked_direct=2
+    HOOK 0046323E jmp in Plant::UpdateAbilities+0xee
+    HOOK 0046323E jmp->PVZ in Plant::UpdateAbilities+0xee
+    CALLS: 0x464820:Plant::UpdateShooting, 0x7d00b0:FUN_007d00b0, 0x7d00d0:FUN_007d00d0
+    JUMPS: 0x463248:Plant::UpdateAbilities+0xf8, 0x463252:Plant::UpdateAbilities+0x102
+
+### 00796320 FUN_00796320 lines=50 insns=5 entries_hooked_direct=2
+    HOOK 0052AF29 jmp in Zombie::Update+0xc9
+    HOOK 0052AF29 jmp->PVZ in Zombie::Update+0xc9
+    JUMPS: 0x52af2f:Zombie::Update+0xcf
+
+### 0079633E FUN_0079633e lines=26 insns=48 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x416fc5:Board::DrawGameObjects+0x745
+
+### 00796400 FUN_00796400 lines=23 insns=25 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x467a05:Plant::Die+0x55
+
+### 00796463 FUN_00796463 lines=132 insns=122 entries_hooked_direct=0
+    CALLS: 0x79e23e:FUN_0079e23e, 0x5af400:sub_005AF400, 0x524370:Zombie::LoadPlainZombieReanim, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce, 0x796485:loc_00796485, 0x7964de:loc_007964DE
+
+### 0079662E thunk_FUN_00798fb2 lines=21 insns=1 entries_hooked_direct=2
+    HOOK 0052B245 jmp in Zombie::UpdateActions+0x135
+    HOOK 0052B245 jmp->PVZ in Zombie::UpdateActions+0x135
+    JUMPS: 0x798fb2:loc_00798FB2
+
+### 00796638 FUN_00796638 lines=20 insns=11 entries_hooked_direct=0
+    JUMPS: 0x52b252:Zombie::UpdateActions+0x142
+
+### 00796678 thunk_FUN_0079e2c5 lines=23 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79dac3:loc_0079DAC3
+
+### 00796682 thunk_FUN_00798f90 lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x798f90:loc_00798F90
+
+### 0079668C FUN_0079668c lines=20 insns=13 entries_hooked_direct=0
+    JUMPS: 0x52b26c:Zombie::UpdateActions+0x15c
+
+### 007966E0 thunk_FUN_007e20a3 lines=10 insns=1 entries_hooked_direct=2
+    HOOK 0052AE6B jmp in Zombie::Update+0xb
+    HOOK 0052AE6B jmp->PVZ in Zombie::Update+0xb
+    JUMPS: 0x7e20a3:loc_007E20A3
+
+### 007966E6 thunk_FUN_0079e929 lines=88 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79e929:loc_0079E929
+
+### 007966EC thunk_FUN_007967ba lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7967ba:loc_007967BA
+
+### 00796730 FUN_00796730 lines=91 insns=30 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x52ae71:Zombie::Update+0x11
+
+### 007967BA FUN_007967ba lines=10 insns=2 entries_hooked_direct=0
+    JUMPS: 0x7a1370:loc_007A1370
+
+### 00796806 FUN_00796806 lines=67 insns=5 entries_hooked_direct=0
+    JUMPS: 0x79d2e4:loc_0079D2E4
+
+### 00797136 FUN_00797136 lines=139 insns=137 entries_hooked_direct=1
+    HOOK 00651A97 jmp in sub_00651A97+0x0
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix, 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400, 0x524370:Zombie::LoadPlainZombieReanim, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce, 0x7971a8:loc_007971A8, 0x797201:loc_00797201
+
+### 0079735E FUN_0079735e lines=72 insns=7 entries_hooked_direct=0
+    JUMPS: 0x52ae71:Zombie::Update+0x11, 0x7a175e:loc_007A175E
+
+### 00797387 FUN_00797387 lines=80 insns=20 entries_hooked_direct=0
+    JUMPS: 0x52ae71:Zombie::Update+0x11, 0x7994d6:loc_007994D6
+
+### 007973E6 FUN_007973e6 lines=70 insns=6 entries_hooked_direct=0
+    JUMPS: 0x52ae71:Zombie::Update+0x11
+
+### 0079758C FUN_0079758c lines=34 insns=26 entries_hooked_direct=0
+    JUMPS: 0x799026:loc_00799026
+
+### 00797916 FUN_00797916 lines=24 insns=3 entries_hooked_direct=1
+    HOOK 006512D1 jmp in sub_006512D1+0x0
+    JUMPS: 0x798830:loc_00798830
+
+### 00797926 FUN_00797926 lines=21 insns=4 entries_hooked_direct=0
+    JUMPS: 0x6512d7:slack_006512D7
+
+### 0079793B FUN_0079793b lines=35 insns=32 entries_hooked_direct=0
+    CALLS: 0x41e120:Board::CanUseGameObject+0x5e0, 0x458000:LawnMower::LawnMowerInitialize
+    JUMPS: 0x416fc5:Board::DrawGameObjects+0x745, 0x79633e:loc_0079633E
+
+### 00797A18 FUN_00797a18 lines=28 insns=22 entries_hooked_direct=2
+    HOOK 00453BFF jmp in LawnApp::HasSeedType+0xdf
+    HOOK 00453BFF jmp->PVZ in LawnApp::HasSeedType+0xdf
+    JUMPS: 0x797a59:loc_00797A59, 0x453c17:LawnApp::HasSeedType+0xf7
+
+### 00797A78 FUN_00797a78 lines=23 insns=17 entries_hooked_direct=2
+    HOOK 0046CFEB jmp in Projectile::CheckForCollision+0x16b
+    HOOK 0046CFEB jmp->PVZ in Projectile::CheckForCollision+0x16b
+    CALLS: 0x40d620:Board::AddProjectile
+    JUMPS: 0x797aa6:loc_00797AA6, 0x46cff1:Projectile::CheckForCollision+0x171
+
+### 00797AAE FUN_00797aae lines=35 insns=28 entries_hooked_direct=2
+    HOOK 00462BDE jmp in Plant::Squish+0x5e
+    HOOK 00462BDE jmp->PVZ in Plant::Squish+0x5e
+    JUMPS: 0x797b0b:loc_00797B0B, 0x7993dc:loc_007993DC, 0x462be3:Plant::Squish+0x63
+
+### 00797B19 FUN_00797b19 lines=169 insns=218 entries_hooked_direct=1
+    HOOK 00522DB3 jmp in Zombie::ZombieInitialize+0x833
+    CALLS: 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400, 0x524370:Zombie::LoadPlainZombieReanim, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x797dfc:loc_00797DFC, 0x797b3b:loc_00797B3B, 0x797b94:loc_00797B94, 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 00797E56 FUN_00797e56 lines=53 insns=12 entries_hooked_direct=2
+    HOOK 0052AD6A jmp in Zombie::UpdateZombiePosition+0x3a
+    HOOK 0052AD6A jmp->PVZ in Zombie::UpdateZombiePosition+0x3a
+    JUMPS: 0x7ab1da:loc_007AB1DA
+
+### 00797E92 FUN_00797e92 lines=21 insns=9 entries_hooked_direct=0
+    JUMPS: 0x7a16db:loc_007A16DB, 0x797ec1:loc_00797EC1, 0x52f026:Zombie::ApplyAnimRate+0x36
+
+### 00797EC9 FUN_00797ec9 lines=17 insns=14 entries_hooked_direct=0
+    JUMPS: 0x7a19c7:loc_007A19C7, 0x52ab37:Zombie::UpdateZombieWalking+0xf7
+
+### 00797F1A FUN_00797f1a lines=20 insns=13 entries_hooked_direct=0
+    JUMPS: 0x79daef:loc_0079DAEF
+
+### 00797F47 FUN_00797f47 lines=17 insns=6 entries_hooked_direct=2
+    HOOK 005266A1 jmp in Zombie::UpdateZombieDolphinRider+0x4c1
+    HOOK 005266A1 jmp->PVZ in Zombie::UpdateZombieDolphinRider+0x4c1
+    JUMPS: 0x5266a8:Zombie::UpdateZombieDolphinRider+0x4c8
+
+### 00797F70 FUN_00797f70 lines=17 insns=9 entries_hooked_direct=0
+    JUMPS: 0x796e06:loc_00796E06
+
+### 00797F9D FUN_00797f9d lines=38 insns=4 entries_hooked_direct=0
+    JUMPS: 0x79d2ee:loc_0079D2EE
+
+### 00797FB2 FUN_00797fb2 lines=14 insns=3 entries_hooked_direct=2
+    HOOK 004600E7 jmp in Plant::UpdateTanglekelp+0x87
+    HOOK 004600E7 jmp->PVZ in Plant::UpdateTanglekelp+0x87
+    JUMPS: 0x4600ee:Plant::UpdateTanglekelp+0x8e
+
+### 007980A4 FUN_007980a4 lines=10 insns=2 entries_hooked_direct=2
+    HOOK 0041CD23 jmp in int Board::SeedNotRecommendedForLevel+0xc3
+    HOOK 0041CD23 jmp->PVZ in int Board::SeedNotRecommendedForLevel+0xc3
+    JUMPS: 0x41cd29:int Board::SeedNotRecommendedForLevel+0xc9
+
+### 007980B4 FUN_007980b4 lines=26 insns=4 entries_hooked_direct=1
+    HOOK 0046D468 jmp in Projectile::DoSplashDamage+0xd8
+    JUMPS: 0x7e2229:loc_007E2229
+
+### 007980C7 FUN_007980c7 lines=27 insns=3 entries_hooked_direct=0
+    JUMPS: 0x7e2213:loc_007E2213
+
+### 007980D7 FUN_007980d7 lines=27 insns=21 entries_hooked_direct=0
+    JUMPS: 0x798128:loc_00798128, 0x7e2240:loc_007E2240
+
+### 00798119 FUN_00798119 lines=21 insns=8 entries_hooked_direct=0
+    CALLS: 0x5317c0:Zombie::TakeDamage
+    JUMPS: 0x798128:loc_00798128, 0x46d46d:Projectile::DoSplashDamage+0xdd
+
+### 00798132 FUN_00798132 lines=58 insns=45 entries_hooked_direct=2
+    HOOK 004606BE jmp in Plant::UpdateTorchwood+0xae
+    HOOK 004606BE jmp->PVZ in Plant::UpdateTorchwood+0xae
+    JUMPS: 0x7e2269:loc_007E2269, 0x79818b:loc_0079818B, 0x4606c3:Plant::UpdateTorchwood+0xb3
+
+### 0079815F thunk_FUN_0079818b lines=22 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79818b:loc_0079818B
+
+### 0079818B FUN_0079818b lines=22 insns=6 entries_hooked_direct=0
+    CALLS: 0x46ecb0:Projectile::ConvertToFireball
+    JUMPS: 0x4606d0:Plant::UpdateTorchwood+0xc0
+
+### 0079824A FUN_0079824a lines=57 insns=51 entries_hooked_direct=2
+    HOOK 0046ED3D jmp in Projectile::ConvertToFireball+0x8d
+    HOOK 0046ED3D jmp->PVZ in Projectile::ConvertToFireball+0x8d
+    JUMPS: 0x798377:loc_00798377, 0x46ed42:Projectile::ConvertToFireball+0x92
+
+### 00798381 FUN_00798381 lines=30 insns=14 entries_hooked_direct=2
+    HOOK 00532B51 jmp in Zombie::RemoveColdEffects+0x11
+    HOOK 00532B51 jmp->PVZ in Zombie::RemoveColdEffects+0x11
+    JUMPS: 0x532b64:Zombie::RemoveColdEffects+0x24, 0x798816:loc_00798816, 0x532b5a:Zombie::RemoveColdEffects+0x1a
+
+### 007983DB FUN_007983db lines=23 insns=3 entries_hooked_direct=2
+    HOOK 0046065C jmp in Plant::UpdateTorchwood+0x4c
+    HOOK 0046065C jmp->PVZ in Plant::UpdateTorchwood+0x4c
+    JUMPS: 0x7e2283:loc_007E2283
+
+### 007983E7 FUN_007983e7 lines=24 insns=27 entries_hooked_direct=0
+    JUMPS: 0x460661:Plant::UpdateTorchwood+0x51
+
+### 0079843F FUN_0079843f lines=32 insns=5 entries_hooked_direct=2
+    HOOK 0046ECB8 jmp in Projectile::ConvertToFireball+0x8
+    HOOK 0046ECB8 jmp->PVZ in Projectile::ConvertToFireball+0x8
+    JUMPS: 0x7e229c:loc_007E229C
+
+### 00798463 FUN_00798463 lines=38 insns=21 entries_hooked_direct=0
+    CALLS: 0x46ecb0:Projectile::ConvertToFireball
+    JUMPS: 0x46ecc1:Projectile::ConvertToFireball+0x11
+
+### 007984C5 FUN_007984c5 lines=65 insns=15 entries_hooked_direct=2
+    HOOK 00460663 jmp in Plant::UpdateTorchwood+0x53
+    HOOK 00460663 jmp->PVZ in Plant::UpdateTorchwood+0x53
+    JUMPS: 0x460668:Plant::UpdateTorchwood+0x58, 0x7e22b5:loc_007E22B5
+
+### 00798503 FUN_00798503 lines=55 insns=10 entries_hooked_direct=0
+    JUMPS: 0x460668:Plant::UpdateTorchwood+0x58
+
+### 00798525 FUN_00798525 lines=39 insns=209 entries_hooked_direct=2
+    HOOK 0043B749 jmp in CutScene::AddFlowerPots+0x59
+    HOOK 0043B749 jmp->PVZ in CutScene::AddFlowerPots+0x59
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x798a7e:loc_00798A7E, 0x43b74f:CutScene::AddFlowerPots+0x5f
+
+### 00798816 FUN_00798816 lines=14 insns=3 entries_hooked_direct=0
+    JUMPS: 0x532b64:Zombie::RemoveColdEffects+0x24
+
+### 00798830 FUN_00798830 lines=20 insns=5 entries_hooked_direct=0
+    JUMPS: 0x797926:loc_00797926
+
+### 0079884F FUN_0079884f lines=20 insns=45 entries_hooked_direct=2
+    HOOK 00463248 jmp in Plant::UpdateAbilities+0xf8
+    HOOK 00463248 jmp->PVZ in Plant::UpdateAbilities+0xf8
+    CALLS: 0x4679b0:Plant::Die
+    JUMPS: 0x7a1574:loc_007A1574, 0x79e9ff:loc_0079E9FF, 0x46324f:Plant::UpdateAbilities+0xff
+
+### 007988F0 FUN_007988f0 lines=22 insns=7 entries_hooked_direct=0
+    JUMPS: 0x794b0b:loc_00794B0B, 0x45dc59:Plant::PlantInitialize+0xf9
+
+### 00798A04 FUN_00798a04 lines=18 insns=11 entries_hooked_direct=0
+    JUMPS: 0x799592:loc_00799592
+
+### 00798A3A FUN_00798a3a lines=18 insns=15 entries_hooked_direct=0
+    JUMPS: 0x7d0807:loc_007D0807
+
+### 00798A7E thunk_FUN_00798c7e lines=43 insns=1 entries_hooked_direct=0
+    JUMPS: 0x798c7e:loc_00798C7E
+
+### 00798BB0 FUN_00798bb0 lines=56 insns=73 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x798c74:loc_00798C74, 0x794aab:loc_00794AAB
+
+### 00798C7E FUN_00798c7e lines=43 insns=88 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x43b759:CutScene::AddFlowerPots+0x69, 0x798a87:loc_00798A87
+
+### 00798C95 FUN_00798c95 lines=152 insns=128 entries_hooked_direct=1
+    HOOK 00522FAE jmp in Zombie::ZombieInitialize+0xa2e
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix, 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce, 0x798dd1:loc_00798DD1
+
+### 00798E6E FUN_00798e6e lines=75 insns=68 entries_hooked_direct=0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x453630:LawnApp::PlayFoley
+    JUMPS: 0x798f74:loc_00798F74, 0x52abe8:Zombie::UpdateZombieWalking+0x1a8, 0x52ab44:Zombie::UpdateZombieWalking+0x104, 0x798ebf:loc_00798EBF
+
+### 00798F90 FUN_00798f90 lines=20 insns=7 entries_hooked_direct=0
+    JUMPS: 0x79668c:loc_0079668C
+
+### 00798FB2 FUN_00798fb2 lines=21 insns=7 entries_hooked_direct=0
+    JUMPS: 0x796638:loc_00796638
+
+### 00799026 FUN_00799026 lines=35 insns=66 entries_hooked_direct=0
+    CALLS: 0x651ad8:sub_00651AD8
+    JUMPS: 0x79943e:loc_0079943E
+
+### 00799111 FUN_00799111 lines=28 insns=32 entries_hooked_direct=2
+    HOOK 00527567 jmp in Zombie::UpdateZombiePeaHead+0x197
+    HOOK 00527567 jmp->PVZ in Zombie::UpdateZombiePeaHead+0x197
+    CALLS: 0x6397d0:sub_006397D0, 0x40d620:Board::AddProjectile
+    JUMPS: 0x527570:Zombie::UpdateZombiePeaHead+0x1a0, 0x5275b9:Zombie::UpdateZombiePeaHead+0x1e9
+
+### 00799185 FUN_00799185 lines=18 insns=6 entries_hooked_direct=0
+    JUMPS: 0x7d0b2a:loc_007D0B2A
+
+### 00799200 FUN_00799200 lines=22 insns=2 entries_hooked_direct=2
+    HOOK 004162D2 jmp in Board::DrawBackdrop+0x42
+    HOOK 004162D2 jmp->PVZ in Board::DrawBackdrop+0x42
+    JUMPS: 0x4:loc_00000004
+
+### 00799250 FUN_00799250 lines=131 insns=14 entries_hooked_direct=0
+    JUMPS: 0x40a64b:Board::PickBackground+0xfb, 0x40a73a:Board::PickBackground+0x1ea
+
+### 00799290 FUN_00799290 lines=18 insns=10 entries_hooked_direct=2
+    HOOK 0040A5B3 jmp in Board::PickBackground+0x63
+    HOOK 0040A5B3 jmp->PVZ in Board::PickBackground+0x63
+    JUMPS: 0x40a635:Board::PickBackground+0xe5, 0x40a5bd:Board::PickBackground+0x6d
+
+### 0079930C FUN_0079930c lines=20 insns=23 entries_hooked_direct=0
+    JUMPS: 0x7e0411:loc_007E0411
+
+### 00799374 FUN_00799374 lines=20 insns=23 entries_hooked_direct=0
+    JUMPS: 0x7e0455:loc_007E0455
+
+### 007993DC thunk_FUN_007a1641 lines=20 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7a1641:loc_007A1641
+
+### 007993E5 FUN_007993e5 lines=21 insns=3 entries_hooked_direct=0
+    JUMPS: 0x797aff:loc_00797AFF
+
+### 007993F3 FUN_007993f3 lines=21 insns=17 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x7e2318:loc_007E2318
+
+### 0079943E FUN_0079943e lines=10 insns=2 entries_hooked_direct=0
+    JUMPS: 0x7e22cc:loc_007E22CC
+
+### 0079944A FUN_0079944a lines=18 insns=11 entries_hooked_direct=0
+    JUMPS: 0x7994a6:loc_007994A6
+
+### 00799481 FUN_00799481 lines=17 insns=8 entries_hooked_direct=0
+    JUMPS: 0x4672bb:Plant::Fire+0x4bb
+
+### 007994B1 FUN_007994b1 lines=23 insns=9 entries_hooked_direct=2
+    HOOK 0045F939 jmp in Plant::UpdateShooter+0x99
+    HOOK 0045F939 jmp->PVZ in Plant::UpdateShooter+0x99
+    JUMPS: 0x45f93e:Plant::UpdateShooter+0x9e
+
+### 007994D6 FUN_007994d6 lines=106 insns=40 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x799588:loc_00799588, 0x52ae71:Zombie::Update+0x11, 0x7997ed:loc_007997ED
+
+### 0079958D thunk_FUN_007973e6 lines=70 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7973e6:loc_007973E6
+
+### 00799592 FUN_00799592 lines=17 insns=5 entries_hooked_direct=0
+    JUMPS: 0x798a3a:loc_00798A3A
+
+### 007995A9 FUN_007995a9 lines=11 insns=23 entries_hooked_direct=2
+    HOOK 00651BFC jmp in sub_00651BFC+0x0
+    HOOK 00651BFC jmp->PVZ in sub_00651BFC+0x0
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x7995e5:loc_007995E5, 0x651cb6:slack_00651CB6
+
+### 007995EA FUN_007995ea lines=117 insns=19 entries_hooked_direct=2
+    HOOK 00464A3A jmp in Plant::UpdateShooting+0x21a
+    HOOK 00464A3A jmp->PVZ in Plant::UpdateShooting+0x21a
+    JUMPS: 0x464a3f:Plant::UpdateShooting+0x21f
+
+### 00799640 FUN_00799640 lines=24 insns=23 entries_hooked_direct=2
+    HOOK 00651CCA jmp in sub_00651CCA+0x0
+    HOOK 00651CCA jmp->PVZ in sub_00651CCA+0x0
+    CALLS: 0x651ad8:sub_00651AD8
+    JUMPS: 0x651d7a:slack_00651D7A
+
+### 0079969D thunk_FUN_007998c0 lines=88 insns=1 entries_hooked_direct=2
+    HOOK 00467685 jmp in Plant::FindTargetZombie+0xc5
+    HOOK 00467685 jmp->PVZ in Plant::FindTargetZombie+0xc5
+    JUMPS: 0x7998c0:loc_007998C0
+
+### 007996A6 FUN_007996a6 lines=89 insns=3 entries_hooked_direct=0
+    JUMPS: 0x46768a:Plant::FindTargetZombie+0xca
+
+### 00799769 FUN_00799769 lines=209 insns=5 entries_hooked_direct=2
+    HOOK 00416EEC jmp in Board::DrawGameObjects+0x66c
+    HOOK 00416EEC jmp->PVZ in Board::DrawGameObjects+0x66c
+    JUMPS: 0x7a1346:loc_007A1346
+
+### 00799782 FUN_00799782 lines=211 insns=1 entries_hooked_direct=0
+    JUMPS: 0x416ef1:Board::DrawGameObjects+0x671
+
+### 00799787 FUN_00799787 lines=15 insns=7 entries_hooked_direct=2
+    HOOK 00426B7B jmp in Challenge::DrawWeather+0x5b
+    HOOK 00426B7B jmp->PVZ in Challenge::DrawWeather+0x5b
+    JUMPS: 0x426b80:Challenge::DrawWeather+0x60
+
+### 0079979D FUN_0079979d lines=35 insns=5 entries_hooked_direct=2
+    HOOK 00426B45 jmp in Challenge::DrawWeather+0x25
+    HOOK 00426B45 jmp->PVZ in Challenge::DrawWeather+0x25
+    JUMPS: 0x426b4e:Challenge::DrawWeather+0x2e
+
+### 007997B9 FUN_007997b9 lines=147 insns=7 entries_hooked_direct=2
+    HOOK 004246D9 jmp in Challenge::Update+0x29
+    HOOK 004246D9 jmp->PVZ in Challenge::Update+0x29
+    CALLS: 0x423670:Challenge::UpdateStormyNight
+    JUMPS: 0x4246e2:Challenge::Update+0x32
+
+### 007997D3 FUN_007997d3 lines=114 insns=7 entries_hooked_direct=2
+    HOOK 00424739 jmp in Challenge::Update+0x89
+    HOOK 00424739 jmp->PVZ in Challenge::Update+0x89
+    CALLS: 0x42c340:Challenge::UpdateRain
+    JUMPS: 0x424742:Challenge::Update+0x92
+
+### 007997ED FUN_007997ed lines=96 insns=41 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x79e6ff:loc_0079E6FF, 0x52ae71:Zombie::Update+0x11, 0x79958d:loc_0079958D
+
+### 007998C0 FUN_007998c0 lines=88 insns=12 entries_hooked_direct=0
+    JUMPS: 0x7996a6:loc_007996A6, 0x467698:Plant::FindTargetZombie+0xd8
+
+### 007998EF FUN_007998ef lines=245 insns=26 entries_hooked_direct=2
+    HOOK 0040B095 jmp in Board::InitLevel+0x105
+    HOOK 0040B095 jmp->PVZ in Board::InitLevel+0x105
+    JUMPS: 0x40b0a7:Board::InitLevel+0x117
+
+### 0079C000 FUN_0079c000 lines=16 insns=11 entries_hooked_direct=1
+    HOOK 0047D963 call in sub_0047D963+0x0
+    CALLS: 0x404420:AlmanacDialog::MouseDown+0x720, 0x79c100:FUN_0079c100
+
+### 0079C100 FUN_0079c100 lines=21 insns=21 entries_hooked_direct=0
+    CALLS: 0x404450:AlmanacDialog::MouseDown+0x750, 0x59a980:sub_0059A980, 0x59a8c0:sub_0059A8C0, 0x404420:AlmanacDialog::MouseDown+0x720
+
+### 0079D2DA thunk_FUN_00796806 lines=67 insns=1 entries_hooked_direct=0
+    JUMPS: 0x796806:loc_00796806
+
+### 0079D2E4 FUN_0079d2e4 lines=10 insns=2 entries_hooked_direct=0
+    JUMPS: 0x797f9d:loc_00797F9D
+
+### 0079D2EE FUN_0079d2ee lines=70 insns=66 entries_hooked_direct=0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x453630:LawnApp::PlayFoley
+    JUMPS: 0x7ab0f4:loc_007AB0F4, 0x79d3e5:loc_0079D3E5, 0x52abe8:Zombie::UpdateZombieWalking+0x1a8, 0x52ab44:Zombie::UpdateZombieWalking+0x104, 0x79d330:loc_0079D330
+
+### 0079D421 thunk_FUN_007e206d lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7e206d:loc_007E206D
+
+### 0079D42C FUN_0079d42c lines=158 insns=195 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x5228a9:Zombie::ZombieInitialize+0x329
+
+### 0079D774 FUN_0079d774 lines=79 insns=79 entries_hooked_direct=0
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079DAC3 thunk_FUN_0079e2c5 lines=23 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79e2c5:loc_0079E2C5
+
+### 0079DAC9 thunk_FUN_0079e284 lines=19 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79e284:loc_0079E284
+
+### 0079DAD0 FUN_0079dad0 lines=20 insns=4 entries_hooked_direct=0
+    JUMPS: 0x796682:loc_00796682
+
+### 0079DAE5 FUN_0079dae5 lines=10 insns=2 entries_hooked_direct=2
+    HOOK 0052F01F jmp in Zombie::ApplyAnimRate+0x2f
+    HOOK 0052F01F jmp->PVZ in Zombie::ApplyAnimRate+0x2f
+    JUMPS: 0x797f1a:loc_00797F1A
+
+### 0079DAEF FUN_0079daef lines=16 insns=3 entries_hooked_direct=0
+    JUMPS: 0x7d0250:loc_007D0250
+
+### 0079DAFE FUN_0079dafe lines=10 insns=5 entries_hooked_direct=0
+    JUMPS: 0x79db0f:loc_0079DB0F, 0x797e92:loc_00797E92
+
+### 0079DB17 FUN_0079db17 lines=92 insns=158 entries_hooked_direct=2
+    HOOK 00522805 jmp in Zombie::ZombieInitialize+0x285
+    HOOK 00522805 jmp->PVZ in Zombie::ZombieInitialize+0x285
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x473a40:Reanimation::AssignRenderGroupToPrefix, 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x79e66a:loc_0079E66A, 0x79dbce:loc_0079DBCE, 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079DBB2 FUN_0079dbb2 lines=57 insns=1 entries_hooked_direct=0
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079DD70 FUN_0079dd70 lines=85 insns=85 entries_hooked_direct=0
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x533000:Zombie::AttachShield, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x7d910c:loc_007D910C
+
+### 0079DEB9 FUN_0079deb9 lines=80 insns=80 entries_hooked_direct=0
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079E000 thunk_FUN_007a1780 lines=16 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7a1780:loc_007A1780
+
+### 0079E006 FUN_0079e006 lines=28 insns=19 entries_hooked_direct=0
+    JUMPS: 0x409887:Board::PickZombieWaves+0x5a7, 0x7e12ea:loc_007E12EA, 0x7a1308:loc_007A1308
+
+### 0079E051 thunk_FUN_00409887 lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x409887:Board::PickZombieWaves+0x5a7
+
+### 0079E23E FUN_0079e23e lines=16 insns=13 entries_hooked_direct=0
+    CALLS: 0x7e2040:FUN_007e2040
+
+### 0079E270 FUN_0079e270 lines=17 insns=6 entries_hooked_direct=2
+    HOOK 0052AF17 jmp in Zombie::Update+0xb7
+    HOOK 0052AF17 jmp->PVZ in Zombie::Update+0xb7
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x7e06ab:loc_007E06AB
+
+### 0079E284 FUN_0079e284 lines=19 insns=4 entries_hooked_direct=0
+    JUMPS: 0x79dad0:loc_0079DAD0
+
+### 0079E29D FUN_0079e29d lines=16 insns=7 entries_hooked_direct=0
+    JUMPS: 0x795e4e:loc_00795E4E
+
+### 0079E2C5 FUN_0079e2c5 lines=23 insns=5 entries_hooked_direct=0
+    JUMPS: 0x79dac9:loc_0079DAC9
+
+### 0079E2DA FUN_0079e2da lines=81 insns=85 entries_hooked_direct=1
+    HOOK 00523E0B jmp in Zombie::ZombieInitialize+0x188b
+    CALLS: 0x473490:Reanimation::SetImageOverride, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079E415 FUN_0079e415 lines=79 insns=81 entries_hooked_direct=2
+    HOOK 00523E26 jmp in Zombie::ZombieInitialize+0x18a6
+    HOOK 00523E26 jmp->PVZ in Zombie::ZombieInitialize+0x18a6
+    CALLS: 0x473490:Reanimation::SetImageOverride, 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079E557 FUN_0079e557 lines=29 insns=23 entries_hooked_direct=2
+    HOOK 00523FD6 jmp in Zombie::ZombieInitialize+0x1a56
+    HOOK 00523FD6 jmp->PVZ in Zombie::ZombieInitialize+0x1a56
+    JUMPS: 0x79e5b3:loc_0079E5B3, 0x523fdc:Zombie::ZombieInitialize+0x1a5c
+
+### 0079E66A FUN_0079e66a lines=150 insns=20 entries_hooked_direct=0
+    CALLS: 0x533000:Zombie::AttachShield
+    JUMPS: 0x79dbb2:loc_0079DBB2, 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 0079E6DD FUN_0079e6dd lines=19 insns=7 entries_hooked_direct=2
+    HOOK 0052B1B4 jmp in Zombie::UpdateActions+0xa4
+    HOOK 0052B1B4 jmp->PVZ in Zombie::UpdateActions+0xa4
+    JUMPS: 0x52b1ba:Zombie::UpdateActions+0xaa
+
+### 0079E6FF FUN_0079e6ff lines=78 insns=80 entries_hooked_direct=0
+    CALLS: 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x79989f:loc_0079989F
+
+### 0079E900 FUN_0079e900 lines=16 insns=12 entries_hooked_direct=2
+    HOOK 0045EB44 jmp in Plant::GetDamageRangeFlags+0x34
+    HOOK 0045EB44 jmp->PVZ in Plant::GetDamageRangeFlags+0x34
+    JUMPS: 0x45eb49:Plant::GetDamageRangeFlags+0x39
+
+### 0079E929 FUN_0079e929 lines=88 insns=12 entries_hooked_direct=0
+    JUMPS: 0x7966ec:loc_007966EC, 0x52ae71:Zombie::Update+0x11
+
+### 0079E975 FUN_0079e975 lines=56 insns=10 entries_hooked_direct=2
+    HOOK 004672F1 jmp in Plant::Fire+0x4f1
+    HOOK 004672F1 jmp->PVZ in Plant::Fire+0x4f1
+    JUMPS: 0x4672f6:Plant::Fire+0x4f6, 0x467345:Plant::Fire+0x545
+
+### 0079E9A0 FUN_0079e9a0 lines=20 insns=5 entries_hooked_direct=2
+    HOOK 0045EB13 jmp in Plant::GetDamageRangeFlags+0x3
+    HOOK 0045EB13 jmp->PVZ in Plant::GetDamageRangeFlags+0x3
+    JUMPS: 0x45eb18:Plant::GetDamageRangeFlags+0x8
+
+### 0079E9B3 FUN_0079e9b3 lines=19 insns=9 entries_hooked_direct=0
+    CALLS: 0x46ecb0:Projectile::ConvertToFireball
+    JUMPS: 0x65164d:slack_0065164D
+
+### 0079E9D6 FUN_0079e9d6 lines=73 insns=9 entries_hooked_direct=0
+    JUMPS: 0x7a1a2f:loc_007A1A2F
+
+### 0079E9FF FUN_0079e9ff lines=37 insns=12 entries_hooked_direct=0
+    JUMPS: 0x7988c9:loc_007988C9
+
+### 007A0000 FUN_007a0000 lines=27 insns=66 entries_hooked_direct=2
+    HOOK 004130BE jmp in Board::SpawnZombieWave+0x1de
+    HOOK 004130BE jmp->PVZ in Board::SpawnZombieWave+0x1de
+    CALLS: 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x4130c4:Board::SpawnZombieWave+0x1e4
+
+### 007A010C FUN_007a010c lines=16 insns=8 entries_hooked_direct=2
+    HOOK 0052AB2A jmp in Zombie::UpdateZombieWalking+0xea
+    HOOK 0052AB2A jmp->PVZ in Zombie::UpdateZombieWalking+0xea
+    JUMPS: 0x52ab37:Zombie::UpdateZombieWalking+0xf7
+
+### 007A0131 FUN_007a0131 lines=15 insns=6 entries_hooked_direct=2
+    HOOK 005271AF jmp in Zombie::UpdateZombieGargantuar+0x49f
+    HOOK 005271AF jmp->PVZ in Zombie::UpdateZombieGargantuar+0x49f
+    JUMPS: 0x5271b6:Zombie::UpdateZombieGargantuar+0x4a6
+
+### 007A014C FUN_007a014c lines=38 insns=12 entries_hooked_direct=1
+    HOOK 005227BF jmp in Zombie::ZombieInitialize+0x23f
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x7a1658:loc_007A1658
+
+### 007A017F FUN_007a017f lines=13 insns=4 entries_hooked_direct=0
+    JUMPS: 0x7a1668:loc_007A1668
+
+### 007A018F FUN_007a018f lines=13 insns=2 entries_hooked_direct=0
+    JUMPS: 0x5227c6:Zombie::ZombieInitialize+0x246
+
+### 007A019E FUN_007a019e lines=456 insns=82 entries_hooked_direct=2
+    HOOK 00522DC4 jmp in Zombie::ZombieInitialize+0x844
+    HOOK 00522DC4 jmp->PVZ in Zombie::ZombieInitialize+0x844
+    CALLS: 0x5af400:sub_005AF400, 0x52ae40:Zombie::IsOnBoard, 0x473490:Reanimation::SetImageOverride
+    JUMPS: 0x7a027c:loc_007A027C, 0x7a02b3:loc_007A02B3, 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 007A02FE FUN_007a02fe lines=18 insns=6 entries_hooked_direct=2
+    HOOK 00526ECF jmp in Zombie::UpdateZombieGargantuar+0x1bf
+    HOOK 00526ECF jmp->PVZ in Zombie::UpdateZombieGargantuar+0x1bf
+    JUMPS: 0x526ed6:Zombie::UpdateZombieGargantuar+0x1c6
+
+### 007A031F FUN_007a031f lines=394 insns=913 entries_hooked_direct=2
+    HOOK 00415B29 jmp in Board::UpdateGame+0x209
+    HOOK 00415B29 jmp->PVZ in Board::UpdateGame+0x209
+    CALLS: 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x7a101b:loc_007A101B, 0x7a1259:loc_007A1259, 0x415b2f:Board::UpdateGame+0x20f
+
+### 007A125E FUN_007a125e lines=23 insns=25 entries_hooked_direct=2
+    HOOK 00527005 jmp in Zombie::UpdateZombieGargantuar+0x2f5
+    HOOK 00527005 jmp->PVZ in Zombie::UpdateZombieGargantuar+0x2f5
+    CALLS: 0x5af400:sub_005AF400, 0x522580:Zombie::ZombieInitialize
+    JUMPS: 0x7a12a1:loc_007A12A1, 0x7a125f:loc_007A125F, 0x52700d:Zombie::UpdateZombieGargantuar+0x2fd
+
+### 007A12BD FUN_007a12bd lines=16 insns=9 entries_hooked_direct=2
+    HOOK 0052B238 jmp in Zombie::UpdateActions+0x128
+    HOOK 0052B238 jmp->PVZ in Zombie::UpdateActions+0x128
+    JUMPS: 0x52b23e:Zombie::UpdateActions+0x12e
+
+### 007A12EA FUN_007a12ea lines=15 insns=5 entries_hooked_direct=0
+    JUMPS: 0x4094c4:Board::PickZombieWaves+0x1e4
+
+### 007A1308 FUN_007a1308 lines=16 insns=6 entries_hooked_direct=0
+    JUMPS: 0x7e12ea:loc_007E12EA, 0x79e051:loc_0079E051
+
+### 007A1323 FUN_007a1323 lines=21 insns=9 entries_hooked_direct=0
+    JUMPS: 0x7e202d:loc_007E202D, 0x7e2021:loc_007E2021
+
+### 007A1346 FUN_007a1346 lines=219 insns=5 entries_hooked_direct=0
+    JUMPS: 0x799782:loc_00799782, 0x416f09:Board::DrawGameObjects+0x689
+
+### 007A135C FUN_007a135c lines=15 insns=4 entries_hooked_direct=0
+    JUMPS: 0x40a635:Board::PickBackground+0xe5
+
+### 007A1370 thunk_FUN_007a1702 lines=118 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7a1702:loc_007A1702
+
+### 007A1459 FUN_007a1459 lines=71 insns=7 entries_hooked_direct=2
+    HOOK 00525FA4 jmp in Zombie::UpdateZombiePolevaulter+0x1e4
+    HOOK 00525FA4 jmp->PVZ in Zombie::UpdateZombiePolevaulter+0x1e4
+    JUMPS: 0x525faa:Zombie::UpdateZombiePolevaulter+0x1ea
+
+### 007A147C FUN_007a147c lines=43 insns=69 entries_hooked_direct=2
+    HOOK 0045E204 jmp in Plant::PlantInitialize+0x6a4
+    HOOK 0045E204 jmp->PVZ in Plant::PlantInitialize+0x6a4
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x45e20b:Plant::PlantInitialize+0x6ab
+
+### 007A1574 FUN_007a1574 lines=42 insns=44 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x7a3000:loc_007A3000, 0x46324f:Plant::UpdateAbilities+0xff
+
+### 007A1628 FUN_007a1628 lines=22 insns=5 entries_hooked_direct=1
+    HOOK 00651E13 jmp in sub_00651E13+0x0
+    JUMPS: 0x651e19:slack_00651E19
+
+### 007A1641 FUN_007a1641 lines=20 insns=5 entries_hooked_direct=0
+    JUMPS: 0x7993e5:loc_007993E5
+
+### 007A1658 FUN_007a1658 lines=17 insns=3 entries_hooked_direct=0
+    JUMPS: 0x7a017f:loc_007A017F
+
+### 007A1668 FUN_007a1668 lines=16 insns=3 entries_hooked_direct=0
+    JUMPS: 0x7a018f:loc_007A018F
+
+### 007A1678 FUN_007a1678 lines=21 insns=9 entries_hooked_direct=1
+    HOOK 0052B448 jmp in Zombie::UpdatePlaying+0x108
+    JUMPS: 0x7a168e:loc_007A168E, 0x52b451:Zombie::UpdatePlaying+0x111
+
+### 007A1699 FUN_007a1699 lines=21 insns=9 entries_hooked_direct=2
+    HOOK 0052B464 jmp in Zombie::UpdatePlaying+0x124
+    HOOK 0052B464 jmp->PVZ in Zombie::UpdatePlaying+0x124
+    JUMPS: 0x7a16af:loc_007A16AF, 0x52b46d:Zombie::UpdatePlaying+0x12d
+
+### 007A16BA FUN_007a16ba lines=21 insns=9 entries_hooked_direct=2
+    HOOK 0052B41F jmp in Zombie::UpdatePlaying+0xdf
+    HOOK 0052B41F jmp->PVZ in Zombie::UpdatePlaying+0xdf
+    JUMPS: 0x7a16d0:loc_007A16D0, 0x52b428:Zombie::UpdatePlaying+0xe8
+
+### 007A16DB FUN_007a16db lines=10 insns=6 entries_hooked_direct=0
+    JUMPS: 0x7a19a5:loc_007A19A5, 0x797ec1:loc_00797EC1
+
+### 007A1702 FUN_007a1702 lines=118 insns=51 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x52ae71:Zombie::Update+0x11
+
+### 007A174C FUN_007a174c lines=16 insns=3 entries_hooked_direct=0
+    JUMPS: 0x79735e:loc_0079735E
+
+### 007A175E FUN_007a175e lines=84 insns=7 entries_hooked_direct=0
+    JUMPS: 0x797387:loc_00797387
+
+### 007A1780 FUN_007a1780 lines=16 insns=5 entries_hooked_direct=0
+    JUMPS: 0x79e006:loc_0079E006
+
+### 007A179A FUN_007a179a lines=364 insns=47 entries_hooked_direct=2
+    HOOK 0048778B jmp in DrawSeedPacket+0x9b
+    HOOK 0048778B jmp->PVZ in DrawSeedPacket+0x9b
+    JUMPS: 0x487790:DrawSeedPacket+0xa0, 0x4877fb:DrawSeedPacket+0x10b
+
+### 007A1863 FUN_007a1863 lines=138 insns=42 entries_hooked_direct=1
+    HOOK 0046E07B jmp in Projectile::DoImpact+0x7b
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x7a18fb:loc_007A18FB, 0x7a1a29:loc_007A1A29
+
+### 007A1906 FUN_007a1906 lines=72 insns=33 entries_hooked_direct=0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x453630:LawnApp::PlayFoley, 0x5317c0:Zombie::TakeDamage
+    JUMPS: 0x7a1957:loc_007A1957, 0x46e080:Projectile::DoImpact+0x80
+
+### 007A1986 FUN_007a1986 lines=23 insns=6 entries_hooked_direct=2
+    HOOK 004672B5 jmp in Plant::Fire+0x4b5
+    HOOK 004672B5 jmp->PVZ in Plant::Fire+0x4b5
+    JUMPS: 0x7989d5:loc_007989D5
+
+### 007A19A5 FUN_007a19a5 lines=32 insns=11 entries_hooked_direct=0
+    JUMPS: 0x797eac:loc_00797EAC
+
+### 007A19C7 FUN_007a19c7 lines=10 insns=7 entries_hooked_direct=0
+    JUMPS: 0x797eea:loc_00797EEA
+
+### 007A19ED FUN_007a19ed lines=69 insns=9 entries_hooked_direct=2
+    HOOK 0045B7A9 jmp in Music::StartGameMusic+0x39
+    HOOK 0045B7A9 jmp->PVZ in Music::StartGameMusic+0x39
+    JUMPS: 0x45b7af:Music::StartGameMusic+0x3f
+
+### 007A1A1A FUN_007a1a1a lines=10 insns=2 entries_hooked_direct=0
+    JUMPS: 0x796730:loc_00796730
+
+### 007A1A29 thunk_FUN_0079e9d6 lines=73 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79e9d6:loc_0079E9D6
+
+### 007A1A2F FUN_007a1a2f lines=66 insns=5 entries_hooked_direct=0
+    JUMPS: 0x7a1906:loc_007A1906
+
+### 007A1A4B FUN_007a1a4b lines=65 insns=7 entries_hooked_direct=2
+    HOOK 00458832 jmp in LawnMower::Update+0x152
+    HOOK 00458832 jmp->PVZ in LawnMower::Update+0x152
+    JUMPS: 0x458838:LawnMower::Update+0x158
+
+### 007A3000 FUN_007a3000 lines=52 insns=29 entries_hooked_direct=0
+    JUMPS: 0x7a1621:loc_007A1621
+
+### 007AB000 FUN_007ab000 lines=10 insns=66 entries_hooked_direct=2
+    HOOK 0052AB37 jmp in Zombie::UpdateZombieWalking+0xf7
+    HOOK 0052AB37 jmp->PVZ in Zombie::UpdateZombieWalking+0xf7
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x453630:LawnApp::PlayFoley
+    JUMPS: 0x798e6e:loc_00798E6E, 0x79d2da:loc_0079D2DA, 0x7ab106:loc_007AB106, 0x52abe8:Zombie::UpdateZombieWalking+0x1a8, 0x52ab44:Zombie::UpdateZombieWalking+0x104, 0x7ab051:loc_007AB051
+
+### 007AB11D FUN_007ab11d lines=75 insns=42 entries_hooked_direct=2
+    HOOK 00523541 jmp in Zombie::ZombieInitialize+0xfc1
+    HOOK 00523541 jmp->PVZ in Zombie::ZombieInitialize+0xfc1
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x473a40:Reanimation::AssignRenderGroupToPrefix
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 007AB1B7 FUN_007ab1b7 lines=162 insns=5 entries_hooked_direct=1
+    HOOK 00523537 jmp in Zombie::ZombieInitialize+0xfb7
+    JUMPS: 0x52353c:Zombie::ZombieInitialize+0xfbc
+
+### 007AB1DA thunk_FUN_007ab1e3 lines=47 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7ab1e3:loc_007AB1E3
+
+### 007AB1E3 FUN_007ab1e3 lines=47 insns=3 entries_hooked_direct=0
+    JUMPS: 0x52ad71:Zombie::UpdateZombiePosition+0x41
+
+### 007D0000 FUN_007d0000 lines=15 insns=19 entries_hooked_direct=0
+    CALLS: 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x7d005a:loc_007D005A
+
+### 007D00B0 FUN_007d00b0 lines=9 insns=5 entries_hooked_direct=0
+
+### 007D00D0 FUN_007d00d0 lines=9 insns=4 entries_hooked_direct=0
+
+### 007D0150 FUN_007d0150 lines=20 insns=9 entries_hooked_direct=2
+    HOOK 00522775 jmp in Zombie::ZombieInitialize+0x1f5
+    HOOK 00522775 jmp->PVZ in Zombie::ZombieInitialize+0x1f5
+    JUMPS: 0x52277b:Zombie::ZombieInitialize+0x1fb, 0x7d015f:loc_007D015F
+
+### 007D01A0 FUN_007d01a0 lines=15 insns=17 entries_hooked_direct=0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem
+
+### 007D0250 FUN_007d0250 lines=16 insns=7 entries_hooked_direct=0
+    JUMPS: 0x79dafe:loc_0079DAFE, 0x79db0d:loc_0079DB0D
+
+### 007D0422 FUN_007d0422 lines=80 insns=54 entries_hooked_direct=1
+    HOOK 00651DAD jmp in sub_00651DAD+0x0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x651db2:slack_00651DB2
+
+### 007D04FA FUN_007d04fa lines=10 insns=2 entries_hooked_direct=2
+    HOOK 005227B5 jmp in Zombie::ZombieInitialize+0x235
+    HOOK 005227B5 jmp->PVZ in Zombie::ZombieInitialize+0x235
+    JUMPS: 0x7d0b1e:loc_007D0B1E
+
+### 007D050A thunk_FUN_007a014c lines=38 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7d0b0a:loc_007D0B0A
+
+### 007D0516 thunk_FUN_007a014c lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x5227bf:Zombie::ZombieInitialize+0x23f
+
+### 007D051B FUN_007d051b lines=167 insns=14 entries_hooked_direct=2
+    HOOK 0040A646 jmp in Board::PickBackground+0xf6
+    HOOK 0040A646 jmp->PVZ in Board::PickBackground+0xf6
+    JUMPS: 0x799250:loc_00799250, 0x40a6f4:Board::PickBackground+0x1a4
+
+### 007D05AB FUN_007d05ab lines=44 insns=93 entries_hooked_direct=2
+    HOOK 004666A0 jmp in Plant::DoSpecial+0x0
+    HOOK 004666A0 jmp->PVZ in Plant::DoSpecial+0x0
+    CALLS: 0x518a70:TodParticleHolder::AllocParticleSystem, 0x41d8a0:Board::KillAllZombiesInRadius
+    JUMPS: 0x7d064a:loc_007D064A, 0x7d0691:loc_007D0691, 0x7d06f6:loc_007D06F6, 0x4666a6:Plant::DoSpecial+0x6
+
+### 007D0702 FUN_007d0702 lines=18 insns=6 entries_hooked_direct=2
+    HOOK 00533377 jmp in Zombie::PlayDeathAnim+0x137
+    HOOK 00533377 jmp->PVZ in Zombie::PlayDeathAnim+0x137
+    JUMPS: 0x53337e:Zombie::PlayDeathAnim+0x13e
+
+### 007D0723 FUN_007d0723 lines=29 insns=7 entries_hooked_direct=0
+    JUMPS: 0x7992ba:loc_007992BA
+
+### 007D0747 FUN_007d0747 lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7e1a2b:loc_007E1A2B
+
+### 007D074C FUN_007d074c lines=202 insns=21 entries_hooked_direct=2
+    HOOK 00522B69 jmp in Zombie::ZombieInitialize+0x5e9
+    HOOK 00522B69 jmp->PVZ in Zombie::ZombieInitialize+0x5e9
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix
+    JUMPS: 0x522b6e:Zombie::ZombieInitialize+0x5ee, 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 007D07B4 FUN_007d07b4 lines=26 insns=5 entries_hooked_direct=2
+    HOOK 0040E215 jmp in Board::CanPlantAt+0x1f5
+    HOOK 0040E215 jmp->PVZ in Board::CanPlantAt+0x1f5
+    JUMPS: 0x40e21e:Board::CanPlantAt+0x1fe
+
+### 007D07CB FUN_007d07cb lines=72 insns=5 entries_hooked_direct=0
+    JUMPS: 0x7e0f91:loc_007E0F91
+
+### 007D07E2 FUN_007d07e2 lines=20 insns=4 entries_hooked_direct=0
+    JUMPS: 0x7e1fa0:loc_007E1FA0
+
+### 007D07F1 FUN_007d07f1 lines=11 insns=5 entries_hooked_direct=2
+    HOOK 00534E10 jmp in Zombie::BossSpawnContact+0x50
+    HOOK 00534E10 jmp->PVZ in Zombie::BossSpawnContact+0x50
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x7d0b2f:loc_007D0B2F
+
+### 007D0802 FUN_007d0802 lines=18 insns=1 entries_hooked_direct=0
+    JUMPS: 0x798a04:loc_00798A04
+
+### 007D0807 FUN_007d0807 lines=18 insns=11 entries_hooked_direct=0
+    JUMPS: 0x534e15:Zombie::BossSpawnContact+0x55
+
+### 007D082A FUN_007d082a lines=108 insns=44 entries_hooked_direct=1
+    HOOK 0065146E jmp in sub_0065146E+0x0
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x7e2040:FUN_007e2040, 0x5af400:sub_005AF400
+    JUMPS: 0x7d08aa:loc_007D08AA, 0x523e4e:Zombie::ZombieInitialize+0x18ce, 0x7d084c:loc_007D084C, 0x7d08a5:loc_007D08A5
+
+### 007D08A5 FUN_007d08a5 lines=14 insns=1 entries_hooked_direct=0
+    JUMPS: 0x79e543:loc_0079E543
+
+### 007D08AA FUN_007d08aa lines=100 insns=158 entries_hooked_direct=0
+    CALLS: 0x5331c0:Zombie::ReanimShowPrefix, 0x52ae40:Zombie::IsOnBoard, 0x473280:Reanimation::SetFramesForLayer, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix, 0x524370:Zombie::LoadPlainZombieReanim
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 007D0B0A thunk_FUN_007a014c lines=38 insns=1 entries_hooked_direct=0
+    JUMPS: 0x5227bf:Zombie::ZombieInitialize+0x23f
+
+### 007D0B1E FUN_007d0b1e lines=18 insns=2 entries_hooked_direct=0
+    JUMPS: 0x799185:loc_00799185
+
+### 007D0B2A thunk_FUN_007a014c lines=38 insns=1 entries_hooked_direct=0
+    JUMPS: 0x7d050a:loc_007D050A
+
+### 007D0B2F FUN_007d0b2f lines=17 insns=7 entries_hooked_direct=0
+    JUMPS: 0x7d0802:loc_007D0802
+
+### 007D9000 FUN_007d9000 lines=197 insns=87 entries_hooked_direct=2
+    HOOK 0052289B jmp in Zombie::ZombieInitialize+0x31b
+    HOOK 0052289B jmp->PVZ in Zombie::ZombieInitialize+0x31b
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x473a40:Reanimation::AssignRenderGroupToPrefix, 0x5af400:sub_005AF400
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce, 0x79deb9:loc_0079DEB9, 0x7d913a:loc_007D913A, 0x79dd70:loc_0079DD70
+
+### 007D9117 FUN_007d9117 lines=17 insns=5 entries_hooked_direct=1
+    HOOK 00522D52 jmp in Zombie::ZombieInitialize+0x7d2
+    JUMPS: 0x796463:loc_00796463
+
+### 007D913A FUN_007d913a lines=61 insns=6 entries_hooked_direct=0
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x533000:Zombie::AttachShield
+    JUMPS: 0x523e4e:Zombie::ZombieInitialize+0x18ce
+
+### 007E0206 FUN_007e0206 lines=10 insns=2 entries_hooked_direct=0
+    JUMPS: 0x6512ef:slack_006512EF
+
+### 007E0260 FUN_007e0260 lines=46 insns=81 entries_hooked_direct=1
+    HOOK 005227FD jmp in Zombie::ZombieInitialize+0x27d
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x5331c0:Zombie::ReanimShowPrefix, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix, 0x533000:Zombie::AttachShield
+    JUMPS: 0x522810:Zombie::ZombieInitialize+0x290
+
+### 007E03A0 FUN_007e03a0 lines=13 insns=2 entries_hooked_direct=1
+    HOOK 006512E3 jmp in sub_006512E3+0x0
+    JUMPS: 0x7e0206:loc_007E0206
+
+### 007E03A8 FUN_007e03a8 lines=27 insns=5 entries_hooked_direct=2
+    HOOK 0052B1F9 jmp in Zombie::UpdateActions+0xe9
+    HOOK 0052B1F9 jmp->PVZ in Zombie::UpdateActions+0xe9
+    JUMPS: 0x52b1ff:Zombie::UpdateActions+0xef
+
+### 007E03C1 FUN_007e03c1 lines=19 insns=22 entries_hooked_direct=2
+    HOOK 00412CAA jmp in Board::SpawnZombiesFromSky+0x7a
+    HOOK 00412CAA jmp->PVZ in Board::SpawnZombiesFromSky+0x7a
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x412cb0:Board::SpawnZombiesFromSky+0x80
+
+### 007E0401 FUN_007e0401 lines=11 insns=4 entries_hooked_direct=2
+    HOOK 004263CC jmp in Challenge::WhackAZombieSpawning+0x3dc
+    HOOK 004263CC jmp->PVZ in Challenge::WhackAZombieSpawning+0x3dc
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x79930c:loc_0079930C
+
+### 007E0411 FUN_007e0411 lines=19 insns=20 entries_hooked_direct=0
+    JUMPS: 0x4263d2:Challenge::WhackAZombieSpawning+0x3e2
+
+### 007E0445 FUN_007e0445 lines=11 insns=4 entries_hooked_direct=2
+    HOOK 00412DDC jmp in Board::SpawnZombiesFromGraves+0xfc
+    HOOK 00412DDC jmp->PVZ in Board::SpawnZombiesFromGraves+0xfc
+    CALLS: 0x5af400:sub_005AF400
+    JUMPS: 0x799374:loc_00799374
+
+### 007E0455 FUN_007e0455 lines=20 insns=20 entries_hooked_direct=0
+    CALLS: 0x40ddc0:Board::AddZombieInRow
+    JUMPS: 0x412de5:Board::SpawnZombiesFromGraves+0x105
+
+### 007E048D FUN_007e048d lines=24 insns=20 entries_hooked_direct=1
+    HOOK 00651D80 jmp in sub_00651D80+0x0
+    JUMPS: 0x4672bb:Plant::Fire+0x4bb, 0x79758c:loc_0079758C
+
+### 007E04F1 FUN_007e04f1 lines=85 insns=5 entries_hooked_direct=2
+    HOOK 004620C3 jmp in Plant::UpdateMagnetShroom+0x333
+    HOOK 004620C3 jmp->PVZ in Plant::UpdateMagnetShroom+0x333
+    JUMPS: 0x4620c8:Plant::UpdateMagnetShroom+0x338
+
+### 007E0509 FUN_007e0509 lines=46 insns=81 entries_hooked_direct=1
+    HOOK 00522959 jmp in Zombie::ZombieInitialize+0x3d9
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x5331c0:Zombie::ReanimShowPrefix, 0x472f30:Reanimation::FindTrackIndex, 0x453c30:LawnApp::AddReanimation, 0x473bf0:Reanimation::PlayReanim, 0x4055d0:AttachReanim, 0x5125d0:TodScaleRotateTransformMatrix, 0x533000:Zombie::AttachShield
+    JUMPS: 0x79d421:loc_0079D421
+
+### 007E0649 FUN_007e0649 lines=76 insns=6 entries_hooked_direct=3
+    HOOK 00523D0B jmp in Zombie::ZombieInitialize+0x178b
+    HOOK 00651790 jmp in sub_00651790+0x0
+    HOOK 006518C1 jmp in sub_006518C1+0x0
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x533000:Zombie::AttachShield
+    JUMPS: 0x5228a9:Zombie::ZombieInitialize+0x329
+
+### 007E066E FUN_007e066e lines=16 insns=6 entries_hooked_direct=1
+    HOOK 00651E8F jmp in sub_00651E8F+0x0
+    JUMPS: 0x651e95:slack_00651E95
+
+### 007E068B FUN_007e068b lines=16 insns=7 entries_hooked_direct=2
+    HOOK 00425BA2 jmp in Challenge::InitZombieWaves+0x362
+    HOOK 00425BA2 jmp->PVZ in Challenge::InitZombieWaves+0x362
+    JUMPS: 0x425bab:Challenge::InitZombieWaves+0x36b
+
+### 007E06AB FUN_007e06ab lines=21 insns=17 entries_hooked_direct=0
+    JUMPS: 0x52af1c:Zombie::Update+0xbc
+
+### 007E09F1 FUN_007e09f1 lines=72 insns=38 entries_hooked_direct=2
+    HOOK 004268F1 jmp in Challenge::SpawnZombieWave+0xa1
+    HOOK 004268F1 jmp->PVZ in Challenge::SpawnZombieWave+0xa1
+    JUMPS: 0x4268f8:Challenge::SpawnZombieWave+0xa8
+
+### 007E0F8C FUN_007e0f8c lines=72 insns=60 entries_hooked_direct=2
+    HOOK 0040A5F4 jmp in Board::PickBackground+0xa4
+    HOOK 0040A5F4 jmp->PVZ in Board::PickBackground+0xa4
+    JUMPS: 0x7d07cb:loc_007D07CB, 0x7a135c:loc_007A135C
+
+### 007E10C2 FUN_007e10c2 lines=80 insns=71 entries_hooked_direct=2
+    HOOK 004094BB jmp in Board::PickZombieWaves+0x1db
+    HOOK 004094BB jmp->PVZ in Board::PickZombieWaves+0x1db
+    JUMPS: 0x7e1294:loc_007E1294, 0x7a12ea:loc_007A12EA
+
+### 007E129A FUN_007e129a lines=16 insns=1 entries_hooked_direct=2
+    HOOK 00409881 jmp in Board::PickZombieWaves+0x5a1
+    HOOK 00409881 jmp->PVZ in Board::PickZombieWaves+0x5a1
+    JUMPS: 0x79e000:loc_0079E000
+
+### 007E12EA FUN_007e12ea lines=399 insns=2 entries_hooked_direct=0
+    JUMPS: 0x409968:Board::PickZombieWaves+0x688
+
+### 007E12F8 FUN_007e12f8 lines=132 insns=11 entries_hooked_direct=2
+    HOOK 0043AFE6 jmp in CutScene::StartLevelIntro+0x6e6
+    HOOK 0043AFE6 jmp->PVZ in CutScene::StartLevelIntro+0x6e6
+    JUMPS: 0x43afe7:CutScene::StartLevelIntro+0x6e7
+
+### 007E132B FUN_007e132b lines=20 insns=13 entries_hooked_direct=2
+    HOOK 00523622 jmp in Zombie::ZombieInitialize+0x10a2
+    HOOK 00523622 jmp->PVZ in Zombie::ZombieInitialize+0x10a2
+    JUMPS: 0x523628:Zombie::ZombieInitialize+0x10a8
+
+### 007E1737 FUN_007e1737 lines=87 insns=139 entries_hooked_direct=1
+    HOOK 006512E8 jmp in sub_006512E8+0x0
+    CALLS: 0x42a0f0:Challenge::IZombiePlaceZombie
+    JUMPS: 0x7e181a:loc_007E181A, 0x7e17f0:loc_007E17F0, 0x7e1767:loc_007E1767, 0x7e193e:loc_007E193E, 0x7e18c9:loc_007E18C9, 0x7e1780:loc_007E1780, 0x6512ef:slack_006512EF
+
+### 007E194A FUN_007e194a lines=25 insns=18 entries_hooked_direct=2
+    HOOK 00467614 jmp in Plant::FindTargetZombie+0x54
+    HOOK 00467614 jmp->PVZ in Plant::FindTargetZombie+0x54
+    JUMPS: 0x46761a:Plant::FindTargetZombie+0x5a
+
+### 007E1987 FUN_007e1987 lines=31 insns=40 entries_hooked_direct=1
+    HOOK 004614E0 jmp in Plant::UpdateChomper+0x1c0
+    CALLS: 0x5317c0:Zombie::TakeDamage
+    JUMPS: 0x7e1a0f:loc_007E1A0F, 0x4614e5:Plant::UpdateChomper+0x1c5
+
+### 007E1A1E FUN_007e1a1e lines=18 insns=6 entries_hooked_direct=2
+    HOOK 00651E51 jmp in sub_00651E51+0x0
+    HOOK 00651E51 jmp->PVZ in sub_00651E51+0x0
+    JUMPS: 0x7d0723:loc_007D0723, 0x651e58:slack_00651E58
+
+### 007E1A2B FUN_007e1a2b lines=10 insns=1 entries_hooked_direct=0
+    JUMPS: 0x651e58:slack_00651E58
+
+### 007E1B04 FUN_007e1b04 lines=16 insns=6 entries_hooked_direct=1
+    HOOK 005231DA jmp in Zombie::ZombieInitialize+0xc5a
+    CALLS: 0x524370:Zombie::LoadPlainZombieReanim, 0x533000:Zombie::AttachShield
+    JUMPS: 0x79d774:loc_0079D774
+
+### 007E1B36 FUN_007e1b36 lines=149 insns=254 entries_hooked_direct=2
+    HOOK 0040AB97 jmp in Board::InitZombieWavesForLevel+0x87
+    HOOK 0040AB97 jmp->PVZ in Board::InitZombieWavesForLevel+0x87
+    JUMPS: 0x7a1323:loc_007A1323, 0x7e2021:loc_007E2021, 0x7d07e2:loc_007D07E2
+
+### 007E1FA0 FUN_007e1fa0 lines=40 insns=56 entries_hooked_direct=0
+    JUMPS: 0x7e2021:loc_007E2021, 0x40ab9e:Board::InitZombieWavesForLevel+0x8e
+
+### 007E202D FUN_007e202d lines=14 insns=3 entries_hooked_direct=0
+    JUMPS: 0x40ab9e:Board::InitZombieWavesForLevel+0x8e
+
+### 007E2040 FUN_007e2040 lines=18 insns=14 entries_hooked_direct=0
+
+### 007E206D FUN_007e206d lines=80 insns=8 entries_hooked_direct=0
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x79d42c:loc_0079D42C
+
+### 007E208F FUN_007e208f lines=22 insns=6 entries_hooked_direct=2
+    HOOK 0052B25F jmp in Zombie::UpdateActions+0x14f
+    HOOK 0052B25F jmp->PVZ in Zombie::UpdateActions+0x14f
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x796678:loc_00796678
+
+### 007E20A3 FUN_007e20a3 lines=73 insns=8 entries_hooked_direct=0
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x7966e6:loc_007966E6
+
+### 007E20BF FUN_007e20bf lines=19 insns=6 entries_hooked_direct=2
+    HOOK 004679FE jmp in Plant::Die+0x4e
+    HOOK 004679FE jmp->PVZ in Plant::Die+0x4e
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x796400:loc_00796400
+
+### 007E20D3 FUN_007e20d3 lines=17 insns=8 entries_hooked_direct=2
+    HOOK 00416FBF jmp in Board::DrawGameObjects+0x73f
+    HOOK 00416FBF jmp->PVZ in Board::DrawGameObjects+0x73f
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x416fc5:Board::DrawGameObjects+0x745
+
+### 007E20EF FUN_007e20ef lines=399 insns=8 entries_hooked_direct=0
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x79600c:loc_0079600C
+
+### 007E210D FUN_007e210d lines=249 insns=5 entries_hooked_direct=2
+    HOOK 004022D4 jmp in AlmanacDialog::DrawPlants+0x274
+    HOOK 004022D4 jmp->PVZ in AlmanacDialog::DrawPlants+0x274
+    JUMPS: 0x4022d9:AlmanacDialog::DrawPlants+0x279
+
+### 007E212D FUN_007e212d lines=14 insns=16 entries_hooked_direct=2
+    HOOK 00463E41 jmp in Plant::Update+0x1
+    HOOK 00463E41 jmp->PVZ in Plant::Update+0x1
+    JUMPS: 0x463e49:Plant::Update+0x9
+
+### 007E2172 FUN_007e2172 lines=19 insns=8 entries_hooked_direct=2
+    HOOK 0045DC52 jmp in Plant::PlantInitialize+0xf2
+    HOOK 0045DC52 jmp->PVZ in Plant::PlantInitialize+0xf2
+    CALLS: 0x7e2040:FUN_007e2040
+    JUMPS: 0x7988f0:loc_007988F0, 0x45dc59:Plant::PlantInitialize+0xf9
+
+### 007E2195 FUN_007e2195 lines=37 insns=5 entries_hooked_direct=1
+    HOOK 00651600 jmp in sub_00651600+0x0
+    JUMPS: 0x651608:slack_00651608, 0x651606:slack_00651606
+
+### 007E21AF FUN_007e21af lines=37 insns=5 entries_hooked_direct=1
+    HOOK 006515FA jmp in sub_006515FA+0x0
+    JUMPS: 0x651608:slack_00651608, 0x651600:slack_00651600
+
+### 007E21C9 FUN_007e21c9 lines=37 insns=5 entries_hooked_direct=1
+    HOOK 006515EE jmp in sub_006515EE+0x0
+    JUMPS: 0x651608:slack_00651608, 0x6515f4:slack_006515F4
+
+### 007E21E3 FUN_007e21e3 lines=29 insns=13 entries_hooked_direct=1
+    HOOK 0065162E jmp in sub_0065162E+0x0
+    CALLS: 0x5af400:sub_005AF400, 0x46ecb0:Projectile::ConvertToFireball
+    JUMPS: 0x651635:slack_00651635
+
+### 007E2213 FUN_007e2213 lines=22 insns=2 entries_hooked_direct=0
+    JUMPS: 0x798128:loc_00798128
+
+### 007E2229 FUN_007e2229 lines=16 insns=5 entries_hooked_direct=0
+    JUMPS: 0x7980c7:loc_007980C7, 0x7980d7:loc_007980D7
+
+### 007E2240 FUN_007e2240 lines=26 insns=9 entries_hooked_direct=0
+    JUMPS: 0x798128:loc_00798128, 0x798119:loc_00798119
+
+### 007E2269 FUN_007e2269 lines=39 insns=5 entries_hooked_direct=0
+    JUMPS: 0x79815f:loc_0079815F
+
+### 007E2283 FUN_007e2283 lines=23 insns=5 entries_hooked_direct=0
+    JUMPS: 0x7983e7:loc_007983E7
+
+### 007E229C FUN_007e229c lines=32 insns=5 entries_hooked_direct=0
+    JUMPS: 0x798463:loc_00798463
+
+### 007E22B5 FUN_007e22b5 lines=57 insns=5 entries_hooked_direct=0
+    JUMPS: 0x798503:loc_00798503
+
+### 007E22CC FUN_007e22cc lines=31 insns=15 entries_hooked_direct=0
+    CALLS: 0x5af400:sub_005AF400, 0x46ecb0:Projectile::ConvertToFireball
+    JUMPS: 0x799481:loc_00799481, 0x79944a:loc_0079944A
+
+### 007E2318 FUN_007e2318 lines=20 insns=16 entries_hooked_direct=0
+    CALLS: 0x40d120:Board::AddPlant
+    JUMPS: 0x794b18:loc_00794B18
+
+### 007E2371 FUN_007e2371 lines=106 insns=5 entries_hooked_direct=2
+    HOOK 00484A5A jmp in ImitaterDialog::MouseDown+0x17ea
+    HOOK 00484A5A jmp->PVZ in ImitaterDialog::MouseDown+0x17ea
+    CALLS: 0x484640:ImitaterDialog::MouseDown+0x13d0
+    JUMPS: 0x484a61:ImitaterDialog::MouseDown+0x17f1
+
+### 007E2386 FUN_007e2386 lines=15 insns=3 entries_hooked_direct=2
+    HOOK 00422F16 jmp in Challenge::UpdateConveyorBelt+0x246
+    HOOK 00422F16 jmp->PVZ in Challenge::UpdateConveyorBelt+0x246
+    JUMPS: 0x422f1e:Challenge::UpdateConveyorBelt+0x24e

@@ -1,0 +1,3 @@
+# ChallengeScreen::ChallengeScreen (0x42DAE0): 0x42DF5D was MOV byte [ECX+0x54],BL (0x88) but got patched to CMP (0x38),
+# leaving the page buttons visible. Restore 0x88.
+0x2df5d 88

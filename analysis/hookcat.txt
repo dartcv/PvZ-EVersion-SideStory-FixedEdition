@@ -1,0 +1,323 @@
+hooks 143
+
+## AlmanacDialog::SetPage  (Lawn/Widget/AlmanacDialog.cpp:162)
+   00401C3E (+0x5e) jmp -> 00794000 [?+0x0]
+   00401C91 (+0xb1) jmp -> 00794037 [?+0x0]
+
+## AlmanacDialog::DrawPlants  (Lawn/Widget/AlmanacDialog.cpp:273)
+   004022D4 (+0x274) jmp -> 007E210D [FUN_007e210d+0x0]
+
+## Board::PickZombieWaves  (Lawn/Board.cpp:572)
+   004094BB (+0x1db) jmp -> 007E10C2 [FUN_007e10c2+0x0]
+   00409881 (+0x5a1) jmp -> 007E129A [FUN_007e129a+0x0]
+
+## Board::PickBackground  (Lawn/Board.cpp:867)
+   0040A5B3 (+0x63) jmp -> 00799290 [FUN_00799290+0x0]
+   0040A5F4 (+0xa4) jmp -> 007E0F8C [FUN_007e0f8c+0x0]
+   0040A5FF (+0xaf) jmp -> 007D0563 [FUN_007d051b+0x48]
+   0040A646 (+0xf6) jmp -> 007D051B [FUN_007d051b+0x0]
+
+## Board::InitZombieWavesForLevel  (Lawn/Board.cpp:1162)
+   0040AB97 (+0x87) jmp -> 007E1B36 [FUN_007e1b36+0x0]
+
+## Board::InitLevel  (Lawn/Board.cpp:1349)
+   0040B095 (+0x105) jmp -> 007998EF [FUN_007998ef+0x0]
+
+## Board::CanPlantAt  (Lawn/Board.cpp:2734)
+   0040E215 (+0x1f5) jmp -> 007D07B4 [FUN_007d07b4+0x0]
+
+## Board::SpawnZombiesFromSky  (Lawn/Board.cpp:4904)
+   00412CAA (+0x7a) jmp -> 007E03C1 [FUN_007e03c1+0x0]
+
+## Board::SpawnZombiesFromGraves  (Lawn/Board.cpp:4949)
+   00412DDC (+0xfc) jmp -> 007E0445 [FUN_007e0445+0x0]
+
+## Board::SpawnZombieWave  (Lawn/Board.cpp:5010)
+   004130BE (+0x1de) jmp -> 007A0000 [FUN_007a0000+0x0]
+
+## Board::UpdateGame  (Lawn/Board.cpp:5762)
+   00415B29 (+0x209) jmp -> 007A031F [FUN_007a031f+0x0]
+
+## Board::DrawBackdrop  (Lawn/Board.cpp:5985)
+   004162D2 (+0x42) jmp -> 00799200 [FUN_00799200+0x0]
+
+## Board::DrawGameObjects  (Lawn/Board.cpp:6209)
+   00416EEC (+0x66c) jmp -> 00799769 [FUN_00799769+0x0]
+   00416FBF (+0x73f) jmp -> 007E20D3 [FUN_007e20d3+0x0]
+
+## int Board::SeedNotRecommendedForLevel  (Lawn/Board.cpp:9369)
+   0041CD23 (+0xc3) jmp -> 007980A4 [FUN_007980a4+0x0]
+
+## Challenge::UpdateConveyorBelt  (Lawn/Challenge.cpp:1617)
+   00422F16 (+0x246) jmp -> 007E2386 [FUN_007e2386+0x0]
+
+## Challenge::Update  (Lawn/Challenge.cpp:2133)
+   004246D9 (+0x29) jmp -> 007997B9 [FUN_007997b9+0x0]
+   00424739 (+0x89) jmp -> 007997D3 [FUN_007997d3+0x0]
+
+## Challenge::InitZombieWaves  (Lawn/Challenge.cpp:2543)
+   00425A9B (+0x25b) jmp -> 00796225 [FUN_00796225+0x0]
+   00425BA2 (+0x362) jmp -> 007E068B [FUN_007e068b+0x0]
+
+## Challenge::WhackAZombieSpawning  (Lawn/Challenge.cpp:2790)
+   004263CC (+0x3dc) jmp -> 007E0401 [FUN_007e0401+0x0]
+
+## Challenge::SpawnZombieWave  (Lawn/Challenge.cpp:2983)
+   004268F1 (+0xa1) jmp -> 007E09F1 [FUN_007e09f1+0x0]
+   00426929 (+0xd9) jmp -> 007D0400 [FUN_007d0250+0x1b0]
+
+## Challenge::DrawWeather  (Lawn/Challenge.cpp:3045)
+   00426B45 (+0x25) jmp -> 0079979D [FUN_0079979d+0x0]
+   00426B7B (+0x5b) jmp -> 00799787 [FUN_00799787+0x0]
+
+## Coin::Collect  (Lawn/Coin.cpp:1037)
+   00432083 (+0x23) jmp -> 007B9E08 [?+0x0]
+
+## CutScene::StartLevelIntro  (Lawn/CutScene.cpp:671)
+   0043AFE6 (+0x6e6) jmp -> 007E12F8 [FUN_007e12f8+0x0]
+
+## CutScene::AddFlowerPots  (Lawn/CutScene.cpp:1046)
+   0043B749 (+0x59) jmp -> 00798525 [FUN_00798525+0x0]
+
+## LawnApp::HasSeedType  (LawnApp.cpp:2324)
+   00453BFF (+0xdf) jmp -> 00797A18 [FUN_00797a18+0x0]
+
+## LawnMower::Update  (Lawn/LawnMower.cpp:160)
+   00458832 (+0x152) jmp -> 007A1A4B [FUN_007a1a4b+0x0]
+
+## Music::StartGameMusic  (Lawn/System/Music.cpp:686)
+   0045B7A9 (+0x39) jmp -> 007A19ED [FUN_007a19ed+0x0]
+
+## Plant::PlantInitialize  (Lawn/Plant.cpp:85)
+   0045DC52 (+0xf2) jmp -> 007E2172 [FUN_007e2172+0x0]
+   0045DCA8 (+0x148) jmp -> 00796000 [FUN_00796000+0x0]
+   0045E204 (+0x6a4) jmp -> 007A147C [FUN_007a147c+0x0]
+
+## Plant::GetDamageRangeFlags  (Lawn/Plant.cpp:582)
+   0045EB13 (+0x3) jmp -> 0079E9A0 [FUN_0079e9a0+0x0]
+   0045EB44 (+0x34) jmp -> 0079E900 [FUN_0079e900+0x0]
+
+## Plant::UpdateShooter  (Lawn/Plant.cpp:931)
+   0045F939 (+0x99) jmp -> 007994B1 [FUN_007994b1+0x0]
+
+## Plant::UpdateTanglekelp  (Lawn/Plant.cpp:1190)
+   004600E7 (+0x87) jmp -> 00797FB2 [FUN_00797fb2+0x0]
+
+## Plant::UpdateTorchwood  (Lawn/Plant.cpp:1373)
+   0046065C (+0x4c) jmp -> 007983DB [FUN_007983db+0x0]
+   00460663 (+0x53) jmp -> 007984C5 [FUN_007984c5+0x0]
+   004606BE (+0xae) jmp -> 00798132 [FUN_00798132+0x0]
+
+## Plant::UpdateChomper  (Lawn/Plant.cpp:1759)
+   004614E0 (+0x1c0) jmp -> 007E1987 [FUN_007e1987+0x0]
+
+## Plant::UpdateMagnetShroom  (Lawn/Plant.cpp:2017)
+   004620C3 (+0x333) jmp -> 007E04F1 [FUN_007e04f1+0x0]
+
+## Plant::Squish  (Lawn/Plant.cpp:2334)
+   00462BDE (+0x5e) jmp -> 00797AAE [FUN_00797aae+0x0]
+
+## Plant::UpdateAbilities  (Lawn/Plant.cpp:2528)
+   0046323E (+0xee) jmp -> 00796250 [FUN_00796250+0x0]
+   00463248 (+0xf8) jmp -> 0079884F [FUN_0079884f+0x0]
+   004633A1 (+0x251) jmp -> 00794B4F [FUN_00794b4f+0x0]
+
+## Plant::Update  (Lawn/Plant.cpp:2876)
+   00463E41 (+0x1) jmp -> 007E212D [FUN_007e212d+0x0]
+
+## Plant::UpdateShooting  (Lawn/Plant.cpp:3234)
+   00464A3A (+0x21a) jmp -> 007995EA [FUN_007995ea+0x0]
+
+## Plant::DoSpecial  (Lawn/Plant.cpp:4333)
+   004666A0 (+0x0) jmp -> 007D05AB [FUN_007d05ab+0x0]
+
+## Plant::Fire  (Lawn/Plant.cpp:4518)
+   004672B5 (+0x4b5) jmp -> 007A1986 [FUN_007a1986+0x0]
+   004672F1 (+0x4f1) jmp -> 0079E975 [FUN_0079e975+0x0]
+
+## Plant::FindTargetZombie  (Lawn/Plant.cpp:4813)
+   00467614 (+0x54) jmp -> 007E194A [FUN_007e194a+0x0]
+   00467685 (+0xc5) jmp -> 0079969D [thunk_FUN_007998c0+0x0]
+
+## Plant::Die  (Lawn/Plant.cpp:4976)
+   004679FE (+0x4e) jmp -> 007E20BF [FUN_007e20bf+0x0]
+
+## Projectile::CheckForCollision  (Lawn/Projectile.cpp:240)
+   0046CFC5 (+0x145) jmp -> 00795E00 [FUN_00795e00+0x0]
+   0046CFEB (+0x16b) jmp -> 00797A78 [FUN_00797a78+0x0]
+
+## Projectile::DoSplashDamage  (Lawn/Projectile.cpp:442)
+   0046D468 (+0xd8) jmp -> 007980B4 [FUN_007980b4+0x0]
+
+## Projectile::DoImpact  (Lawn/Projectile.cpp:799)
+   0046E07B (+0x7b) jmp -> 007A1863 [FUN_007a1863+0x0]
+
+## Projectile::ConvertToFireball  (Lawn/Projectile.cpp:1188)
+   0046ECB8 (+0x8) jmp -> 0079843F [FUN_0079843f+0x0]
+   0046ED3D (+0x8d) jmp -> 0079824A [FUN_0079824a+0x0]
+
+## sub_0047D963  (?:0)
+   0047D963 (+0x0) call -> 0079C000 [FUN_0079c000+0x0]
+
+## ImitaterDialog::MouseDown  (Lawn/Widget/ImitaterDialog.cpp:151)
+   00484A5A (+0x17ea) jmp -> 007E2371 [FUN_007e2371+0x0]
+   00486BB7 (+0x3947) jmp -> 007E235C [FUN_007e2318+0x44]
+
+## DrawSeedPacket  (Lawn/SeedPacket.cpp:265)
+   0048778B (+0x9b) jmp -> 007A179A [FUN_007a179a+0x0]
+
+## Zombie::ZombieInitialize  (Lawn/Zombie.cpp:84)
+   00522775 (+0x1f5) jmp -> 007D0150 [FUN_007d0150+0x0]
+   005227B5 (+0x235) jmp -> 007D04FA [FUN_007d04fa+0x0]
+   005227BF (+0x23f) jmp -> 007A014C [FUN_007a014c+0x0]
+   005227FD (+0x27d) jmp -> 007E0260 [FUN_007e0260+0x0]
+   00522805 (+0x285) jmp -> 0079DB17 [FUN_0079db17+0x0]
+   0052289B (+0x31b) jmp -> 007D9000 [FUN_007d9000+0x0]
+   00522959 (+0x3d9) jmp -> 007E0509 [FUN_007e0509+0x0]
+   00522B69 (+0x5e9) jmp -> 007D074C [FUN_007d074c+0x0]
+   00522D52 (+0x7d2) jmp -> 007D9117 [FUN_007d9117+0x0]
+   00522DB3 (+0x833) jmp -> 00797B19 [FUN_00797b19+0x0]
+   00522DC4 (+0x844) jmp -> 007A019E [FUN_007a019e+0x0]
+   00522FAE (+0xa2e) jmp -> 00798C95 [FUN_00798c95+0x0]
+   005231DA (+0xc5a) jmp -> 007E1B04 [FUN_007e1b04+0x0]
+   00523298 (+0xd18) jmp -> 00794AC2 [FUN_00794ac2+0x0]
+   00523333 (+0xdb3) jmp -> 00794B66 [FUN_00794b66+0x0]
+   00523537 (+0xfb7) jmp -> 007AB1B7 [FUN_007ab1b7+0x0]
+   00523541 (+0xfc1) jmp -> 007AB11D [FUN_007ab11d+0x0]
+   00523622 (+0x10a2) jmp -> 007E132B [FUN_007e132b+0x0]
+   00523D0B (+0x178b) jmp -> 007E0649 [FUN_007e0649+0x0]
+   00523E0B (+0x188b) jmp -> 0079E2DA [FUN_0079e2da+0x0]
+   00523E26 (+0x18a6) jmp -> 0079E415 [FUN_0079e415+0x0]
+   00523FD6 (+0x1a56) jmp -> 0079E557 [FUN_0079e557+0x0]
+
+## Zombie::UpdateZombiePolevaulter  (Lawn/Zombie.cpp:1638)
+   00525FA4 (+0x1e4) jmp -> 007A1459 [FUN_007a1459+0x0]
+
+## Zombie::UpdateZombieDolphinRider  (Lawn/Zombie.cpp:1744)
+   005266A1 (+0x4c1) jmp -> 00797F47 [FUN_00797f47+0x0]
+
+## Zombie::UpdateZombieGargantuar  (Lawn/Zombie.cpp:2015)
+   00526ECF (+0x1bf) jmp -> 007A02FE [FUN_007a02fe+0x0]
+   00527005 (+0x2f5) jmp -> 007A125E [FUN_007a125e+0x0]
+   005271AF (+0x49f) jmp -> 007A0131 [FUN_007a0131+0x0]
+
+## Zombie::UpdateZombiePeaHead  (Lawn/Zombie.cpp:2196)
+   00527567 (+0x197) jmp -> 00799111 [FUN_00799111+0x0]
+
+## Zombie::UpdateZombieGatlingHead  (Lawn/Zombie.cpp:2254)
+   0052783D (+0xed) jmp -> 00795E3E [FUN_00795e3e+0x0]
+   00527988 (+0x238) jmp -> 00795E18 [FUN_00795e18+0x0]
+
+## Zombie::UpdateZombieWalking  (Lawn/Zombie.cpp:3782)
+   0052AB2A (+0xea) jmp -> 007A010C [FUN_007a010c+0x0]
+   0052AB37 (+0xf7) jmp -> 007AB000 [FUN_007ab000+0x0]
+
+## Zombie::UpdateZombiePosition  (Lawn/Zombie.cpp:3929)
+   0052AD6A (+0x3a) jmp -> 00797E56 [FUN_00797e56+0x0]
+
+## Zombie::Update  (Lawn/Zombie.cpp:3984)
+   0052AE6B (+0xb) jmp -> 007966E0 [thunk_FUN_007e20a3+0x0]
+   0052AF17 (+0xb7) jmp -> 0079E270 [FUN_0079e270+0x0]
+   0052AF29 (+0xc9) jmp -> 00796320 [FUN_00796320+0x0]
+
+## Zombie::UpdateActions  (Lawn/Zombie.cpp:4110)
+   0052B1B4 (+0xa4) jmp -> 0079E6DD [FUN_0079e6dd+0x0]
+   0052B1F9 (+0xe9) jmp -> 007E03A8 [FUN_007e03a8+0x0]
+   0052B238 (+0x128) jmp -> 007A12BD [FUN_007a12bd+0x0]
+   0052B245 (+0x135) jmp -> 0079662E [thunk_FUN_00798fb2+0x0]
+   0052B25F (+0x14f) jmp -> 007E208F [FUN_007e208f+0x0]
+
+## Zombie::UpdatePlaying  (Lawn/Zombie.cpp:4260)
+   0052B41F (+0xdf) jmp -> 007A16BA [FUN_007a16ba+0x0]
+   0052B448 (+0x108) jmp -> 007A1678 [FUN_007a1678+0x0]
+   0052B464 (+0x124) jmp -> 007A1699 [FUN_007a1699+0x0]
+
+## Zombie::ApplyAnimRate  (Lawn/Zombie.cpp:6327)
+   0052F01F (+0x2f) jmp -> 0079DAE5 [FUN_0079dae5+0x0]
+
+## Zombie::UpdateAnimSpeed  (Lawn/Zombie.cpp:6337)
+   0052F100 (+0xb0) jmp -> 007961F0 [FUN_007961f0+0x0]
+
+## Zombie::RemoveColdEffects  (Lawn/Zombie.cpp:8392)
+   00532B51 (+0x11) jmp -> 00798381 [FUN_00798381+0x0]
+
+## Zombie::PlayDeathAnim  (Lawn/Zombie.cpp:8641)
+   00533377 (+0x137) jmp -> 007D0702 [FUN_007d0702+0x0]
+
+## Zombie::BossSpawnContact  (Lawn/Zombie.cpp:9580)
+   00534E10 (+0x50) jmp -> 007D07F1 [FUN_007d07f1+0x0]
+
+## Zombie::SetupWaterTrack  (Lawn/Zombie.cpp:10461)
+   0053801A (+0x117a) jmp -> 00794100 [FUN_00794100+0x0]
+
+## sub_00551EC6  (?:0)
+   00551EC6 (+0x0) jmp -> 0079400A [?+0x0]
+
+## sub_0055D6E2  (?:0)
+   0055D6E2 (+0x0) call -> 007AEFCF [FUN_007ab1e3+0x3dec]
+
+## sub_00639AE7  (?:0)
+   00639AE7 (+0x0) call -> 007BDCD5 [?+0x0]
+
+## sub_006512D1  (?:0)
+   006512D1 (+0x0) jmp -> 00797916 [FUN_00797916+0x0]
+
+## sub_006512E3  (?:0)
+   006512E3 (+0x0) jmp -> 007E03A0 [FUN_007e03a0+0x0]
+
+## sub_006512E8  (?:0)
+   006512E8 (+0x0) jmp -> 007E1737 [FUN_007e1737+0x0]
+
+## sub_0065146E  (?:0)
+   0065146E (+0x0) jmp -> 007D082A [FUN_007d082a+0x0]
+
+## sub_006515EE  (?:0)
+   006515EE (+0x0) jmp -> 007E21C9 [FUN_007e21c9+0x0]
+
+## sub_006515FA  (?:0)
+   006515FA (+0x0) jmp -> 007E21AF [FUN_007e21af+0x0]
+
+## sub_00651600  (?:0)
+   00651600 (+0x0) jmp -> 007E2195 [FUN_007e2195+0x0]
+
+## sub_0065162E  (?:0)
+   0065162E (+0x0) jmp -> 007E21E3 [FUN_007e21e3+0x0]
+
+## sub_00651790  (?:0)
+   00651790 (+0x0) jmp -> 007E0649 [FUN_007e0649+0x0]
+
+## sub_006518C1  (?:0)
+   006518C1 (+0x0) jmp -> 007E0649 [FUN_007e0649+0x0]
+
+## sub_00651A97  (?:0)
+   00651A97 (+0x0) jmp -> 00797136 [FUN_00797136+0x0]
+
+## sub_00651BFC  (?:0)
+   00651BFC (+0x0) jmp -> 007995A9 [FUN_007995a9+0x0]
+
+## sub_00651CB6  (?:0)
+   00651CB6 (+0x0) jmp -> 007949DC [FUN_007949dc+0x0]
+
+## sub_00651CCA  (?:0)
+   00651CCA (+0x0) jmp -> 00799640 [FUN_00799640+0x0]
+
+## sub_00651D80  (?:0)
+   00651D80 (+0x0) jmp -> 007E048D [FUN_007e048d+0x0]
+
+## sub_00651D85  (?:0)
+   00651D85 (+0x0) jmp -> 00794BF6 [FUN_00794bf6+0x0]
+
+## sub_00651DAD  (?:0)
+   00651DAD (+0x0) jmp -> 007D0422 [FUN_007d0422+0x0]
+
+## sub_00651E13  (?:0)
+   00651E13 (+0x0) jmp -> 007A1628 [FUN_007a1628+0x0]
+
+## sub_00651E51  (?:0)
+   00651E51 (+0x0) jmp -> 007E1A1E [FUN_007e1a1e+0x0]
+
+## sub_00651E8F  (?:0)
+   00651E8F (+0x0) jmp -> 007E066E [FUN_007e066e+0x0]
+
+=== PVZ targets not referenced by E8/E9 hooks (i.e. internal functions) ===
+targets: 136 pvz funcs: 291 not direct hook targets: 152

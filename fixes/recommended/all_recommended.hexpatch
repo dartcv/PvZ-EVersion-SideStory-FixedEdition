@@ -1,0 +1,30 @@
+# Challenge::Update (0x4246B0): fix two stale short JZ whose targets landed inside the 9-byte hook JMPs,
+# and restore the ModRM byte so the adventure level check compares mPlayerInfo->mLevel again.
+#  0x4246C9 JZ +0x10 -> +0x0E  (land on hook JMP at 0x4246D9 instead of its middle 0x4246DB)
+#  0x4246D5 83 7E 24 28 -> 83 78 24 28  (CMP [ESI+0x24],0x28 -> CMP [EAX+0x24],0x28)
+#  0x424729 JZ +0x10 -> +0x0E  (land on hook JMP at 0x424739 instead of its middle 0x42473B)
+0x246ca 0e
+0x246d6 78
+0x2472a 0e
+# Coin::ScoreCoin (0x4309D0): diamond coin gives -106 because AND EDX,0x64 was patched to AND EDX,0x96 (sign-extended imm8).
+# Replace `sub edx,1; and edx,0xffffff96` (6 bytes at 0x430A5E) with `mov edx,150; nop`.
+0x30a5e ba9600000090
+# ChallengeScreen::ChallengeScreen (0x42DAE0): 0x42DF5D was MOV byte [ECX+0x54],BL (0x88) but got patched to CMP (0x38),
+# leaving the page buttons visible. Restore 0x88.
+0x2df5d 88
+# Board::UpdateGridItems (0x41D730): JNZ was patched to JO at 0x41D79E, so CMP [counter],0 never triggers GridItemDie and
+# craters never disappear. Restore 0x74 (JZ). Remove this patch if "permanent craters" was intentional.
+0x1d79e 74
+# GameSelector::DrawOverlay (0x44AB50): the 5-byte patch at 0x44AC8D (7C 0E C7 44 24 -> 83 F8 09 7C 0B) leaves
+# dangling bytes 0C 06 00 00 00 and corrupts execution for stages >= 9. Restore the original 5 bytes.
+# (Only affects levels >= 81, unreachable in 1.9.7; harmless to revert.)
+0x4ac8d 7c0ec74424
+# Zombie::ZombieInitialize variant paths: fix pushad/popad imbalance (likely the cause of random "EIP jumps into the middle of code" crashes):
+# (a) DOOR variant roll 1 paths at 0x79D456 and 0x79D478 jump to 0x79D5C3 while PUSHAD (0x79D443/0x79D465) is still active and never POPAD.
+#     Repoint both JE to a small stub at 0x7E2400 (zero padding inside PVZ code section) that does POPAD; JMP 0x79D5C3.
+# (b) PAIL Future-mode roll 3 path: 0x7D9106 does POPAD then JMP 0x79DD70; the block ends with JMP 0x7D910C (another POPAD).
+#     Change the tail JMP at 0x79DEB4 to land on 0x7D910D (the JMP after POPAD), skipping the second POPAD.
+0x2e6458 a44f0400
+0x2e647a 824f0400
+0x2e6eb5 54b20300
+0x32b400 61e9bdb1fbff

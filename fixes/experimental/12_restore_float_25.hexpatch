@@ -1,0 +1,2 @@
+# Restore the shared float constant 25.0 at 0x6795F0 (currently 40.0). ZombieInitialize has its own redirect to 105.0.
+0x2795f0 0000c841

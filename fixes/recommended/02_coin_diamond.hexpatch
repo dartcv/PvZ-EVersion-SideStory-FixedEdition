@@ -1,0 +1,3 @@
+# Coin::ScoreCoin (0x4309D0): diamond coin gives -106 because AND EDX,0x64 was patched to AND EDX,0x96 (sign-extended imm8).
+# Replace `sub edx,1; and edx,0xffffff96` (6 bytes at 0x430A5E) with `mov edx,150; nop`.
+0x30a5e ba9600000090

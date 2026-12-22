@@ -1,0 +1,8 @@
+# Challenge::Update (0x4246B0): fix two stale short JZ whose targets landed inside the 9-byte hook JMPs,
+# and restore the ModRM byte so the adventure level check compares mPlayerInfo->mLevel again.
+#  0x4246C9 JZ +0x10 -> +0x0E  (land on hook JMP at 0x4246D9 instead of its middle 0x4246DB)
+#  0x4246D5 83 7E 24 28 -> 83 78 24 28  (CMP [ESI+0x24],0x28 -> CMP [EAX+0x24],0x28)
+#  0x424729 JZ +0x10 -> +0x0E  (land on hook JMP at 0x424739 instead of its middle 0x42473B)
+0x246ca 0e
+0x246d6 78
+0x2472a 0e

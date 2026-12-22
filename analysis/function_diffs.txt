@@ -1,0 +1,1243 @@
+
+====================================================================================================
+## 00401BE0 AlmanacDialog::SetPage  (Lawn/Widget/AlmanacDialog.cpp:162)  edits=2
+  00401C3E +5e [jmp->PVZ target=00794000] 5B  OLD 6a015233c0 :: [00401C3E] PUSH 0x1 ; [00401C40] PUSH EDX ; [00401C41] XOR EAX,EAX
+      NEW e9bd233900 :: [00401C3E] JMP 0x00794000
+  00401C91 +b1 [jmp->PVZ target=00794037] 9B  OLD 535233c0e8e6081200 :: [00401C91] PUSH EBX ; [00401C92] PUSH EDX ; [00401C93] XOR EAX,EAX ; [00401C95] CALL 0x00522580
+      NEW e9a123390090909090 :: --none--
+
+====================================================================================================
+## 00402060 AlmanacDialog::DrawPlants  (Lawn/Widget/AlmanacDialog.cpp:273)  edits=1
+  004022D4 +274 [jmp->PVZ target=007E210D] 5B  OLD 83f918756e :: [004022D4] CMP ECX,0x18 ; [004022D7] JNZ 0x00402347
+      NEW e934fe3d00 :: [004022D4] JMP 0x007e210d
+
+====================================================================================================
+## 00407B50 Board::Board  (Lawn/Board.cpp:41)  edits=2
+  004082E3 +793 [edit] 1B  OLD 0d :: [004082E2] PUSH 0xd
+      NEW 10 :: [004082E2] PUSH 0x10
+  00408367 +817 [edit] 2B  OLD a902 :: [00408364] MOV dword ptr [EAX + 0x8],0x2a9
+      NEW 4003 :: [00408364] MOV dword ptr [EAX + 0x8],0x340
+
+====================================================================================================
+## 004092E0 Board::PickZombieWaves  (Lawn/Board.cpp:572)  edits=4
+  00409391 +b1 [edit] 1B  OLD 0a :: [0040938F] CMP ESI,0xa
+      NEW 01 :: [0040938F] CMP ESI,0x1
+  004094BB +1db [jmp->PVZ target=007E10C2] 9B  OLD 8d442420e8acfcffff :: [004094BB] LEA EAX,[ESP + 0x20] ; [004094BF] CALL 0x00409170
+      NEW e9027c3d000f1f4000 :: [004094BB] JMP 0x007e10c2
+  00409881 +5a1 [jmp->PVZ target=007E129A] 6B  OLD 8b83f8070000 :: [00409881] MOV EAX,dword ptr [EBX + 0x7f8]
+      NEW e9147a3d0090 :: [00409881] JMP 0x007e129a
+  0040988A +5aa [edit] 4B  OLD 0f84d000 :: [0040988A] JZ 0x00409960
+      NEW e9707924 :: [0040988A] JMP 0x006511ff
+
+====================================================================================================
+## 0040A550 Board::PickBackground  (Lawn/Board.cpp:867)  edits=8
+  0040A5B3 +63 [jmp->PVZ target=00799290] 10B  OLD c7864c55000002000000 :: [0040A5B3] MOV dword ptr [ESI + 0x554c],0x2
+      NEW e9d8ec38009090909090 :: [0040A5B3] JMP 0x00799290
+  0040A5F4 +a4 [jmp->PVZ target=007E0F8C] 6B  OLD 83fa320f95c1 :: [0040A5F4] CMP EDX,0x32 ; [0040A5F7] SETNZ CL
+      NEW e993693d0090 :: [0040A5F4] JMP 0x007e0f8c
+  0040A5FF +af [jmp->PVZ target=007D0563] 6B  OLD 898e4c550000 :: [0040A5FF] MOV dword ptr [ESI + 0x554c],ECX
+      NEW e95f5f3c0090 :: --none--
+  0040A646 +f6 [jmp->PVZ target=007D051B] 5B  OLD 83f8077479 :: [0040A646] CMP EAX,0x7 ; [0040A649] JZ 0x0040a6c4
+      NEW e9d05e3c00 :: [0040A646] JMP 0x007d051b
+  0040A668 +118 [edit] 1B  OLD ae :: [0040A667] MOV dword ptr [ESI + 0x5d8],EBP
+      NEW 8e :: [0040A667] MOV dword ptr [ESI + 0x5d8],ECX
+  0040A66E +11e [edit] 1B  OLD ae :: [0040A66D] MOV dword ptr [ESI + 0x5dc],EBP
+      NEW 8e :: [0040A66D] MOV dword ptr [ESI + 0x5dc],ECX
+  0040A680 +130 [edit] 1B  OLD ae :: [0040A67F] MOV dword ptr [ESI + 0x5e8],EBP
+      NEW 8e :: [0040A67F] MOV dword ptr [ESI + 0x5e8],ECX
+  0040A686 +136 [edit] 1B  OLD ae :: [0040A685] MOV dword ptr [ESI + 0x5ec],EBP
+      NEW 8e :: [0040A685] MOV dword ptr [ESI + 0x5ec],ECX
+
+====================================================================================================
+## 0040AB10 Board::InitZombieWavesForLevel  (Lawn/Board.cpp:1162)  edits=1
+  0040AB97 +87 [jmp->PVZ target=007E1B36] 7B  OLD 888437d4540000 :: [0040AB97] MOV byte ptr [EDI + ESI*0x1 + 0x54d4],AL
+      NEW e99a6f3d009090 :: [0040AB97] JMP 0x007e1b36
+
+====================================================================================================
+## 0040AF90 Board::InitLevel  (Lawn/Board.cpp:1349)  edits=3
+  0040B06F +df [edit] 2B  OLD 9600 :: [0040B069] MOV dword ptr [EBP + 0x5560],0x96
+      NEW 5e01 :: [0040B069] MOV dword ptr [EBP + 0x5560],0x15e
+  0040B08F +ff [edit] 2B  OLD 9600 :: [0040B089] MOV dword ptr [EBP + 0x5560],0x96
+      NEW 5e01 :: [0040B089] MOV dword ptr [EBP + 0x5560],0x15e
+  0040B095 +105 [jmp->PVZ target=007998EF] 10B  OLD c7856055000032000000 :: [0040B095] MOV dword ptr [EBP + 0x5560],0x32
+      NEW e955e838009090909090 :: [0040B095] JMP 0x007998ef
+
+====================================================================================================
+## 0040D660 Board::CanZombieSpawnOnLevel  (Lawn/Board.cpp:2360)  edits=2
+  0040D6A3 +43 [edit] 1B  OLD 7d :: [0040D6A3] JGE 0x0040d6a8
+      NEW eb :: [0040D6A3] JMP 0x0040d6a8
+  0040D6CD +6d [edit] 1B  OLD 31 :: [0040D6CC] MOV ECX,0x31
+      NEW 01 :: [0040D6CC] MOV ECX,0x1
+
+====================================================================================================
+## 0040DB20 Board::RowCanHaveZombieType  (Lawn/Board.cpp:2525)  edits=6
+  0040DB78 +58 [edit] 2B  OLD 83ff :: [0040DB78] CMP EDI,0x2
+      NEW eb0e :: [0040DB78] JMP 0x0040db88
+  0040DBC7 +a7 [edit] 1B  OLD 02 :: [0040DBC5] CMP EDI,0x2
+      NEW 00 :: [0040DBC5] CMP EDI,0x0
+  0040DBCC +ac [edit] 1B  OLD 05 :: [0040DBCA] CMP EBX,0x5
+      NEW 00 :: [0040DBCA] CMP EBX,0x0
+  0040DBD1 +b1 [edit] 1B  OLD 0b :: [0040DBCF] CMP ECX,0xb
+      NEW 00 :: [0040DBCF] CMP ECX,0x0
+  0040DBD6 +b6 [edit] 1B  OLD 0e :: [0040DBD4] CMP ECX,0xe
+      NEW 00 :: [0040DBD4] CMP ECX,0x0
+  0040DBDB +bb [edit] 1B  OLD 02 :: [0040DBD9] CMP EDI,0x2
+      NEW 00 :: [0040DBD9] CMP EDI,0x0
+
+====================================================================================================
+## 0040E020 Board::CanPlantAt  (Lawn/Board.cpp:2734)  edits=1
+  0040E215 +1f5 [jmp->PVZ target=007D07B4] 8B  OLD 83fe100f84ad0200 :: [0040E215] CMP ESI,0x10 ; [0040E218] JZ 0x0040e4cb
+      NEW e99a253c000f1f40 :: [0040E215] JMP 0x007d07b4
+
+====================================================================================================
+## 00412C30 Board::SpawnZombiesFromSky  (Lawn/Board.cpp:4904)  edits=1
+  00412CAA +7a [jmp->PVZ target=007E03C1] 6B  OLD 56538d442414 :: [00412CAA] PUSH ESI ; [00412CAB] PUSH EBX ; [00412CAC] LEA EAX,[ESP + 0x14]
+      NEW e912d73c0090 :: [00412CAA] JMP 0x007e03c1
+
+====================================================================================================
+## 00412CE0 Board::SpawnZombiesFromGraves  (Lawn/Board.cpp:4949)  edits=1
+  00412DDC +fc [jmp->PVZ target=007E0445] 9B  OLD 50568bc7e8dbafffff :: [00412DDC] PUSH EAX ; [00412DDD] PUSH ESI ; [00412DDE] MOV EAX,EDI ; [00412DE0] CALL 0x0040ddc0
+      NEW e964d63c0090909090 :: [00412DDC] JMP 0x007e0445
+
+====================================================================================================
+## 00412EE0 Board::SpawnZombieWave  (Lawn/Board.cpp:5010)  edits=1
+  004130BE +1de [jmp->PVZ target=007A0000] 6B  OLD 89b77c550000 :: [004130BE] MOV dword ptr [EDI + 0x557c],ESI
+      NEW e93dcf380090 :: [004130BE] JMP 0x007a0000
+
+====================================================================================================
+## 00415920 Board::UpdateGame  (Lawn/Board.cpp:5762)  edits=1
+  00415B29 +209 [jmp->PVZ target=007A031F] 6B  OLD 01be68550000 :: [00415B29] ADD dword ptr [ESI + 0x5568],EDI
+      NEW e9f1a7380090 :: [00415B29] JMP 0x007a031f
+
+====================================================================================================
+## 00416290 Board::DrawBackdrop  (Lawn/Board.cpp:5985)  edits=1
+  004162D2 +42 [jmp->PVZ target=00799200] 9B  OLD 774bff248564664100 :: [004162D2] JA 0x0041631f ; [004162D4] JMP dword ptr [EAX*0x4 + 0x416664]
+      NEW e9292f380090909090 :: [004162D2] JMP 0x00799200
+
+====================================================================================================
+## 00416880 Board::DrawGameObjects  (Lawn/Board.cpp:6209)  edits=2
+  00416EEC +66c [jmp->PVZ target=00799769] 5B  OLD 83f92f7418 :: [00416EEC] CMP ECX,0x2f ; [00416EEF] JZ 0x00416f09
+      NEW e978283800 :: [00416EEC] JMP 0x00799769
+  00416FBF +73f [jmp->PVZ target=007E20D3] 6B  OLD db40088b750c :: [00416FBF] FILD dword ptr [EAX + 0x8] ; [00416FC2] MOV ESI,dword ptr [EBP + 0xc]
+      NEW e90fb13c0090 :: [00416FBF] JMP 0x007e20d3
+
+====================================================================================================
+## 0041A430 Board::ClearFogAroundPlant  (Lawn/Board.cpp:7414)  edits=2
+  0041A476 +46 [edit] 2B  OLD 7505 :: [0041A476] JNZ 0x0041a47d
+      NEW eb3f :: [0041A476] JMP 0x0041a4b7
+  0041A4BA +8a [edit] 1B  OLD 04 :: [0041A4B7] MOV dword ptr [ESP],0x4
+      NEW 00 :: [0041A4B7] MOV dword ptr [ESP],0x0
+
+====================================================================================================
+## 0041A5D0 Board::UpdateFog  (Lawn/Board.cpp:7467)  edits=2
+  0041A704 +134 [edit] 1B  OLD eb :: [0041A702] LEA EBX,[EDX + -0x15]
+      NEW ed :: [0041A702] LEA EBX,[EDX + -0x13]
+  0041A70E +13e [edit] 1B  OLD eb :: [0041A70C] LEA EBX,[EDX + -0x15]
+      NEW ee :: [0041A70C] LEA EBX,[EDX + -0x12]
+
+====================================================================================================
+## 0041AF00 Board::SetFutureMode  (Lawn/Board.cpp:7681)  edits=1
+  0041AF1F +1f [jmp->slack target=0065120D] 6B  OLD 889f63570000 :: [0041AF1F] MOV byte ptr [EDI + 0x5763],BL
+      NEW e9e962230090 :: [0041AF1F] JMP 0x0065120d
+
+====================================================================================================
+## 0041C1C0 Board::LeftFogColumn  (Lawn/Board.cpp:8906)  edits=1
+  0041C1C0 +0 [edit] 3B  OLD 8b818c :: [0041C1C0] MOV EAX,dword ptr [ECX + 0x8c]
+      NEW 33c0c3 :: [0041C1C0] XOR EAX,EAX ; [0041C1C2] RET
+
+====================================================================================================
+## 0041CC60 int Board::SeedNotRecommendedForLevel  (Lawn/Board.cpp:9369)  edits=6
+  0041CC70 +10 [edit] 2B  OLD 7423 :: [0041CC70] JZ 0x0041cc95
+      NEW 9090 :: [0041CC70] NOP ; [0041CC71] NOP
+  0041CCE7 +87 [edit] 1B  OLD 0b :: [0041CCE5] CMP ESI,0xb
+      NEW ff :: [0041CCE5] CMP ESI,-0x1
+  0041CCFA +9a [edit] 1B  OLD 19 :: [0041CCF8] CMP ESI,0x19
+      NEW ff :: [0041CCF8] CMP ESI,-0x1
+  0041CD04 +a4 [edit] 1B  OLD 75 :: [0041CD04] JNZ 0x0041cd23
+      NEW 74 :: [0041CD04] JZ 0x0041cd23
+  0041CD23 +c3 [jmp->PVZ target=007980A4] 6B  OLD 8b824c550000 :: [0041CD23] MOV EAX,dword ptr [EDX + 0x554c]
+      NEW e97cb3370090 :: [0041CD23] JMP 0x007980a4
+  0041CD36 +d6 [edit] 2B  OLD 7405 :: [0041CD36] JZ 0x0041cd3d
+      NEW 9090 :: [0041CD36] NOP ; [0041CD37] NOP
+
+====================================================================================================
+## 0041CDB0 Board::DropLootPiece  (Lawn/Board.cpp:9437)  edits=5
+  0041CEA4 +f4 [edit] 2B  OLD 3075 :: [0041CEA3] MOV EAX,0x7530
+      NEW 1027 :: [0041CEA3] MOV EAX,0x2710
+  0041CF10 +160 [edit] 1B  OLD 74 :: [0041CF10] JZ 0x0041cf2a
+      NEW eb :: [0041CF10] JMP 0x0041cf2a
+  0041CFE6 +236 [edit] 1B  OLD 04 :: [0041CFE5] PUSH 0x4
+      NEW 06 :: [0041CFE5] PUSH 0x6
+  0041CFF6 +246 [edit] 1B  OLD 04 :: [0041CFF5] PUSH 0x4
+      NEW 06 :: [0041CFF5] PUSH 0x6
+  0041D006 +256 [edit] 1B  OLD 04 :: [0041D005] PUSH 0x4
+      NEW 06 :: [0041D005] PUSH 0x6
+
+====================================================================================================
+## 0041D730 Board::UpdateGridItems  (Lawn/Board.cpp:9655)  edits=1
+  0041D79E +6e [edit] 1B  OLD 75 :: [0041D79E] JNZ 0x0041d7a5
+      NEW 70 :: [0041D79E] JO 0x0041d7a5
+
+====================================================================================================
+## 0041D7D0 Board::PlantingRequirementsMet  (Lawn/Board.cpp:9681)  edits=6
+  0041D822 +52 [edit] 1B  OLD 2e :: [0041D820] CMP EAX,0x2e
+      NEW 29 :: [0041D820] CMP EAX,0x29
+  0041D827 +57 [edit] 1B  OLD e7 :: [0041D825] LEA EBX,[EAX + -0x19]
+      NEW d8 :: [0041D825] LEA EBX,[EAX + -0x28]
+  0041D84D +7d [edit] 1B  OLD 2d :: [0041D84B] CMP EAX,0x2d
+      NEW 29 :: [0041D84B] CMP EAX,0x29
+  0041D852 +82 [edit] 1B  OLD f2 :: [0041D850] LEA EBX,[EAX + -0xe]
+      NEW d8 :: [0041D850] LEA EBX,[EAX + -0x28]
+  0041D864 +94 [edit] 1B  OLD 2a :: [0041D862] CMP EAX,0x2a
+      NEW 2c :: [0041D862] CMP EAX,0x2c
+  0041D869 +99 [edit] 1B  OLD e0 :: [0041D867] LEA EBX,[EAX + -0x20]
+      NEW de :: [0041D867] LEA EBX,[EAX + -0x22]
+
+====================================================================================================
+## 0041D8A0 Board::KillAllZombiesInRadius  (Lawn/Board.cpp:9698)  edits=1
+  0041D931 +91 [edit] 1B  OLD 08 :: [0041D930] PUSH 0x708
+      NEW 6c :: [0041D930] PUSH 0x76c
+
+====================================================================================================
+## 00422CD0 Challenge::UpdateConveyorBelt  (Lawn/Challenge.cpp:1617)  edits=26
+  00422D1A +4a [edit] 1B  OLD ff :: [00422D17] ADD dword ptr [EBX + 0x5c],-0x1
+      NEW e0 :: [00422D17] ADD dword ptr [EBX + 0x5c],-0x20
+  00422E6E +19e [edit] 1B  OLD 06 :: [00422E6A] MOV dword ptr [ESP + 0x40],0x6
+      NEW 07 :: [00422E6A] MOV dword ptr [ESP + 0x40],0x7
+  00422EB0 +1e0 [edit] 1B  OLD 0c :: [00422EAC] MOV dword ptr [ESP + 0x30],0xc
+      NEW 06 :: [00422EAC] MOV dword ptr [ESP + 0x30],0x6
+  00422EBC +1ec [edit] 1B  OLD 0d :: [00422EB8] MOV dword ptr [ESP + 0x38],0xd
+      NEW 2d :: [00422EB8] MOV dword ptr [ESP + 0x38],0x2d
+  00422ED0 +200 [edit] 1B  OLD 08 :: [00422ECC] MOV dword ptr [ESP + 0x48],0x8
+      NEW 1e :: [00422ECC] MOV dword ptr [ESP + 0x48],0x1e
+  00422EF6 +226 [edit] 1B  OLD 11 :: [00422EF2] MOV dword ptr [ESP + 0x20],0x11
+      NEW 19 :: [00422EF2] MOV dword ptr [ESP + 0x20],0x19
+  00422F02 +232 [edit] 1B  OLD 12 :: [00422EFE] MOV dword ptr [ESP + 0x28],0x12
+      NEW 10 :: [00422EFE] MOV dword ptr [ESP + 0x28],0x10
+  00422F0E +23e [edit] 1B  OLD 13 :: [00422F0A] MOV dword ptr [ESP + 0x30],0x13
+      NEW 10 :: [00422F0A] MOV dword ptr [ESP + 0x30],0x10
+  00422F16 +246 [jmp->PVZ target=007E2386] 8B  OLD 897424388954243c :: [00422F16] MOV dword ptr [ESP + 0x38],ESI ; [00422F1A] MOV dword ptr [ESP + 0x3c],EDX
+      NEW e96bf43b00909090 :: [00422F16] JMP 0x007e2386
+  00422F22 +252 [edit] 1B  OLD 15 :: [00422F1E] MOV dword ptr [ESP + 0x40],0x15
+      NEW 10 :: [00422F1E] MOV dword ptr [ESP + 0x40],0x10
+  00422F2E +25e [edit] 1B  OLD 16 :: [00422F2A] MOV dword ptr [ESP + 0x48],0x16
+      NEW 34 :: [00422F2A] MOV dword ptr [ESP + 0x48],0x34
+  00422F3A +26a [edit] 1B  OLD 17 :: [00422F36] MOV dword ptr [ESP + 0x50],0x17
+      NEW 1e :: [00422F36] MOV dword ptr [ESP + 0x50],0x1e
+  00422F60 +290 [edit] 1B  OLD 18 :: [00422F5C] MOV dword ptr [ESP + 0x20],0x18
+      NEW 10 :: [00422F5C] MOV dword ptr [ESP + 0x20],0x10
+  00422F6C +29c [edit] 1B  OLD 1f :: [00422F68] MOV dword ptr [ESP + 0x28],0x1f
+      NEW 1e :: [00422F68] MOV dword ptr [ESP + 0x28],0x1e
+  00422F84 +2b4 [edit] 1B  OLD 1a :: [00422F80] MOV dword ptr [ESP + 0x38],0x1a
+      NEW 06 :: [00422F80] MOV dword ptr [ESP + 0x38],0x6
+  00422F94 +2c4 [edit] 1B  OLD 1d :: [00422F90] MOV dword ptr [ESP + 0x40],0x1d
+      NEW 27 :: [00422F90] MOV dword ptr [ESP + 0x40],0x27
+  00422FA0 +2d0 [edit] 1B  OLD 1c :: [00422F9C] MOV dword ptr [ESP + 0x48],0x1c
+      NEW 10 :: [00422F9C] MOV dword ptr [ESP + 0x48],0x10
+  00422FAC +2dc [edit] 1B  OLD 1e :: [00422FA8] MOV dword ptr [ESP + 0x50],0x1e
+      NEW 2d :: [00422FA8] MOV dword ptr [ESP + 0x50],0x2d
+  00422FF5 +325 [edit] 1B  OLD 20 :: [00422FF1] MOV dword ptr [ESP + 0x30],0x20
+      NEW 22 :: [00422FF1] MOV dword ptr [ESP + 0x30],0x22
+  004230CB +3fb [edit] 1B  OLD 10 :: [004230C7] MOV dword ptr [ESP + 0x18],0x10
+      NEW 12 :: [004230C7] MOV dword ptr [ESP + 0x18],0x12
+  004230D7 +407 [edit] 1B  OLD 03 :: [004230D3] MOV dword ptr [ESP + 0x20],0x3
+      NEW 17 :: [004230D3] MOV dword ptr [ESP + 0x20],0x17
+  00423130 +460 [edit] 1B  OLD 08 :: [0042312C] MOV dword ptr [ESP + 0x30],0x8
+      NEW 27 :: [0042312C] MOV dword ptr [ESP + 0x30],0x27
+  004231D0 +500 [edit] 1B  OLD 16 :: [004231CC] MOV dword ptr [ESP + 0x28],0x16
+      NEW 19 :: [004231CC] MOV dword ptr [ESP + 0x28],0x19
+  0042326A +59a [edit] 1B  OLD 03 :: [00423266] MOV dword ptr [ESP + 0x20],0x3
+      NEW 1e :: [00423266] MOV dword ptr [ESP + 0x20],0x1e
+  0042327E +5ae [edit] 1B  OLD 11 :: [0042327A] MOV dword ptr [ESP + 0x30],0x11
+      NEW 10 :: [0042327A] MOV dword ptr [ESP + 0x30],0x10
+  0042328A +5ba [edit] 1B  OLD 10 :: [00423286] MOV dword ptr [ESP + 0x38],0x10
+      NEW 22 :: [00423286] MOV dword ptr [ESP + 0x38],0x22
+
+====================================================================================================
+## 004246B0 Challenge::Update  (Lawn/Challenge.cpp:2133)  edits=3
+  004246D6 +26 [edit] 1B  OLD 78 :: [004246D5] CMP dword ptr [EAX + 0x24],0x28
+      NEW 7e :: [004246D5] CMP dword ptr [ESI + 0x24],0x28
+  004246D9 +29 [jmp->PVZ target=007997B9] 9B  OLD 75078bfee88eefffff :: [004246D9] JNZ 0x004246e2 ; [004246DB] MOV EDI,ESI ; [004246DD] CALL 0x00423670
+      NEW e9db50370090909090 :: [004246D9] JMP 0x007997b9
+  00424739 +89 [jmp->PVZ target=007997D3] 9B  OLD 75078bfee8fe7b0000 :: [00424739] JNZ 0x00424742 ; [0042473B] MOV EDI,ESI ; [0042473D] CALL 0x0042c340
+      NEW e99550370090909090 :: [00424739] JMP 0x007997d3
+
+====================================================================================================
+## 00425300 Challenge::DrawBackdrop  (Lawn/Challenge.cpp:2387)  edits=1
+  00425392 +92 [edit] 2B  OLD 0c01 :: [00425391] PUSH 0x10c
+      NEW 4402 :: [00425391] PUSH 0x244
+
+====================================================================================================
+## 00425550 Challenge::CanPlantAt  (Lawn/Challenge.cpp:2448)  edits=1
+  00425583 +33 [edit] 1B  OLD 02 :: [00425581] CMP EBX,0x2
+      NEW 06 :: [00425581] CMP EBX,0x6
+
+====================================================================================================
+## 00425840 Challenge::InitZombieWaves  (Lawn/Challenge.cpp:2543)  edits=27
+  00425898 +58 [edit] 1B  OLD d6 :: [00425896] MOV byte ptr [EAX + 0x54d6],BL
+      NEW d7 :: [00425896] MOV byte ptr [EAX + 0x54d7],BL
+  004258A1 +61 [edit] 1B  OLD e2 :: [0042589F] MOV byte ptr [ECX + 0x54e2],BL
+      NEW db :: [0042589F] MOV byte ptr [ECX + 0x54db],BL
+  004258AA +6a [edit] 1B  OLD d7 :: [004258A8] MOV byte ptr [EDX + 0x54d7],BL
+      NEW e2 :: [004258A8] MOV byte ptr [EDX + 0x54e2],BL
+  004258BB +7b [jmp->slack target=00651FB2] 6B  OLD 8898e6540000 :: [004258BB] MOV byte ptr [EAX + 0x54e6],BL
+      NEW e9f2c6220090 :: [004258BB] JMP 0x00651fb2
+  0042590B +cb [edit] 1B  OLD d8 :: [00425909] MOV byte ptr [EAX + 0x54d8],BL
+      NEW dc :: [00425909] MOV byte ptr [EAX + 0x54dc],BL
+  00425914 +d4 [edit] 1B  OLD d6 :: [00425912] MOV byte ptr [ECX + 0x54d6],BL
+      NEW dd :: [00425912] MOV byte ptr [ECX + 0x54dd],BL
+  0042591D +dd [edit] 1B  OLD db :: [0042591B] MOV byte ptr [EDX + 0x54db],BL
+      NEW e0 :: [0042591B] MOV byte ptr [EDX + 0x54e0],BL
+  00425926 +e6 [edit] 1B  OLD d7 :: [00425924] MOV byte ptr [EAX + 0x54d7],BL
+      NEW e3 :: [00425924] MOV byte ptr [EAX + 0x54e3],BL
+  0042592F +ef [edit] 1B  OLD e3 :: [0042592D] MOV byte ptr [ECX + 0x54e3],BL
+      NEW ea :: [0042592D] MOV byte ptr [ECX + 0x54ea],BL
+  00425A9B +25b [jmp->PVZ target=00796225] 6B  OLD 8898e0540000 :: [00425A9B] MOV byte ptr [EAX + 0x54e0],BL
+      NEW e98507370090 :: [00425A9B] JMP 0x00796225
+  00425AE7 +2a7 [edit] 1B  OLD d8 :: [00425AE5] MOV byte ptr [ECX + 0x54d8],BL
+      NEW d7 :: [00425AE5] MOV byte ptr [ECX + 0x54d7],BL
+  00425AF0 +2b0 [edit] 1B  OLD da :: [00425AEE] MOV byte ptr [EDX + 0x54da],BL
+      NEW d8 :: [00425AEE] MOV byte ptr [EDX + 0x54d8],BL
+  00425AF9 +2b9 [edit] 1B  OLD db :: [00425AF7] MOV byte ptr [EAX + 0x54db],BL
+      NEW da :: [00425AF7] MOV byte ptr [EAX + 0x54da],BL
+  00425B02 +2c2 [edit] 1B  OLD d9 :: [00425B00] MOV byte ptr [ECX + 0x54d9],BL
+      NEW db :: [00425B00] MOV byte ptr [ECX + 0x54db],BL
+  00425B0B +2cb [edit] 1B  OLD e3 :: [00425B09] MOV byte ptr [EDX + 0x54e3],BL
+      NEW e2 :: [00425B09] MOV byte ptr [EDX + 0x54e2],BL
+  00425B14 +2d4 [edit] 1B  OLD d7 :: [00425B12] MOV byte ptr [EAX + 0x54d7],BL
+      NEW e3 :: [00425B12] MOV byte ptr [EAX + 0x54e3],BL
+  00425B1D +2dd [edit] 1B  OLD e2 :: [00425B1B] MOV byte ptr [ECX + 0x54e2],BL
+      NEW e9 :: [00425B1B] MOV byte ptr [ECX + 0x54e9],BL
+  00425B26 +2e6 [edit] 1B  OLD e9 :: [00425B24] MOV byte ptr [EDX + 0x54e9],BL
+      NEW f4 :: [00425B24] MOV byte ptr [EDX + 0x54f4],BL
+  00425B39 +2f9 [edit] 1B  OLD d4 :: [00425B37] MOV byte ptr [EAX + 0x54d4],BL
+      NEW d5 :: [00425B37] MOV byte ptr [EAX + 0x54d5],BL
+  00425B42 +302 [edit] 1B  OLD d6 :: [00425B40] MOV byte ptr [ECX + 0x54d6],BL
+      NEW db :: [00425B40] MOV byte ptr [ECX + 0x54db],BL
+  00425B4B +30b [edit] 1B  OLD d8 :: [00425B49] MOV byte ptr [EDX + 0x54d8],BL
+      NEW d4 :: [00425B49] MOV byte ptr [EDX + 0x54d4],BL
+  00425B54 +314 [edit] 1B  OLD db :: [00425B52] MOV byte ptr [EAX + 0x54db],BL
+      NEW f4 :: [00425B52] MOV byte ptr [EAX + 0x54f4],BL
+  00425BA2 +362 [jmp->PVZ target=007E068B] 8B  OLD 8b4e048899ee5400 :: [00425BA2] MOV ECX,dword ptr [ESI + 0x4] ; [00425BA5] MOV byte ptr [ECX + 0x54ee],BL
+      NEW e9e4aa3b000f1f40 :: [00425BA2] JMP 0x007e068b
+  00425BEE +3ae [jmp->slack target=00651E8F] 6B  OLD 889af3540000 :: [00425BEE] MOV byte ptr [EDX + 0x54f3],BL
+      NEW e99cc2220090 :: [00425BEE] JMP 0x00651e8f
+  00425CB2 +472 [edit] 1B  OLD d6 :: [00425CB0] MOV byte ptr [EDX + 0x54d6],BL
+      NEW d8 :: [00425CB0] MOV byte ptr [EDX + 0x54d8],BL
+  00425CBB +47b [edit] 1B  OLD d8 :: [00425CB9] MOV byte ptr [EAX + 0x54d8],BL
+      NEW e9 :: [00425CB9] MOV byte ptr [EAX + 0x54e9],BL
+  00425D19 +4d9 [edit] 1B  OLD d9 :: [00425D17] MOV byte ptr [EDX + 0x54d9],BL
+      NEW e9 :: [00425D17] MOV byte ptr [EDX + 0x54e9],BL
+
+====================================================================================================
+## 00425FF0 Challenge::WhackAZombieSpawning  (Lawn/Challenge.cpp:2790)  edits=5
+  00426044 +54 [edit] 1B  OLD 05 :: [00426043] MOV ECX,0x5
+      NEW 02 :: [00426043] MOV ECX,0x2
+  00426050 +60 [edit] 1B  OLD 01 :: [0042604F] MOV ECX,0x1
+      NEW 02 :: [0042604F] MOV ECX,0x2
+  00426193 +1a3 [edit] 1B  OLD 01 :: [0042618F] MOV dword ptr [ESP + 0x1c],0x1
+      NEW 02 :: [0042618F] MOV dword ptr [ESP + 0x1c],0x2
+  004263CC +3dc [jmp->PVZ target=007E0401] 6B  OLD 50538bdf8bc6 :: [004263CC] PUSH EAX ; [004263CD] PUSH EBX ; [004263CE] MOV EBX,EDI ; [004263D0] MOV EAX,ESI
+      NEW e930a03b0090 :: [004263CC] JMP 0x007e0401
+  004263FD +40d [edit] 1B  OLD 32 :: [004263FA] MOV dword ptr [ESI + 0x68],0x32
+      NEW c8 :: [004263FA] MOV dword ptr [ESI + 0x68],0xc8
+
+====================================================================================================
+## 00426850 Challenge::SpawnZombieWave  (Lawn/Challenge.cpp:2983)  edits=2
+  004268F1 +a1 [jmp->PVZ target=007E09F1] 7B  OLD 83b9f80700002d :: [004268F1] CMP dword ptr [ECX + 0x7f8],0x2d
+      NEW e9fba03b006690 :: [004268F1] JMP 0x007e09f1
+  00426929 +d9 [jmp->PVZ target=007D0400] 5B  OLD e892fdffff :: [00426929] CALL 0x004266c0
+      NEW e9d29a3a00 :: [00426929] JMP 0x007d0400
+
+====================================================================================================
+## 00426B20 Challenge::DrawWeather  (Lawn/Challenge.cpp:3045)  edits=2
+  00426B45 +25 [jmp->PVZ target=0079979D] 9B  OLD 740983b8f807000013 :: [00426B45] JZ 0x00426b50 ; [00426B47] CMP dword ptr [EAX + 0x7f8],0x13
+      NEW e9532c370090909090 :: [00426B45] JMP 0x0079979d
+  00426B7B +5b [jmp->PVZ target=00799787] 5B  OLD 7508568bc7 :: [00426B7B] JNZ 0x00426b85 ; [00426B7D] PUSH ESI ; [00426B7E] MOV EAX,EDI
+      NEW e9072c3700 :: [00426B7B] JMP 0x00799787
+
+====================================================================================================
+## 004275E0 Challenge::UpdatePortalCombat  (Lawn/Challenge.cpp:3333)  edits=1
+  004277D8 +1f8 [edit] 2B  OLD 7017 :: [004277D5] MOV dword ptr [EBX + 0x58],0x1770
+      NEW f401 :: [004277D5] MOV dword ptr [EBX + 0x58],0x1f4
+
+====================================================================================================
+## 0042A890 Challenge::IZombieInitLevel  (Lawn/Challenge.cpp:4531)  edits=37
+  0042AA34 +1a4 [edit] 1B  OLD 00 :: [0042AA33] PUSH 0x0
+      NEW 07 :: [0042AA33] PUSH 0x7
+  0042AB2A +29a [edit] 1B  OLD 00 :: [0042AB29] PUSH 0x0
+      NEW 07 :: [0042AB29] PUSH 0x7
+  0042AB36 +2a6 [edit] 1B  OLD 05 :: [0042AB35] PUSH 0x5
+      NEW 12 :: [0042AB35] PUSH 0x12
+  0042AB5E +2ce [edit] 1B  OLD 15 :: [0042AB5D] PUSH 0x15
+      NEW 2e :: [0042AB5D] PUSH 0x2e
+  0042AB6B +2db [edit] 1B  OLD 05 :: [0042AB6A] PUSH 0x5
+      NEW 12 :: [0042AB6A] PUSH 0x12
+  0042AB78 +2e8 [edit] 1B  OLD 00 :: [0042AB77] PUSH 0x0
+      NEW 07 :: [0042AB77] PUSH 0x7
+  0042AB86 +2f6 [edit] 1B  OLD 04 :: [0042AB85] PUSH 0x4
+      NEW 06 :: [0042AB85] PUSH 0x6
+  0042AB9D +30d [edit] 1B  OLD 04 :: [0042AB9C] PUSH 0x4
+      NEW 06 :: [0042AB9C] PUSH 0x6
+  0042ABB8 +328 [edit] 1B  OLD 16 :: [0042ABB7] PUSH 0x16
+      NEW 19 :: [0042ABB7] PUSH 0x19
+  0042ABC6 +336 [edit] 1B  OLD 16 :: [0042ABC5] PUSH 0x16
+      NEW 19 :: [0042ABC5] PUSH 0x19
+  0042ABE0 +350 [edit] 1B  OLD 00 :: [0042ABDF] PUSH 0x0
+      NEW 07 :: [0042ABDF] PUSH 0x7
+  0042ABFF +36f [edit] 1B  OLD 03 :: [0042ABFE] PUSH 0x3
+      NEW 17 :: [0042ABFE] PUSH 0x17
+  0042AC5D +3cd [edit] 1B  OLD 00 :: [0042AC5C] PUSH 0x0
+      NEW 07 :: [0042AC5C] PUSH 0x7
+  0042AC69 +3d9 [edit] 1B  OLD 05 :: [0042AC68] PUSH 0x5
+      NEW 12 :: [0042AC68] PUSH 0x12
+  0042AC76 +3e6 [edit] 1B  OLD 0a :: [0042AC75] PUSH 0xa
+      NEW 06 :: [0042AC75] PUSH 0x6
+  0042AC83 +3f3 [edit] 1B  OLD 05 :: [0042AC82] PUSH 0x5
+      NEW 12 :: [0042AC82] PUSH 0x12
+  0042AC90 +400 [edit] 1B  OLD 00 :: [0042AC8F] PUSH 0x0
+      NEW 07 :: [0042AC8F] PUSH 0x7
+  0042AC9C +40c [edit] 1B  OLD 00 :: [0042AC9B] PUSH 0x0
+      NEW 07 :: [0042AC9B] PUSH 0x7
+  0042AD07 +477 [edit] 1B  OLD 00 :: [0042AD06] PUSH 0x0
+      NEW 07 :: [0042AD06] PUSH 0x7
+  0042AD14 +484 [edit] 1B  OLD 05 :: [0042AD13] PUSH 0x5
+      NEW 12 :: [0042AD13] PUSH 0x12
+  0042AD5A +4ca [edit] 1B  OLD 16 :: [0042AD59] PUSH 0x16
+      NEW 19 :: [0042AD59] PUSH 0x19
+  0042AD80 +4f0 [edit] 1B  OLD 05 :: [0042AD7F] PUSH 0x5
+      NEW 12 :: [0042AD7F] PUSH 0x12
+  0042AD8D +4fd [edit] 1B  OLD 00 :: [0042AD8C] PUSH 0x0
+      NEW 07 :: [0042AD8C] PUSH 0x7
+  0042AD9A +50a [edit] 1B  OLD 11 :: [0042AD99] PUSH 0x11
+      NEW 2a :: [0042AD99] PUSH 0x2a
+  0042ADDF +54f [edit] 1B  OLD 04 :: [0042ADDE] PUSH 0x4
+      NEW 06 :: [0042ADDE] PUSH 0x6
+  0042ADFA +56a [edit] 1B  OLD 03 :: [0042ADF9] PUSH 0x3
+      NEW 17 :: [0042ADF9] PUSH 0x17
+  0042AE14 +584 [edit] 1B  OLD 00 :: [0042AE13] PUSH 0x0
+      NEW 07 :: [0042AE13] PUSH 0x7
+  0042AE21 +591 [edit] 1B  OLD 11 :: [0042AE20] PUSH 0x11
+      NEW 27 :: [0042AE20] PUSH 0x27
+  0042AE2E +59e [edit] 1B  OLD 04 :: [0042AE2D] PUSH 0x4
+      NEW 06 :: [0042AE2D] PUSH 0x6
+  0042AE5C +5cc [edit] 1B  OLD 16 :: [0042AE5B] PUSH 0x16
+      NEW 19 :: [0042AE5B] PUSH 0x19
+  0042AE6A +5da [edit] 1B  OLD 04 :: [0042AE69] PUSH 0x4
+      NEW 06 :: [0042AE69] PUSH 0x6
+  0042AE8F +5ff [edit] 1B  OLD 12 :: [0042AE8E] PUSH 0x12
+      NEW 34 :: [0042AE8E] PUSH 0x34
+  0042AE9C +60c [edit] 1B  OLD 05 :: [0042AE9B] PUSH 0x5
+      NEW 34 :: [0042AE9B] PUSH 0x34
+  0042AEA9 +619 [edit] 1B  OLD 1c :: [0042AEA8] PUSH 0x1c
+      NEW 28 :: [0042AEA8] PUSH 0x28
+  0042AEDB +64b [edit] 1B  OLD 00 :: [0042AEDA] PUSH 0x0
+      NEW 07 :: [0042AEDA] PUSH 0x7
+  0042AF00 +670 [edit] 1B  OLD 0a :: [0042AEFF] PUSH 0xa
+      NEW 06 :: [0042AEFF] PUSH 0x6
+  0042AF27 +697 [edit] 1B  OLD 1c :: [0042AF26] PUSH 0x1c
+      NEW 28 :: [0042AF26] PUSH 0x28
+
+====================================================================================================
+## 0042DAE0 ChallengeScreen::ChallengeScreen  (Lawn/Widget/ChallengeScreen.cpp:90)  edits=1
+  0042DF5D +47d [edit] 1B  OLD 88 :: [0042DF5D] MOV byte ptr [ECX + 0x54],BL
+      NEW 38 :: [0042DF5D] CMP byte ptr [ECX + 0x54],BL
+
+====================================================================================================
+## 0042FF60 Coin::CoinInitialize  (Lawn/Coin.cpp:27)  edits=1
+  0042FFB9 +59 [edit] 4B  OLD ffffffff :: [0042FFB6] MOV dword ptr [EBP + 0x68],0xffffffff
+      NEW 0f000000 :: [0042FFB6] MOV dword ptr [EBP + 0x68],0xf
+
+====================================================================================================
+## 004309D0 Coin::ScoreCoin  (Lawn/Coin.cpp:425)  edits=8
+  004309F0 +20 [edit] 1B  OLD 19 :: [004309EF] MOV ECX,0x19
+      NEW 32 :: [004309EF] MOV ECX,0x32
+  004309FD +2d [edit] 1B  OLD 0a :: [004309FB] LEA ECX,[EAX + 0xa]
+      NEW 14 :: [004309FB] LEA ECX,[EAX + 0x14]
+  00430A0D +3d [edit] 1B  OLD 32 :: [00430A0B] AND ECX,0x32
+      NEW 64 :: [00430A0B] AND ECX,0x64
+  00430A23 +53 [edit] 1B  OLD 7e :: [00430A23] JLE 0x00430a9d
+      NEW eb :: [00430A23] JMP 0x00430a9d
+  00430A46 +76 [edit] 1B  OLD 01 :: [00430A45] MOV EDX,0x1
+      NEW 05 :: [00430A45] MOV EDX,0x5
+  00430A53 +83 [edit] 1B  OLD 03 :: [00430A51] LEA EDX,[EAX + 0x3]
+      NEW 08 :: [00430A51] LEA EDX,[EAX + 0x8]
+  00430A63 +93 [edit] 1B  OLD 64 :: [00430A61] AND EDX,0x64
+      NEW 96 :: [00430A61] AND EDX,0xffffff96
+  00430A78 +a8 [edit] 1B  OLD 7e :: [00430A78] JLE 0x00430a83
+      NEW eb :: [00430A78] JMP 0x00430a83
+
+====================================================================================================
+## 0043A900 CutScene::StartLevelIntro  (Lawn/CutScene.cpp:671)  edits=1
+  0043AFE6 +6e6 [jmp->PVZ target=007E12F8] 6B  OLD 837924327509 :: [0043AFE6] CMP dword ptr [ECX + 0x24],0x32 ; [0043AFEA] JNZ 0x0043aff5
+      NEW e90d633a0090 :: [0043AFE6] JMP 0x007e12f8
+
+====================================================================================================
+## 0043B6F0 CutScene::AddFlowerPots  (Lawn/CutScene.cpp:1046)  edits=2
+  0043B749 +59 [jmp->PVZ target=00798525] 6B  OLD 8b894c550000 :: [0043B749] MOV ECX,dword ptr [ECX + 0x554c]
+      NEW e9d7cd350090 :: [0043B749] JMP 0x00798525
+  0043B75D +6d [edit] 1B  OLD 03 :: [0043B759] MOV dword ptr [ESP + 0xc],0x3
+      NEW 06 :: [0043B759] MOV dword ptr [ESP + 0xc],0x6
+
+====================================================================================================
+## 0044AB50 GameSelector::DrawOverlay  (Lawn/Widget/GameSelector.cpp:550)  edits=1
+  0044AC8D +13d [edit] 5B  OLD 7c0ec74424 :: [0044AC8D] JL 0x0044ac9d ; [0044AC8F] MOV dword ptr [ESP + 0xc],0x6
+      NEW 83f8097c0b :: [0044AC8D] CMP EAX,0x9 ; [0044AC90] JL 0x0044ac9d
+
+====================================================================================================
+## 0044EAA0 LawnApp::LawnApp  (LawnApp.cpp:71)  edits=1
+  0044EC12 +172 [edit] 2B  OLD 2003 :: [0044EC0C] MOV dword ptr [ESI + 0xc0],0x320
+      NEW 1a04 :: [0044EC0C] MOV dword ptr [ESI + 0xc0],0x41a
+
+====================================================================================================
+## 00452310 LawnApp::UpdatePlayerProfileForFinishingLevel  (LawnApp.cpp:1356)  edits=1
+  00452339 +29 [edit] 1B  OLD 32 :: [00452337] CMP ECX,0x32
+      NEW 47 :: [00452337] CMP ECX,0x47
+
+====================================================================================================
+## 00453670 LawnApp::GetStageString  (LawnApp.cpp:2010)  edits=1
+  004536A0 +30 [edit] 1B  OLD 06 :: [0045369E] CMP EAX,0x6
+      NEW 09 :: [0045369E] CMP EAX,0x9
+
+====================================================================================================
+## 00453B20 LawnApp::HasSeedType  (LawnApp.cpp:2324)  edits=1
+  00453BFF +df [jmp->PVZ target=00797A18] 5B  OLD 83fb307513 :: [00453BFF] CMP EBX,0x30 ; [00453C02] JNZ 0x00453c17
+      NEW e9143e3400 :: [00453BFF] JMP 0x00797a18
+
+====================================================================================================
+## 004586E0 LawnMower::Update  (Lawn/LawnMower.cpp:160)  edits=1
+  00458832 +152 [jmp->PVZ target=007A1A4B] 6B  OLD 837e24197469 :: [00458832] CMP dword ptr [ESI + 0x24],0x19 ; [00458836] JZ 0x004588a1
+      NEW e91492340090 :: [00458832] JMP 0x007a1a4b
+
+====================================================================================================
+## 0045B770 Music::StartGameMusic  (Lawn/System/Music.cpp:686)  edits=1
+  0045B7A9 +39 [jmp->PVZ target=007A19ED] 6B  OLD 837824327522 :: [0045B7A9] CMP dword ptr [EAX + 0x24],0x32 ; [0045B7AD] JNZ 0x0045b7d1
+      NEW e93f62340090 :: [0045B7A9] JMP 0x007a19ed
+
+====================================================================================================
+## 0045DB60 Plant::PlantInitialize  (Lawn/Plant.cpp:85)  edits=16
+  0045DC52 +f2 [jmp->PVZ target=007E2172] 7B  OLD c743402c010000 :: [0045DC52] MOV dword ptr [EBX + 0x40],0x12c
+      NEW e91b4538006690 :: [0045DC52] JMP 0x007e2172
+  0045DC5F +ff [edit] 1B  OLD c8 :: [0045DC5C] MOV dword ptr [EBX + 0x4c],0xc8
+      NEW aa :: [0045DC5C] MOV dword ptr [EBX + 0x4c],0xaa
+  0045DCA8 +148 [jmp->PVZ target=00796000] 6B  OLD 89bbbc000000 :: [0045DCA8] MOV dword ptr [EBX + 0xbc],EDI
+      NEW e95383330090 :: [0045DCA8] JMP 0x00796000
+  0045DE56 +2f6 [edit] 10B  OLD 83f809742383f80a741e :: [0045DE56] CMP EAX,0x9 ; [0045DE59] JZ 0x0045de7e ; [0045DE5B] CMP EAX,0xa ; [0045DE5E] JZ 0x0045de7e
+      NEW 90909090909090909090 :: [0045DE56] NOP ; [0045DE57] NOP ; [0045DE58] NOP ; [0045DE59] NOP ; [0045DE5A] NOP ; [0045DE5B] NOP ; [0045DE5C] NOP ; [0045DE5D] NOP ; [0045DE5E] NOP ; [0045DE5F] NOP
+  0045DE65 +305 [edit] 5B  OLD 83f80f7414 :: [0045DE65] CMP EAX,0xf ; [0045DE68] JZ 0x0045de7e
+      NEW 9090909090 :: [0045DE65] NOP ; [0045DE66] NOP ; [0045DE67] NOP ; [0045DE68] NOP ; [0045DE69] NOP
+  0045E1A7 +647 [edit] 2B  OLD a00f :: [0045E1A4] MOV dword ptr [EBX + 0x40],0xfa0
+      NEW 401f :: [0045E1A4] MOV dword ptr [EBX + 0x40],0x1f40
+  0045E1BA +65a [edit] 2B  OLD a00f :: [0045E1B7] MOV dword ptr [EBX + 0x40],0xfa0
+      NEW e02e :: [0045E1B7] MOV dword ptr [EBX + 0x40],0x2ee0
+  0045E204 +6a4 [jmp->PVZ target=007A147C] 7B  OLD c74340a00f0000 :: [0045E204] MOV dword ptr [EBX + 0x40],0xfa0
+      NEW e9733234009090 :: [0045E204] JMP 0x007a147c
+  0045E215 +6b5 [edit] 2B  OLD 401f :: [0045E212] MOV dword ptr [EBX + 0x40],0x1f40
+      NEW e02e :: [0045E212] MOV dword ptr [EBX + 0x40],0x2ee0
+  0045E242 +6e2 [edit] 2B  OLD 9001 :: [0045E23F] MOV dword ptr [EBX + 0x40],0x190
+      NEW 8403 :: [0045E23F] MOV dword ptr [EBX + 0x40],0x384
+  0045E300 +7a0 [edit] 1B  OLD 64 :: [0045E2FD] MOV dword ptr [EBX + 0x50],0x64
+      NEW 46 :: [0045E2FD] MOV dword ptr [EBX + 0x50],0x46
+  0045E34E +7ee [edit] 2B  OLD dc05 :: [0045E34B] MOV dword ptr [EAX + 0x54],0x5dc
+      NEW f401 :: [0045E34B] MOV dword ptr [EAX + 0x54],0x1f4
+  0045E3F1 +891 [edit] 2B  OLD e02e :: [0045E3EE] MOV dword ptr [EBX + 0x54],0x2ee0
+      NEW 1027 :: [0045E3EE] MOV dword ptr [EBX + 0x54],0x2710
+  0045E445 +8e5 [edit] 2B  OLD a00f :: [0045E442] MOV dword ptr [EBX + 0x40],0xfa0
+      NEW a861 :: [0045E442] MOV dword ptr [EBX + 0x40],0x61a8
+  0045E521 +9c1 [edit] 1B  OLD 64 :: [0045E51E] MOV dword ptr [EBX + 0x50],0x64
+      NEW 1e :: [0045E51E] MOV dword ptr [EBX + 0x50],0x1e
+  0045E5C3 +a63 [edit] 2B  OLD c201 :: [0045E5C0] MOV dword ptr [EBX + 0x40],0x1c2
+      NEW 2003 :: [0045E5C0] MOV dword ptr [EBX + 0x40],0x320
+
+====================================================================================================
+## 0045EB10 Plant::GetDamageRangeFlags  (Lawn/Plant.cpp:582)  edits=2
+  0045EB13 +3 [jmp->PVZ target=0079E9A0] 5B  OLD 83f81a7510 :: [0045EB13] CMP EAX,0x1a ; [0045EB16] JNZ 0x0045eb28
+      NEW e988fe3300 :: [0045EB13] JMP 0x0079e9a0
+  0045EB44 +34 [jmp->PVZ target=0079E900] 5B  OLD 83f827746c :: [0045EB44] CMP EAX,0x27 ; [0045EB47] JZ 0x0045ebb5
+      NEW e9b7fd3300 :: [0045EB44] JMP 0x0079e900
+
+====================================================================================================
+## 0045ED00 Plant::DoRowAreaDamage  (Lawn/Plant.cpp:654)  edits=2
+  0045EDEE +ee [edit] 4B  OLD bf140000 :: [0045EDEE] MOV EDI,0x14
+      NEW e9c42f1f :: [0045EDEE] JMP 0x00651db7
+  0045EE22 +122 [edit] 4B  OLD e899290d :: [0045EE22] CALL 0x005317c0
+      NEW e936301f :: [0045EE22] JMP 0x00651e5d
+
+====================================================================================================
+## 0045EF10 Plant::FindTargetAndFire  (Lawn/Plant.cpp:714)  edits=1
+  0045F1E1 +2d1 [edit] 1B  OLD 04 :: [0045F1E0] MOV EAX,0x4
+      NEW 02 :: [0045F1E0] MOV EAX,0x2
+
+====================================================================================================
+## 0045F8A0 Plant::UpdateShooter  (Lawn/Plant.cpp:931)  edits=1
+  0045F939 +99 [jmp->PVZ target=007994B1] 5B  OLD 753f8b4624 :: [0045F939] JNZ 0x0045f97a ; [0045F93B] MOV EAX,dword ptr [ESI + 0x24]
+      NEW e9739b3300 :: [0045F939] JMP 0x007994b1
+
+====================================================================================================
+## 0045F9A0 Plant::UpdateProductionPlant  (Lawn/Plant.cpp:992)  edits=3
+  0045FAFC +15c [edit] 1B  OLD db :: [0045FAFA] LEA ESI,[EAX + -0x25]
+      NEW ea :: [0045FAFA] LEA ESI,[EAX + -0x16]
+  0045FAFF +15f [edit] 1B  OLD 63 :: [0045FAFD] LEA EAX,[ESI + 0x63]
+      NEW 54 :: [0045FAFD] LEA EAX,[ESI + 0x54]
+  0045FB0B +16b [edit] 1B  OLD 02 :: [0045FB0A] MOV ESI,0x2
+      NEW 10 :: [0045FB0A] MOV ESI,0x10
+
+====================================================================================================
+## 0045FC70 Plant::UpdateGraveBuster  (Lawn/Plant.cpp:1094)  edits=1
+  0045FCE3 +73 [edit] 2B  OLD 9001 :: [0045FCE0] MOV dword ptr [EBP + 0x54],0x190
+      NEW 4600 :: [0045FCE0] MOV dword ptr [EBP + 0x54],0x46
+
+====================================================================================================
+## 00460060 Plant::UpdateTanglekelp  (Lawn/Plant.cpp:1190)  edits=1
+  004600E7 +87 [jmp->PVZ target=00797FB2] 7B  OLD c7473c22000000 :: [004600E7] MOV dword ptr [EDI + 0x3c],0x22
+      NEW e9c67e33009090 :: [004600E7] JMP 0x00797fb2
+
+====================================================================================================
+## 00460610 Plant::UpdateTorchwood  (Lawn/Plant.cpp:1373)  edits=3
+  0046065C +4c [jmp->PVZ target=007983DB] 5B  OLD 8b5e5c85db :: [0046065C] MOV EBX,dword ptr [ESI + 0x5c] ; [0046065F] TEST EBX,EBX
+      NEW e97a7d3300 :: [0046065C] JMP 0x007983db
+  00460663 +53 [jmp->PVZ target=007984C5] 5B  OLD 83fb017568 :: [00460663] CMP EBX,0x1 ; [00460666] JNZ 0x004606d0
+      NEW e95d7e3300 :: [00460663] JMP 0x007984c5
+  004606BE +ae [jmp->PVZ target=00798132] 5B  OLD 83fb01750d :: [004606BE] CMP EBX,0x1 ; [004606C1] JNZ 0x004606d0
+      NEW e96f7a3300 :: [004606BE] JMP 0x00798132
+
+====================================================================================================
+## 004606F0 Plant::DoSquashDamage  (Lawn/Plant.cpp:1400)  edits=1
+  004607A9 +b9 [edit] 2B  OLD 0807 :: [004607A8] PUSH 0x708
+      NEW 9808 :: [004607A8] PUSH 0x898
+
+====================================================================================================
+## 00460DD0 Plant::UpdateDoomShroom  (Lawn/Plant.cpp:1580)  edits=1
+  00460DFE +2e [edit] 1B  OLD 64 :: [00460DFB] MOV dword ptr [ESI + 0x50],0x64
+      NEW 46 :: [00460DFB] MOV dword ptr [ESI + 0x50],0x46
+
+====================================================================================================
+## 00461320 Plant::UpdateChomper  (Lawn/Plant.cpp:1759)  edits=4
+  004613BC +9c [edit] 1B  OLD 46 :: [004613B9] MOV dword ptr [EDI + 0x54],0x46
+      NEW 23 :: [004613B9] MOV dword ptr [EDI + 0x54],0x23
+  0046144A +12a [edit] 1B  OLD 74 :: [0046144A] JZ 0x00461456
+      NEW eb :: [0046144A] JMP 0x00461456
+  004614DD +1bd [edit] 1B  OLD 28 :: [004614DC] PUSH 0x28
+      NEW 64 :: [004614DC] PUSH 0x64
+  004614E0 +1c0 [edit] 4B  OLD e8db020d :: [004614E0] CALL 0x005317c0
+      NEW e9a20438 :: [004614E0] JMP 0x007e1987
+
+====================================================================================================
+## 004615D0 Plant::GetFreeMagnetItem  (Lawn/Plant.cpp:1848)  edits=1
+  0046163A +6a [edit] 2B  OLD dc05 :: [00461637] MOV dword ptr [EBP + 0x54],0x5dc
+      NEW 4c04 :: [00461637] MOV dword ptr [EBP + 0x54],0x44c
+
+====================================================================================================
+## 00461D90 Plant::UpdateMagnetShroom  (Lawn/Plant.cpp:2017)  edits=5
+  004620A3 +313 [edit] 1B  OLD 87 :: [004620A2] JA 0x0046218f
+      NEW 80 :: [004620A2] JO 0x0046218f
+  004620C3 +333 [jmp->PVZ target=007E04F1] 5B  OLD 83f902742c :: [004620C3] CMP ECX,0x2 ; [004620C6] JZ 0x004620f4
+      NEW e929e43700 :: [004620C3] JMP 0x007e04f1
+  004620DA +34a [edit] 1B  OLD 03 :: [004620D8] CMP ECX,0x3
+      NEW ff :: [004620D8] CMP ECX,-0x1
+  004620DF +34f [edit] 1B  OLD 0f :: [004620DD] CMP EAX,0xf
+      NEW ff :: [004620DD] CMP EAX,-0x1
+  00462124 +394 [edit] 1B  OLD 74 :: [00462124] JZ 0x0046218f
+      NEW 70 :: [00462124] JO 0x0046218f
+
+====================================================================================================
+## 00462B80 Plant::Squish  (Lawn/Plant.cpp:2334)  edits=1
+  00462BDE +5e [jmp->PVZ target=00797AAE] 5B  OLD 83f802741a :: [00462BDE] CMP EAX,0x2 ; [00462BE1] JZ 0x00462bfd
+      NEW e9cb4e3300 :: [00462BDE] JMP 0x00797aae
+
+====================================================================================================
+## 00462CE0 Plant::UpdateBowling  (Lawn/Plant.cpp:2376)  edits=1
+  00462E7E +19e [edit] 1B  OLD 5a :: [00462E7D] PUSH 0x5a
+      NEW 7f :: [00462E7D] PUSH 0x7f
+
+====================================================================================================
+## 00463150 Plant::UpdateAbilities  (Lawn/Plant.cpp:2528)  edits=4
+  0046323E +ee [jmp->PVZ target=00796250] 5B  OLD 8bc7e8db15 :: [0046323E] MOV EAX,EDI ; [00463240] CALL 0x00464820
+      NEW e90d303300 :: [0046323E] JMP 0x00796250
+  00463248 +f8 [jmp->PVZ target=0079884F] 7B  OLD 85c07e0683c0ff :: [00463248] TEST EAX,EAX ; [0046324A] JLE 0x00463252 ; [0046324C] ADD EAX,-0x1
+      NEW e9025633009090 :: [00463248] JMP 0x0079884f
+  004632B0 +160 [edit] 1B  OLD 64 :: [004632AD] MOV dword ptr [EDI + 0x50],0x64
+      NEW 32 :: [004632AD] MOV dword ptr [EDI + 0x50],0x32
+  004633A1 +251 [jmp->PVZ target=00794B4F] 5B  OLD 83f9167508 :: [004633A1] CMP ECX,0x16 ; [004633A4] JNZ 0x004633ae
+      NEW e9a9173300 :: [004633A1] JMP 0x00794b4f
+
+====================================================================================================
+## 00463470 Plant::IsUpgradableTo  (Lawn/Plant.cpp:2619)  edits=5
+  004634D1 +61 [edit] 1B  OLD 2e :: [004634CF] CMP EAX,0x2e
+      NEW 29 :: [004634CF] CMP EAX,0x29
+  004634D7 +67 [edit] 1B  OLD 15 :: [004634D4] CMP dword ptr [ECX + 0x24],0x15
+      NEW 01 :: [004634D4] CMP dword ptr [ECX + 0x24],0x1
+  0046351D +ad [edit] 1B  OLD 2d :: [0046351B] CMP EAX,0x2d
+      NEW 29 :: [0046351B] CMP EAX,0x29
+  00463523 +b3 [edit] 1B  OLD 1f :: [00463520] CMP dword ptr [ECX + 0x24],0x1f
+      NEW 01 :: [00463520] CMP dword ptr [ECX + 0x24],0x1
+  00463537 +c7 [edit] 1B  OLD 2a :: [00463535] CMP EAX,0x2a
+      NEW 2c :: [00463535] CMP EAX,0x2c
+
+====================================================================================================
+## 00463920 Plant::UpdateReanim  (Lawn/Plant.cpp:2759)  edits=1
+  00463B92 +272 [edit] 1B  OLD 75 :: [00463B92] JNZ 0x00463bae
+      NEW eb :: [00463B92] JMP 0x00463bae
+
+====================================================================================================
+## 00463E40 Plant::Update  (Lawn/Plant.cpp:2876)  edits=1
+  00463E41 +1 [jmp->PVZ target=007E212D] 8B  OLD 8bd88a9344010000 :: [00463E41] MOV EBX,EAX ; [00463E43] MOV DL,byte ptr [EBX + 0x144]
+      NEW e9e7e23700909090 :: [00463E41] JMP 0x007e212d
+
+====================================================================================================
+## 00464820 Plant::UpdateShooting  (Lawn/Plant.cpp:3234)  edits=2
+  00464A3A +21a [jmp->PVZ target=007995EA] 5B  OLD 83f8127413 :: [00464A3A] CMP EAX,0x12 ; [00464A3D] JZ 0x00464a52
+      NEW e9ab4b3300 :: [00464A3A] JMP 0x007995ea
+  00464D4D +52d [edit] 2B  OLD b80b :: [00464D4A] MOV dword ptr [EDI + 0x54],0xbb8
+      NEW e803 :: [00464D4A] MOV dword ptr [EDI + 0x54],0x3e8
+
+====================================================================================================
+## 004660B0 Plant::DrawSeedType  (Lawn/Plant.cpp:4146)  edits=1
+  00466190 +e0 [edit] 1B  OLD 75 :: [00466190] JNZ 0x004661b0
+      NEW eb :: [00466190] JMP 0x004661b0
+
+====================================================================================================
+## 004665B0 Plant::BlowAwayFliers  (Lawn/Plant.cpp:4300)  edits=2
+  004665FE +4e [jmp->slack target=00651222] 5B  OLD 83f8497405 :: [004665FE] CMP EAX,0x49 ; [00466601] JZ 0x00466608
+      NEW e91fac1e00 :: [004665FE] JMP 0x00651222
+  00466644 +94 [edit] 2B  OLD a00f :: [0046663E] MOV dword ptr [ECX + 0x5d4],0xfa0
+      NEW b80b :: [0046663E] MOV dword ptr [ECX + 0x5d4],0xbb8
+
+====================================================================================================
+## 004666A0 Plant::DoSpecial  (Lawn/Plant.cpp:4333)  edits=5
+  004666A0 +0 [jmp->PVZ target=007D05AB] 6B  OLD 558bec83e4f8 :: [004666A0] PUSH EBP ; [004666A1] MOV EBP,ESP ; [004666A3] AND ESP,0xfffffff8
+      NEW e9069f360090 :: [004666A0] JMP 0x007d05ab
+  004667DB +13b [edit] 1B  OLD 73 :: [004667DA] PUSH 0x73
+      NEW 7f :: [004667DA] PUSH 0x7f
+  00466837 +197 [edit] 3B  OLD 0368fa :: [00466836] PUSH 0x3 ; [00466838] PUSH 0xfa
+      NEW 0468ff :: [00466836] PUSH 0x4 ; [00466838] PUSH 0xff
+  00466846 +1a6 [edit] 7B  OLD 8bfbe803feffff :: [00466846] MOV EDI,EBX ; [00466848] CALL 0x00466650
+      NEW 90909090909090 :: [00466846] NOP ; [00466847] NOP ; [00466848] NOP ; [00466849] NOP ; [0046684A] NOP ; [0046684B] NOP ; [0046684C] NOP
+  00466A63 +3c3 [edit] 3B  OLD 006a3c :: [00466A62] PUSH 0x0 ; [00466A64] PUSH 0x3c
+      NEW 016a65 :: [00466A62] PUSH 0x1 ; [00466A64] PUSH 0x65
+
+====================================================================================================
+## 00466E00 Plant::Fire  (Lawn/Plant.cpp:4518)  edits=4
+  004672A5 +4a5 [jmp->slack target=00651B10] 5B  OLD 508b450453 :: [004672A5] PUSH EAX ; [004672A6] MOV EAX,dword ptr [EBP + 0x4] ; [004672A9] PUSH EBX
+      NEW e966a81e00 :: [004672A5] JMP 0x00651b10
+  004672B5 +4b5 [jmp->PVZ target=007A1986] 6B  OLD 8b54243c8bc8 :: [004672B5] MOV EDX,dword ptr [ESP + 0x3c] ; [004672B9] MOV ECX,EAX
+      NEW e9cca6330090 :: [004672B5] JMP 0x007a1986
+  004672F1 +4f1 [jmp->PVZ target=0079E975] 5B  OLD 83f8127559 :: [004672F1] CMP EAX,0x12 ; [004672F4] JNZ 0x0046734f
+      NEW e97f763300 :: [004672F1] JMP 0x0079e975
+  0046736E +56e [edit] 1B  OLD 75 :: [0046736E] JNZ 0x00467381
+      NEW eb :: [0046736E] JMP 0x00467381
+
+====================================================================================================
+## 004675C0 Plant::FindTargetZombie  (Lawn/Plant.cpp:4813)  edits=2
+  00467614 +54 [jmp->PVZ target=007E194A] 6B  OLD 8b5e1c2b5d0c :: [00467614] MOV EBX,dword ptr [ESI + 0x1c] ; [00467617] SUB EBX,dword ptr [EBP + 0xc]
+      NEW e931a3370090 :: [00467614] JMP 0x007e194a
+  00467685 +c5 [jmp->PVZ target=0079969D] 5B  OLD 83f82a7513 :: [00467685] CMP EAX,0x2a ; [00467688] JNZ 0x0046769d
+      NEW e913203300 :: [00467685] JMP 0x0079969d
+
+====================================================================================================
+## 004679B0 Plant::Die  (Lawn/Plant.cpp:4976)  edits=1
+  004679FE +4e [jmp->PVZ target=007E20BF] 7B  OLD c6854101000001 :: [004679FE] MOV byte ptr [EBP + 0x141],0x1
+      NEW e9bca637009090 :: [004679FE] JMP 0x007e20bf
+
+====================================================================================================
+## 00467B00 Plant::GetCost  (Lawn/Plant.cpp:5020)  edits=1
+  00467B96 +96 [edit] 7B  OLD 8b0495c0f26900 :: [00467B96] MOV EAX,dword ptr [EDX*0x4 + 0x69f2c0]
+      NEW b8000000009090 :: [00467B96] MOV EAX,0x0 ; [00467B9B] NOP ; [00467B9C] NOP
+
+====================================================================================================
+## 00467EC0 Plant::IsUpgrade  (Lawn/Plant.cpp:5161)  edits=3
+  00467ED1 +11 [edit] 1B  OLD 2e :: [00467ECF] CMP EAX,0x2e
+      NEW 29 :: [00467ECF] CMP EAX,0x29
+  00467EDB +1b [edit] 1B  OLD 2d :: [00467ED9] CMP EAX,0x2d
+      NEW 29 :: [00467ED9] CMP EAX,0x29
+  00467EE0 +20 [edit] 1B  OLD 2a :: [00467EDE] CMP EAX,0x2a
+      NEW 2c :: [00467EDE] CMP EAX,0x2c
+
+====================================================================================================
+## 00467F90 Plant::GetPlantAttackRect  (Lawn/Plant.cpp:5199)  edits=4
+  00468017 +87 [edit] 1B  OLD 75 :: [00468017] JNZ 0x00468034
+      NEW eb :: [00468017] JMP 0x00468034
+  00468044 +b4 [edit] 1B  OLD 23 :: [00468042] SUB ESI,0x23
+      NEW 90 :: [00468042] SUB ESI,-0x70
+  0046805E +ce [edit] 2B  OLD 2800 :: [0046805D] MOV EDI,0x28
+      NEW 2c01 :: [0046805D] MOV EDI,0x12c
+  004680F2 +162 [edit] 1B  OLD 54 :: [004680F1] MOV EDI,0x154
+      NEW cb :: [004680F1] MOV EDI,0x1cb
+
+====================================================================================================
+## 0046CE80 Projectile::CheckForCollision  (Lawn/Projectile.cpp:240)  edits=3
+  0046CECC +4c [edit] 1B  OLD 85 :: [0046CECB] JNZ 0x0046cf6c
+      NEW 81 :: [0046CECB] JNO 0x0046cf6c
+  0046CFC5 +145 [jmp->PVZ target=00795E00] 10B  OLD 83f90d550f8589000000 :: [0046CFC5] CMP ECX,0xd ; [0046CFC8] PUSH EBP ; [0046CFC9] JNZ 0x0046d058
+      NEW e9368e32009090909090 :: [0046CFC5] JMP 0x00795e00
+  0046CFEB +16b [jmp->PVZ target=00797A78] 6B  OLD 29504083f919 :: [0046CFEB] SUB dword ptr [EAX + 0x40],EDX ; [0046CFEE] CMP ECX,0x19
+      NEW e988aa320090 :: [0046CFEB] JMP 0x00797a78
+
+====================================================================================================
+## 0046D390 Projectile::DoSplashDamage  (Lawn/Projectile.cpp:442)  edits=1
+  0046D468 +d8 [edit] 4B  OLD e853430c :: [0046D468] CALL 0x005317c0
+      NEW e947ac32 :: [0046D468] JMP 0x007980b4
+
+====================================================================================================
+## 0046D490 Projectile::UpdateLobMotion  (Lawn/Projectile.cpp:490)  edits=1
+  0046D83B +3ab [edit] 3B  OLD 016a73 :: [0046D83A] PUSH 0x1 ; [0046D83C] PUSH 0x73
+      NEW 026a7f :: [0046D83A] PUSH 0x2 ; [0046D83C] PUSH 0x7f
+
+====================================================================================================
+## 0046E000 Projectile::DoImpact  (Lawn/Projectile.cpp:799)  edits=1
+  0046E07B +7b [edit] 4B  OLD e840370c :: [0046E07B] CALL 0x005317c0
+      NEW e9e33733 :: [0046E07B] JMP 0x007a1863
+
+====================================================================================================
+## 0046EB20 Projectile::Die  (Lawn/Projectile.cpp:1141)  edits=1
+  0046EB2B +b [jmp->slack target=006512D1] 6B  OLD c64650017411 :: [0046EB2B] MOV byte ptr [ESI + 0x50],0x1 ; [0046EB2F] JZ 0x0046eb42
+      NEW e9a1271e0090 :: [0046EB2B] JMP 0x006512d1
+
+====================================================================================================
+## 0046ECB0 Projectile::ConvertToFireball  (Lawn/Projectile.cpp:1188)  edits=2
+  0046ECB8 +8 [jmp->PVZ target=0079843F] 9B  OLD 3947780f842e010000 :: [0046ECB8] CMP dword ptr [EDI + 0x78],EAX ; [0046ECBB] JZ 0x0046edef
+      NEW e98297320090909090 :: [0046ECB8] JMP 0x0079843f
+  0046ED3D +8d [jmp->PVZ target=0079824A] 5B  OLD 8be8897560 :: [0046ED3D] MOV EBP,EAX ; [0046ED3F] MOV dword ptr [EBP + 0x60],ESI
+      NEW e908953200 :: [0046ED3D] JMP 0x0079824a
+
+====================================================================================================
+## 0047D964 sub_0047D964  (?:0)  edits=1
+  0047D964 +0 [edit] 4B  OLD b86af8ff :: [0047D963] CALL 0x00404420
+      NEW 98e63100 :: [0047D963] CALL 0x0079c000
+
+====================================================================================================
+## 00483270 ImitaterDialog::MouseDown  (Lawn/Widget/ImitaterDialog.cpp:151)  edits=10
+  00483571 +301 [edit] 2B  OLD 9a00 :: [0048356E] MOV dword ptr [EAX + 0x8],0x9a
+      NEW 2201 :: [0048356E] MOV dword ptr [EAX + 0x8],0x122
+  00483650 +3e0 [edit] 2B  OLD a902 :: [0048364D] MOV dword ptr [EAX + 0x8],0x2a9
+      NEW 4003 :: [0048364D] MOV dword ptr [EAX + 0x8],0x340
+  00483E02 +b92 [edit] 1B  OLD 31 :: [00483E00] CMP ESI,0x31
+      NEW 35 :: [00483E00] CMP ESI,0x35
+  0048420B +f9b [edit] 1B  OLD 03 :: [00484209] CMP EDI,0x3
+      NEW 06 :: [00484209] CMP EDI,0x6
+  00484A5A +17ea [jmp->PVZ target=007E2371] 7B  OLD 8bdee8dffbffff :: [00484A5A] MOV EBX,ESI ; [00484A5C] CALL 0x00484640
+      NEW e912d935009090 :: [00484A5A] JMP 0x007e2371
+  00484ADD +186d [edit] 1B  OLD 31 :: [00484ADB] CMP ESI,0x31
+      NEW 35 :: [00484ADB] CMP ESI,0x35
+  00484B7F +190f [edit] 1B  OLD 31 :: [00484B7D] CMP EBX,0x31
+      NEW 35 :: [00484B7D] CMP EBX,0x35
+  004852C1 +2051 [edit] 1B  OLD 31 :: [004852BF] CMP EBX,0x31
+      NEW 35 :: [004852BF] CMP EBX,0x35
+  00485E02 +2b92 [edit] 1B  OLD 31 :: [00485E00] CMP EBX,0x31
+      NEW 35 :: [00485E00] CMP EBX,0x35
+  00485E70 +2c00 [edit] 1B  OLD 31 :: [00485E6E] CMP EBX,0x31
+      NEW 35 :: [00485E6E] CMP EBX,0x35
+
+====================================================================================================
+## 00486BB7 sub_00486BB7  (?:0)  edits=1
+  00486BB7 +0 [jmp->PVZ target=007E235C] 7B  OLD 8bc6e882daffff :: [00486BB7] MOV EAX,ESI ; [00486BB9] CALL 0x00484640
+      NEW e9a0b735009090 :: [00486BB7] JMP 0x007e235c
+
+====================================================================================================
+## 004876F0 DrawSeedPacket  (Lawn/SeedPacket.cpp:265)  edits=4
+  0048778B +9b [jmp->PVZ target=007A179A] 5B  OLD 83fd287423 :: [0048778B] CMP EBP,0x28 ; [0048778E] JZ 0x004877b3
+      NEW e90aa03100 :: [0048778B] JMP 0x007a179a
+  0048779C +ac [edit] 1B  OLD 2e :: [0048779A] CMP EBP,0x2e
+      NEW 29 :: [0048779A] CMP EBP,0x29
+  004877A6 +b6 [edit] 1B  OLD 2d :: [004877A4] CMP EBP,0x2d
+      NEW 29 :: [004877A4] CMP EBP,0x29
+  004877AB +bb [edit] 1B  OLD 2a :: [004877A9] CMP EBP,0x2a
+      NEW 2c :: [004877A9] CMP EBP,0x2c
+
+====================================================================================================
+## 00489C70 SeedBank::UpdateConveyorBelt  (Lawn/SeedPacket.cpp:1139)  edits=1
+  00489C76 +6 [edit] 1B  OLD 01 :: [00489C70] ADD dword ptr [ESI + 0x34c],0x1
+      NEW 45 :: [00489C70] ADD dword ptr [ESI + 0x34c],0x45
+
+====================================================================================================
+## 0048AAD0 StoreScreen::IsItemUnavailable  (Lawn/Widget/StoreScreen.cpp:206)  edits=1
+  0048AC40 +170 [edit] 2B  OLD 7ed0 :: [0048AC40] JLE 0x0048ac12
+      NEW 9090 :: [0048AC40] NOP ; [0048AC41] NOP
+
+====================================================================================================
+## 0048C740 StoreScreen::PurchaseItem  (Lawn/Widget/StoreScreen.cpp:910)  edits=1
+  0048CAB0 +370 [edit] 1B  OLD 7e :: [0048CAB0] JLE 0x0048cabb
+      NEW eb :: [0048CAB0] JMP 0x0048cabb
+
+====================================================================================================
+## 00522580 Zombie::ZombieInitialize  (Lawn/Zombie.cpp:84)  edits=72
+  00522598 +18 [edit] 1B  OLD 28 :: [00522597] MOV EAX,0x28
+      NEW 23 :: [00522597] MOV EAX,0x23
+  005225A5 +25 [edit] 2B  OLD 0c03 :: [005225A4] ADD EAX,0x30c
+      NEW 1004 :: [005225A4] ADD EAX,0x410
+  00522775 +1f5 [jmp->PVZ target=007D0150] 6B  OLD 899f00010000 :: [00522775] MOV dword ptr [EDI + 0x100],EBX
+      NEW e9d6d92a0090 :: [00522775] JMP 0x007d0150
+  005227B5 +235 [jmp->PVZ target=007D04FA] 17B  OLD c787c80000000e0100008944241c8b4004 :: [005227B5] MOV dword ptr [EDI + 0xc8],0x10e ; [005227BF] MOV dword ptr [ESP + 0x1c],EAX ; [005227C3] MOV EAX,dword ptr [EAX + 0x4]
+      NEW e940dd2a009090909090e988d927009090 :: [005227B5] JMP 0x007d04fa ; [005227BF] JMP 0x007a014c
+  005227FE +27e [edit] 3B  OLD 4c1600 :: [005227FD] JMP 0x00523e4e
+      NEW 5eda2b :: [005227FD] JMP 0x007e0260
+  00522805 +285 [jmp->PVZ target=0079DB17] 6B  OLD 0f8590000000 :: [00522805] JNZ 0x0052289b
+      NEW e90db3270090 :: [00522805] JMP 0x0079db17
+  0052289B +31b [jmp->PVZ target=007D9000] 9B  OLD 83f9040f8590000000 :: [0052289B] CMP ECX,0x4 ; [0052289E] JNZ 0x00522934
+      NEW e960672b0090909090 :: [0052289B] JMP 0x007d9000
+  0052292B +3ab [edit] 2B  OLD 4c04 :: [00522925] MOV dword ptr [EDI + 0xd0],0x44c
+      NEW 7805 :: [00522925] MOV dword ptr [EDI + 0xd0],0x578
+  00522949 +3c9 [edit] 1B  OLD 4c :: [00522943] MOV dword ptr [EDI + 0xdc],0x44c
+      NEW b0 :: [00522943] MOV dword ptr [EDI + 0xdc],0x4b0
+  0052295A +3da [edit] 3B  OLD f01400 :: [00522959] JMP 0x00523e4e
+      NEW abdb2b :: [00522959] JMP 0x007e0509
+  0052299C +41c [edit] 2B  OLD f401 :: [0052299B] MOV EAX,0x1f4
+      NEW e803 :: [0052299B] MOV EAX,0x3e8
+  00522A00 +480 [edit] 3B  OLD 4a1400 :: [005229FF] JMP 0x00523e4e
+      NEW 1aea12 :: [005229FF] JMP 0x0065141e
+  00522A1B +49b [edit] 2B  OLD c201 :: [00522A15] MOV dword ptr [EDI + 0xc8],0x1c2
+      NEW dc05 :: [00522A15] MOV dword ptr [EDI + 0xc8],0x5dc
+  00522B69 +5e9 [jmp->PVZ target=007D074C] 5B  OLD 83f8077555 :: [00522B69] CMP EAX,0x7 ; [00522B6C] JNZ 0x00522bc3
+      NEW e9dedb2a00 :: [00522B69] JMP 0x007d074c
+  00522BB0 +630 [edit] 2B  OLD 7805 :: [00522BAA] MOV dword ptr [EDI + 0xd0],0x578
+      NEW f00a :: [00522BAA] MOV dword ptr [EDI + 0xd0],0xaf0
+  00522BBF +63f [edit] 2B  OLD 8b12 :: [00522BBE] JMP 0x00523e4e
+      NEW fc0e :: [00522BBE] JMP 0x00523abf
+  00522BEF +66f [edit] 1B  OLD 64 :: [00522BE9] MOV dword ptr [EDI + 0xd0],0x64
+      NEW fa :: [00522BE9] MOV dword ptr [EDI + 0xd0],0xfa
+  00522CB5 +735 [edit] 1B  OLD 0a :: [00522CB4] MOV EAX,0xa
+      NEW 01 :: [00522CB4] MOV EAX,0x1
+  00522CE1 +761 [edit] 2B  OLD 6603 :: [00522CE0] ADD EAX,0x366
+      NEW 2e04 :: [00522CE0] ADD EAX,0x42e
+  00522D53 +7d3 [edit] 3B  OLD f71000 :: [00522D52] JMP 0x00523e4e
+      NEW c0632b :: [00522D52] JMP 0x007d9117
+  00522DB4 +834 [edit] 3B  OLD 961000 :: [00522DB3] JMP 0x00523e4e
+      NEW 614d27 :: [00522DB3] JMP 0x00797b19
+  00522DC4 +844 [jmp->PVZ target=007A019E] 6B  OLD 0f84460f0000 :: [00522DC4] JZ 0x00523d10
+      NEW e9d5d3270090 :: [00522DC4] JMP 0x007a019e
+  00522DE1 +861 [edit] 2B  OLD 4605 :: [00522DDB] MOV dword ptr [EDI + 0xc8],0x546
+      NEW ea0b :: [00522DDB] MOV dword ptr [EDI + 0xc8],0xbea
+  00522DF5 +875 [edit] 2B  OLD 2003 :: [00522DF4] ADD EAX,0x320
+      NEW 3804 :: [00522DF4] ADD EAX,0x438
+  00522E83 +903 [edit] 2B  OLD 0a00 :: [00522E82] MOV EAX,0xa
+      NEW 3804 :: [00522E82] MOV EAX,0x438
+  00522E8D +90d [edit] 2B  OLD 5203 :: [00522E87] MOV dword ptr [EDI + 0xc8],0x352
+      NEW ac0d :: [00522E87] MOV dword ptr [EDI + 0xc8],0xdac
+  00522E97 +917 [edit] 2B  OLD 3903 :: [00522E96] ADD EAX,0x339
+      NEW 3804 :: [00522E96] ADD EAX,0x438
+  00522F3A +9ba [edit] 2B  OLD 100f :: [00522F39] JMP 0x00523e4e
+      NEW 810b :: [00522F39] JMP 0x00523abf
+  00522FAF +a2f [edit] 3B  OLD 9b0e00 :: [00522FAE] JMP 0x00523e4e
+      NEW e25c27 :: [00522FAE] JMP 0x00798c95
+  00522FBD +a3d [edit] 2B  OLD 2c01 :: [00522FBC] MOV EAX,0x12c
+      NEW 1603 :: [00522FBC] MOV EAX,0x316
+  00522FDB +a5b [edit] 2B  OLD c201 :: [00522FD9] ADD ESI,0x1c2
+      NEW 0703 :: [00522FD9] ADD ESI,0x307
+  00522FE0 +a60 [edit] 3B  OLD 140000 :: [00522FDF] MOV EAX,0x14
+      NEW 52bf01 :: [00522FDF] MOV EAX,0x1bf52
+  00523064 +ae4 [edit] 3B  OLD e60d00 :: [00523063] JMP 0x00523e4e
+      NEW 74e112 :: [00523063] JMP 0x006511dc
+  005230FB +b7b [edit] 3B  OLD 18a167 :: [005230F9] FLD float ptr [0x0067a118]
+      NEW 300840 :: [005230F9] FLD float ptr [0x00400830]
+  00523139 +bb9 [edit] 2B  OLD 2c01 :: [00523133] MOV dword ptr [EDI + 0xd0],0x12c
+      NEW 2003 :: [00523133] MOV dword ptr [EDI + 0xd0],0x320
+  00523160 +be0 [edit] 2B  OLD f401 :: [0052315D] MOV dword ptr [EDI + 0x68],0x1f4
+      NEW 0100 :: [0052315D] MOV dword ptr [EDI + 0x68],0x1
+  005231DB +c5b [edit] 3B  OLD 6f0c00 :: [005231DA] JMP 0x00523e4e
+      NEW 25e92b :: [005231DA] JMP 0x007e1b04
+  0052327E +cfe [edit] 3B  OLD 14a167 :: [0052327C] FLD float ptr [0x0067a114]
+      NEW 300840 :: [0052327C] FLD float ptr [0x00400830]
+  00523299 +d19 [edit] 3B  OLD b10b00 :: [00523298] JMP 0x00523e4e
+      NEW 251827 :: [00523298] JMP 0x00794ac2
+  00523334 +db4 [edit] 3B  OLD 160b00 :: [00523333] JMP 0x00523e4e
+      NEW 2e1827 :: [00523333] JMP 0x00794b66
+  0052337D +dfd [edit] 1B  OLD 96 :: [00523377] MOV dword ptr [EDI + 0xdc],0x96
+      NEW c8 :: [00523377] MOV dword ptr [EDI + 0xdc],0xc8
+  0052338A +e0a [edit] 3B  OLD c00a00 :: [00523389] JMP 0x00523e4e
+      NEW 20e112 :: [00523389] JMP 0x006514ae
+  005233E3 +e63 [edit] 3B  OLD f09567 :: [005233E1] FLD float ptr [0x006795f0]
+      NEW f10940 :: [005233E1] FLD float ptr [0x004009f1]
+  005234BF +f3f [edit] 2B  OLD 1400 :: [005234B9] MOV dword ptr [EDI + 0xe4],0x14
+      NEW f401 :: [005234B9] MOV dword ptr [EDI + 0xe4],0x1f4
+  005234D6 +f56 [edit] 3B  OLD 740900 :: [005234D5] JMP 0x00523e4e
+      NEW 9fe412 :: [005234D5] JMP 0x00651979
+  005234F3 +f73 [edit] 1B  OLD 0c :: [005234F2] MOV EAX,0xc
+      NEW 01 :: [005234F2] MOV EAX,0x1
+  0052350A +f8a [edit] 2B  OLD 2c01 :: [00523509] ADD EAX,0x12c
+      NEW 5000 :: [00523509] ADD EAX,0x50
+  00523538 +fb8 [edit] 3B  OLD 120900 :: [00523537] JMP 0x00523e4e
+      NEW 7b7c28 :: [00523537] JMP 0x007ab1b7
+  00523541 +fc1 [jmp->PVZ target=007AB11D] 7B  OLD 8bc7e8f8780000 :: [00523541] MOV EAX,EDI ; [00523543] CALL 0x0052ae40
+      NEW e9d77b28006690 :: [00523541] JMP 0x007ab11d
+  0052361E +109e [edit] 2B  OLD 204e :: [0052361C] AND EDX,0x4e20
+      NEW 409c :: [0052361C] AND EDX,0x9c40
+  00523622 +10a2 [jmp->PVZ target=007E132B] 6B  OLD 81c2409c0000 :: [00523622] ADD EDX,0x9c40
+      NEW e904dd2b0090 :: [00523622] JMP 0x007e132b
+  0052370C +118c [edit] 3B  OLD 1a0400 :: [0052370B] JMP 0x00523b2a
+      NEW 38dc12 :: [0052370B] JMP 0x00651348
+  0052378F +120f [edit] 1B  OLD 05 :: [0052378E] MOV EBX,0x5
+      NEW 62 :: [0052378E] MOV EBX,0x62
+  0052382B +12ab [edit] 2B  OLD 4c04 :: [00523825] MOV dword ptr [EAX + 0xd0],0x44c
+      NEW dc05 :: [00523825] MOV dword ptr [EAX + 0xd0],0x5dc
+  00523835 +12b5 [edit] 3B  OLD 150600 :: [00523834] JMP 0x00523e4e
+      NEW c1da12 :: [00523834] JMP 0x006512fa
+  0052395D +13dd [edit] 2B  OLD 9808 :: [00523957] MOV dword ptr [EAX + 0xd0],0x898
+      NEW 280a :: [00523957] MOV dword ptr [EAX + 0xd0],0xa28
+  0052396A +13ea [edit] 3B  OLD e00400 :: [00523969] JMP 0x00523e4e
+      NEW 8cd912 :: [00523969] JMP 0x006512fa
+  00523971 +13f1 [jmp->slack target=00651655] 6B  OLD 0f853a010000 :: [00523971] JNZ 0x00523ab1
+      NEW e9dfdc120090 :: [00523971] JMP 0x00651655
+  00523A7A +14fa [edit] 2B  OLD af00 :: [00523A79] MOV EAX,0xaf
+      NEW 5802 :: --none--
+  00523A87 +1507 [edit] 1B  OLD f4 :: [00523A81] MOV dword ptr [ESI + 0xc8],0x1f4
+      NEW 0e :: --none--
+  00523A91 +1511 [edit] 2B  OLD 1301 :: [00523A90] ADD EAX,0x113
+      NEW 8a02 :: --none--
+  00523AAD +152d [edit] 4B  OLD 9d030000 :: [00523AAC] JMP 0x00523e4e
+      NEW 5fedffff :: --none--
+  00523ABF +153f [jmp->slack target=006518E1] 6B  OLD 5668c88e6600 :: [00523ABF] PUSH ESI ; [00523AC0] PUSH 0x668ec8
+      NEW e91dde120090 :: [00523ABF] JMP 0x006518e1
+  00523B07 +1587 [edit] 3B  OLD 88eb66 :: [00523B06] PUSH 0x66eb88
+      NEW 000840 :: [00523B06] PUSH 0x400800
+  00523BAF +162f [jmp->slack target=00651900] 6B  OLD d905949f6700 :: [00523BAF] FLD float ptr [0x00679f94]
+      NEW e94cdd120090 :: [00523BAF] JMP 0x00651900
+  00523BB9 +1639 [jmp->slack target=0065192A] 6B  OLD d90578976700 :: [00523BB9] FLD float ptr [0x00679778]
+      NEW e96cdd120090 :: [00523BB9] JMP 0x0065192a
+  00523D0C +178c [edit] 3B  OLD 3e0100 :: [00523D0B] JMP 0x00523e4e
+      NEW 39c92b :: [00523D0B] JMP 0x007e0649
+  00523D1C +179c [edit] 1B  OLD 0a :: [00523D1B] MOV EAX,0xa
+      NEW 01 :: [00523D1B] MOV EAX,0x1
+  00523D3E +17be [edit] 2B  OLD 4d03 :: [00523D3D] ADD EAX,0x34d
+      NEW 3804 :: [00523D3D] ADD EAX,0x438
+  00523E0B +188b [edit] 4B  OLD a120756a :: [00523E0B] MOV EAX,[0x006a7520]
+      NEW e9caa427 :: [00523E0B] JMP 0x0079e2da
+  00523E26 +18a6 [jmp->PVZ target=0079E415] 5B  OLD e865f6f4ff :: [00523E26] CALL 0x00473490
+      NEW e9eaa52700 :: [00523E26] JMP 0x0079e415
+  00523FD6 +1a56 [jmp->PVZ target=0079E557] 6B  OLD 889fec000000 :: [00523FD6] MOV byte ptr [EDI + 0xec],BL
+      NEW e97ca5270090 :: [00523FD6] JMP 0x0079e557
+
+====================================================================================================
+## 00524A70 Zombie::PickRandomSpeed  (Lawn/Zombie.cpp:1095)  edits=3
+  00524C27 +1b7 [jmp->slack target=00651528] 6B  OLD d90544966700 :: [00524C27] FLD float ptr [0x00679644]
+      NEW e9fcc8120090 :: [00524C27] JMP 0x00651528
+  00524C34 +1c4 [jmp->slack target=00651503] 6B  OLD d90540966700 :: [00524C34] FLD float ptr [0x00679640]
+      NEW e9cac8120090 :: [00524C34] JMP 0x00651503
+  00524C50 +1e0 [jmp->slack target=006518C6] 6B  OLD d9053c966700 :: [00524C50] FLD float ptr [0x0067963c]
+      NEW e971cc120090 :: [00524C50] JMP 0x006518c6
+
+====================================================================================================
+## 00524EF0 Zombie::BungeeLanding  (Lawn/Zombie.cpp:1208)  edits=1
+  00525127 +237 [edit] 2B  OLD 2c01 :: [00525124] MOV dword ptr [EBP + 0x68],0x12c
+      NEW 5802 :: [00525124] MOV dword ptr [EBP + 0x68],0x258
+
+====================================================================================================
+## 00525480 Zombie::UpdateZombiePogo  (Lawn/Zombie.cpp:1355)  edits=1
+  005254F1 +71 [edit] 3B  OLD 9c9567 :: [005254EF] FLD float ptr [0x0067959c]
+      NEW 670540 :: [005254EF] FLD float ptr [0x00400567]
+
+====================================================================================================
+## 005259D0 Zombie::UpdateZombieCatapult  (Lawn/Zombie.cpp:1501)  edits=2
+  00525A28 +58 [edit] 2B  OLD 2c01 :: [00525A25] MOV dword ptr [EDI + 0x68],0x12c
+      NEW bc02 :: [00525A25] MOV dword ptr [EDI + 0x68],0x2bc
+  00525B28 +158 [edit] 2B  OLD 2c01 :: [00525B25] MOV dword ptr [EDI + 0x68],0x12c
+      NEW bc02 :: [00525B25] MOV dword ptr [EDI + 0x68],0x2bc
+
+====================================================================================================
+## 00525DC0 Zombie::UpdateZombiePolevaulter  (Lawn/Zombie.cpp:1638)  edits=1
+  00525FA4 +1e4 [jmp->PVZ target=007A1459] 6B  OLD 83782417756b :: [00525FA4] CMP dword ptr [EAX + 0x24],0x17 ; [00525FA8] JNZ 0x00526015
+      NEW e9b0b4270090 :: [00525FA4] JMP 0x007a1459
+
+====================================================================================================
+## 005261E0 Zombie::UpdateZombieDolphinRider  (Lawn/Zombie.cpp:1744)  edits=1
+  005266A1 +4c1 [jmp->PVZ target=00797F47] 7B  OLD c7472837000000 :: [005266A1] MOV dword ptr [EDI + 0x28],0x37
+      NEW e9a11827009090 :: [005266A1] JMP 0x00797f47
+
+====================================================================================================
+## 00526AE0 Zombie::UpdateZombieJackInTheBox  (Lawn/Zombie.cpp:1965)  edits=1
+  00526C55 +175 [edit] 1B  OLD 73 :: [00526C54] PUSH 0x73
+      NEW 7f :: [00526C54] PUSH 0x7f
+
+====================================================================================================
+## 00526D10 Zombie::UpdateZombieGargantuar  (Lawn/Zombie.cpp:2015)  edits=3
+  00526ECF +1bf [jmp->PVZ target=007A02FE] 7B  OLD c7432800000000 :: [00526ECF] MOV dword ptr [EBX + 0x28],0x0
+      NEW e92a9427009090 :: [00526ECF] JMP 0x007a02fe
+  00527005 +2f5 [jmp->PVZ target=007A125E] 8B  OLD 6a1856e873b5ffff :: [00527005] PUSH 0x18 ; [00527007] PUSH ESI ; [00527008] CALL 0x00522580
+      NEW e954a22700909090 :: [00527005] JMP 0x007a125e
+  005271AF +49f [jmp->PVZ target=007A0131] 7B  OLD c7432800000000 :: [005271AF] MOV dword ptr [EBX + 0x28],0x0
+      NEW e97d8f27009090 :: [005271AF] JMP 0x007a0131
+
+====================================================================================================
+## 005273D0 Zombie::UpdateZombiePeaHead  (Lawn/Zombie.cpp:2196)  edits=2
+  00527567 +197 [jmp->PVZ target=00799111] 9B  OLD 6a0d52dc25d0926700 :: [00527567] PUSH 0xd ; [00527569] PUSH EDX ; [0052756A] FSUB double ptr [0x006792d0]
+      NEW e9a51b270090909090 :: [00527567] JMP 0x00799111
+  005275B2 +1e2 [edit] 1B  OLD 96 :: [005275AF] MOV dword ptr [EDI + 0x68],0x96
+      NEW 50 :: [005275AF] MOV dword ptr [EDI + 0x68],0x50
+
+====================================================================================================
+## 00527750 Zombie::UpdateZombieGatlingHead  (Lawn/Zombie.cpp:2254)  edits=3
+  00527831 +e1 [edit] 1B  OLD 96 :: [0052782E] MOV dword ptr [EDI + 0x68],0x96
+      NEW 65 :: [0052782E] MOV dword ptr [EDI + 0x68],0x65
+  0052783D +ed [jmp->PVZ target=00795E3E] 11B  OLD 8b07d9ee80b8c508000000 :: [0052783D] MOV EAX,dword ptr [EDI] ; [0052783F] FLDZ ; [00527841] CMP byte ptr [EAX + 0x8c5],0x0
+      NEW e9fce52600909090909090 :: [0052783D] JMP 0x00795e3e
+  00527988 +238 [jmp->PVZ target=00795E18] 7B  OLD c7465c0d000000 :: [00527988] MOV dword ptr [ESI + 0x5c],0xd
+      NEW e98be426009090 :: [00527988] JMP 0x00795e18
+
+====================================================================================================
+## 00528310 Zombie::UpdateZombieDigger  (Lawn/Zombie.cpp:2465)  edits=1
+  00528355 +45 [edit] 2B  OLD 8200 :: [00528352] MOV dword ptr [EDI + 0x68],0x82
+      NEW 4a01 :: [00528352] MOV dword ptr [EDI + 0x68],0x14a
+
+====================================================================================================
+## 00528760 Zombie::SummonBackupDancer  (Lawn/Zombie.cpp:2564)  edits=1
+  00528885 +125 [edit] 1B  OLD 96 :: [00528882] MOV dword ptr [EDI + 0x68],0x96
+      NEW 01 :: [00528882] MOV dword ptr [EDI + 0x68],0x1
+
+====================================================================================================
+## 00528970 Zombie::SummonBackupDancers  (Lawn/Zombie.cpp:2601)  edits=1
+  00528A22 +b2 [edit] 7B  OLD 8984aef4000000 :: [00528A22] MOV dword ptr [ESI + EBP*0x4 + 0xf4],EAX
+      NEW 90909090909090 :: [00528A22] NOP ; [00528A23] NOP ; [00528A24] NOP ; [00528A25] NOP ; [00528A26] NOP ; [00528A27] NOP ; [00528A28] NOP
+
+====================================================================================================
+## 00528B80 Zombie::UpdateZombieBackupDancer  (Lawn/Zombie.cpp:2665)  edits=1
+  00528BE3 +63 [edit] 3B  OLD e8f853 :: [00528BE3] CALL 0x0052dfe0
+      NEW b82c00 :: [00528BE3] MOV EAX,0x2c
+
+====================================================================================================
+## 00528CA0 Zombie::UpdateZombieDancer  (Lawn/Zombie.cpp:2711)  edits=1
+  00528EB7 +217 [edit] 1B  OLD c8 :: [00528EB4] MOV dword ptr [EDI + 0x68],0xc8
+      NEW 0f :: [00528EB4] MOV dword ptr [EDI + 0x68],0xf
+
+====================================================================================================
+## 0052A930 Zombie::UpdateLadder  (Lawn/Zombie.cpp:3744)  edits=1
+  0052AA1A +ea [edit] 5B  OLD e8c1860000 :: [0052AA1A] CALL 0x005330e0
+      NEW 9090909090 :: [0052AA1A] NOP ; [0052AA1B] NOP ; [0052AA1C] NOP ; [0052AA1D] NOP ; [0052AA1E] NOP
+
+====================================================================================================
+## 0052AA40 Zombie::UpdateZombieWalking  (Lawn/Zombie.cpp:3782)  edits=2
+  0052AB2A +ea [jmp->PVZ target=007A010C] 6B  OLD d8642408eb07 :: [0052AB2A] FSUB float ptr [ESP + 0x8] ; [0052AB2E] JMP 0x0052ab37
+      NEW e9dd55270090 :: [0052AB2A] JMP 0x007a010c
+  0052AB37 +f7 [jmp->PVZ target=007AB000] 7B  OLD 837e2407d95e2c :: [0052AB37] CMP dword ptr [ESI + 0x24],0x7 ; [0052AB3B] FSTP float ptr [ESI + 0x2c]
+      NEW e9c40428009090 :: [0052AB37] JMP 0x007ab000
+
+====================================================================================================
+## 0052AD30 Zombie::UpdateZombiePosition  (Lawn/Zombie.cpp:3929)  edits=1
+  0052AD6A +3a [jmp->PVZ target=00797E56] 7B  OLD 740583f816750c :: [0052AD6A] JZ 0x0052ad71 ; [0052AD6C] CMP EAX,0x16 ; [0052AD6F] JNZ 0x0052ad7d
+      NEW e9e7d026009090 :: [0052AD6A] JMP 0x00797e56
+
+====================================================================================================
+## 0052AE60 Zombie::Update  (Lawn/Zombie.cpp:3984)  edits=3
+  0052AE6B +b [jmp->PVZ target=007966E0] 6B  OLD 834660018b1e :: [0052AE6B] ADD dword ptr [ESI + 0x60],0x1 ; [0052AE6F] MOV EBX,dword ptr [ESI]
+      NEW e970b8260090 :: [0052AE6B] JMP 0x007966e0
+  0052AF17 +b7 [jmp->PVZ target=0079E270] 5B  OLD 8b4e6885c9 :: [0052AF17] MOV ECX,dword ptr [ESI + 0x68] ; [0052AF1A] TEST ECX,ECX
+      NEW e954332700 :: [0052AF17] JMP 0x0079e270
+  0052AF29 +c9 [jmp->PVZ target=00796320] 6B  OLD 83c1ff894e68 :: [0052AF29] ADD ECX,-0x1 ; [0052AF2C] MOV dword ptr [ESI + 0x68],ECX
+      NEW e9f2b3260090 :: [0052AF29] JMP 0x00796320
+
+====================================================================================================
+## 0052B110 Zombie::UpdateActions  (Lawn/Zombie.cpp:4110)  edits=6
+  0052B1B4 +a4 [jmp->PVZ target=0079E6DD] 6B  OLD 837e24057506 :: [0052B1B4] CMP dword ptr [ESI + 0x24],0x5 ; [0052B1B8] JNZ 0x0052b1c0
+      NEW e92435270090 :: [0052B1B4] JMP 0x0079e6dd
+  0052B1CD +bd [jmp->slack target=006511C3] 6B  OLD 837e240f7506 :: [0052B1CD] CMP dword ptr [ESI + 0x24],0xf ; [0052B1D1] JNZ 0x0052b1d9
+      NEW e9f15f120090 :: [0052B1CD] JMP 0x006511c3
+  0052B1F9 +e9 [jmp->PVZ target=007E03A8] 6B  OLD 837e240c7505 :: [0052B1F9] CMP dword ptr [ESI + 0x24],0xc ; [0052B1FD] JNZ 0x0052b204
+      NEW e9aa512b0090 :: [0052B1F9] JMP 0x007e03a8
+  0052B238 +128 [jmp->PVZ target=007A12BD] 6B  OLD 837e24187507 :: [0052B238] CMP dword ptr [ESI + 0x24],0x18 ; [0052B23C] JNZ 0x0052b245
+      NEW e98060270090 :: [0052B238] JMP 0x007a12bd
+  0052B245 +135 [jmp->PVZ target=0079662E] 6B  OLD 837e241a7507 :: [0052B245] CMP dword ptr [ESI + 0x24],0x1a ; [0052B249] JNZ 0x0052b252
+      NEW e9e4b3260090 :: [0052B245] JMP 0x0079662e
+  0052B25F +14f [jmp->PVZ target=007E208F] 6B  OLD 837e241d7507 :: [0052B25F] CMP dword ptr [ESI + 0x24],0x1d ; [0052B263] JNZ 0x0052b26c
+      NEW e92b6e2b0090 :: [0052B25F] JMP 0x007e208f
+
+====================================================================================================
+## 0052B340 Zombie::UpdatePlaying  (Lawn/Zombie.cpp:4260)  edits=3
+  0052B41F +df [jmp->PVZ target=007A16BA] 9B  OLD 83c0ff8987b4000000 :: [0052B41F] ADD EAX,-0x1 ; [0052B422] MOV dword ptr [EDI + 0xb4],EAX
+      NEW e99662270090909090 :: [0052B41F] JMP 0x007a16ba
+  0052B446 +106 [edit] 13B  OLD 7e1283c0ff8987ac0000007507 :: [0052B446] JLE 0x0052b45a ; [0052B448] ADD EAX,-0x1 ; [0052B44B] MOV dword ptr [EDI + 0xac],EAX ; [0052B451] JNZ 0x0052b45a
+      NEW 9090e92b622700909090909090 :: [0052B446] NOP ; [0052B447] NOP ; [0052B448] JMP 0x007a1678 ; [0052B451] NOP ; [0052B452] NOP
+  0052B464 +124 [jmp->PVZ target=007A1699] 9B  OLD 83c0ff8987b0000000 :: [0052B464] ADD EAX,-0x1 ; [0052B467] MOV dword ptr [EDI + 0xb0],EAX
+      NEW e93062270090909090 :: [0052B464] JMP 0x007a1699
+
+====================================================================================================
+## 0052BB40 Zombie::AnimateChewEffect  (Lawn/Zombie.cpp:4568)  edits=1
+  0052BC8F +14f [edit] 4B  OLD b9190000 :: [0052BC8F] MOV ECX,0x19
+      NEW e9f16012 :: [0052BC8F] JMP 0x00651d85
+
+====================================================================================================
+## 0052E4C0 Zombie::CanTargetPlant  (Lawn/Zombie.cpp:6031)  edits=1
+  0052E62E +16e [edit] 1B  OLD 00 :: [0052E62A] MOV byte ptr [ESP + 0x28],0x0
+      NEW 01 :: [0052E62A] MOV byte ptr [ESP + 0x28],0x1
+
+====================================================================================================
+## 0052EFF0 Zombie::ApplyAnimRate  (Lawn/Zombie.cpp:6327)  edits=1
+  0052F01F +2f [jmp->PVZ target=0079DAE5] 7B  OLD d944240cd95608 :: [0052F01F] FLD float ptr [ESP + 0xc] ; [0052F023] FST float ptr [ESI + 0x8]
+      NEW e9c1ea26009090 :: [0052F01F] JMP 0x0079dae5
+
+====================================================================================================
+## 0052F050 Zombie::UpdateAnimSpeed  (Lawn/Zombie.cpp:6337)  edits=1
+  0052F100 +b0 [jmp->PVZ target=007961F0] 5B  OLD 3846517454 :: [0052F100] CMP byte ptr [ESI + 0x51],AL ; [0052F103] JZ 0x0052f159
+      NEW e9eb702600 :: [0052F100] JMP 0x007961f0
+
+====================================================================================================
+## 0052F870 Zombie::CheckForPool  (Lawn/Zombie.cpp:6622)  edits=1
+  0052F889 +19 [jmp->slack target=006510CD] 5B  OLD 83f801742c :: [0052F889] CMP EAX,0x1 ; [0052F88C] JZ 0x0052f8ba
+      NEW e93f181200 :: [0052F889] JMP 0x006510cd
+
+====================================================================================================
+## 0052FB40 Zombie::EatPlant  (Lawn/Zombie.cpp:6732)  edits=1
+  0052FCF0 +1b0 [jmp->slack target=00651478] 7B  OLD 834640fc8b4e40 :: [0052FCF0] ADD dword ptr [ESI + 0x40],-0x4 ; [0052FCF4] MOV ECX,dword ptr [ESI + 0x40]
+      NEW e9831712009090 :: [0052FCF0] JMP 0x00651478
+
+====================================================================================================
+## 00530950 Zombie::ApplyChill  (Lawn/Zombie.cpp:7236)  edits=1
+  005309DE +8e [jmp->slack target=00651275] 6B  OLD 8986ac000000 :: [005309DE] MOV dword ptr [ESI + 0xac],EAX
+      NEW e99208120090 :: [005309DE] JMP 0x00651275
+
+====================================================================================================
+## 005323C0 Zombie::HitIceTrap  (Lawn/Zombie.cpp:8123)  edits=1
+  00532493 +d3 [edit] 1B  OLD 14 :: [00532492] PUSH 0x14
+      NEW 7f :: [00532492] PUSH 0x7f
+
+====================================================================================================
+## 005326D0 Zombie::ApplyButter  (Lawn/Zombie.cpp:8257)  edits=1
+  00532741 +71 [edit] 1B  OLD 90 :: [0053273B] MOV dword ptr [ESI + 0xb0],0x190
+      NEW 5e :: [0053273B] MOV dword ptr [ESI + 0xb0],0x15e
+
+====================================================================================================
+## 00532B40 Zombie::RemoveColdEffects  (Lawn/Zombie.cpp:8392)  edits=1
+  00532B51 +11 [jmp->PVZ target=00798381] 9B  OLD 83beac000000007e0f :: [00532B51] CMP dword ptr [ESI + 0xac],0x0 ; [00532B58] JLE 0x00532b69
+      NEW e92b58260090909090 :: [00532B51] JMP 0x00798381
+
+====================================================================================================
+## 00533240 Zombie::PlayDeathAnim  (Lawn/Zombie.cpp:8641)  edits=1
+  00533377 +137 [jmp->PVZ target=007D0702] 7B  OLD c7472801000000 :: [00533377] MOV dword ptr [EDI + 0x28],0x1
+      NEW e986d329006690 :: [00533377] JMP 0x007d0702
+
+====================================================================================================
+## 00534C70 Zombie::BossSpawnAttack  (Lawn/Zombie.cpp:9546)  edits=1
+  00534CE7 +77 [jmp->slack target=00651A9C] 6B  OLD 898614010000 :: [00534CE7] MOV dword ptr [ESI + 0x114],EAX
+      NEW e9b0cd110090 :: [00534CE7] JMP 0x00651a9c
+
+====================================================================================================
+## 00534DC0 Zombie::BossSpawnContact  (Lawn/Zombie.cpp:9580)  edits=1
+  00534E10 +50 [jmp->PVZ target=007D07F1] 5B  OLD 51508b4604 :: [00534E10] PUSH ECX ; [00534E11] PUSH EAX ; [00534E12] MOV EAX,dword ptr [ESI + 0x4]
+      NEW e9dcb92900 :: [00534E10] JMP 0x007d07f1
+
+====================================================================================================
+## 005350C0 Zombie::BossBungeeAttack  (Lawn/Zombie.cpp:9678)  edits=1
+  00535101 +41 [jmp->slack target=00651AC9] 6B  OLD 898634010000 :: [00535101] MOV dword ptr [ESI + 0x134],EAX
+      NEW e9c3c9110090 :: [00535101] JMP 0x00651ac9
+
+====================================================================================================
+## 00536080 Zombie::UpdateBoss  (Lawn/Zombie.cpp:9975)  edits=1
+  005362D9 +259 [jmp->slack target=00651ABA] 6B  OLD 898734010000 :: [005362D9] MOV dword ptr [EDI + 0x134],EAX
+      NEW e9dcb7110090 :: [005362D9] JMP 0x00651aba
+
+====================================================================================================
+## 00536EA0 Zombie::SetupWaterTrack  (Lawn/Zombie.cpp:10461)  edits=1
+  0053801A +117a [jmp->PVZ target=00794100] 6B  OLD 8b4128394624 :: [0053801A] MOV EAX,dword ptr [ECX + 0x28] ; [0053801D] CMP dword ptr [ESI + 0x24],EAX
+      NEW e9e1c0250090 :: [0053801A] JMP 0x00794100
+
+====================================================================================================
+## 0054DFE4 sub_0054DFE4  (?:0)  edits=1
+  0054DFE4 +0 [edit] 1B  OLD 28 :: [0054DFE3] JZ 0x0054e00d
+      NEW 65 :: [0054DFE3] JZ 0x0054e04a
+
+====================================================================================================
+## 0054EBA8 sub_0054EBA8  (?:0)  edits=1
+  0054EBA8 +0 [edit] 2B  OLD 742e :: [0054EBA8] JZ 0x0054ebd8
+      NEW eb00 :: [0054EBA8] JMP 0x0054ebaa
+
+====================================================================================================
+## 00551EC6 sub_00551EC6  (?:0)  edits=1
+  00551EC6 +0 [jmp->PVZ target=0079400A] 5B  OLD 8b168b4228 :: [00551EC6] MOV EDX,dword ptr [ESI] ; [00551EC8] MOV EAX,dword ptr [EDX + 0x28]
+      NEW e93f212400 :: [00551EC6] JMP 0x0079400a

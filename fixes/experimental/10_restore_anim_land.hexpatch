@@ -1,0 +1,2 @@
+# Restore the shared "anim_land" string (currently "anim_idle" at 0x6682A0, used by 6 call sites).
+0x2682a5 6c616e64

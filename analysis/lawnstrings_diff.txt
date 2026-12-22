@@ -1,0 +1,1019 @@
+keys base 874 mod 872
+new keys: ['DIO']
+[PEASHOOTER_TOOLTIP]
+  OLD: 向敌人射出豌豆
+  NEW: 向敌人射击豌豆
+[CHERRY_BOMB]
+  OLD: 樱桃炸弹
+  NEW: 樱桃D型TNT炸药
+[CHERRY_BOMB_TOOLTIP]
+  OLD: 炸掉一定区域内的所有僵尸
+  NEW: 炸掉一定区域内的所有敌人
+[WALL_NUT_TOOLTIP]
+  OLD: 阻碍僵尸前进, 并保护你其他的植物
+  NEW: 阻碍敌人前进, 并保护你的防线
+[REPEATER_TOOLTIP]
+  OLD: 一次发射两颗豌豆
+  NEW: 一次射击两颗豌豆
+[POTATO_MINE]
+  OLD: 土豆雷
+  NEW: 土豆地雷
+[POTATO_MINE_TOOLTIP]
+  OLD: 敌人接触后爆炸, 但需要时间安放
+  NEW: 敌人接触后爆炸, 但需要时间准备
+[SNOW_PEA_TOOLTIP]
+  OLD: 寒冰射手可造成伤害, 同时又有减速效果
+  NEW: 寒冰射手即可以射击冰豌豆造成伤害, 同时又有减速效果
+[CHOMPER]
+  OLD: 大嘴花
+  NEW: 喷火大嘴花
+[CHOMPER_TOOLTIP]
+  OLD: 能一口气吞下一只僵尸, 但处于咀嚼状态中十分脆弱
+  NEW: 可以向3格范围内喷射火焰
+[SUN_SHROOM]
+  OLD: 阳光菇
+  NEW: “惊喜”礼盒（普通级 武器箱）
+[SUN_SHROOM_TOOLTIP]
+  OLD: 开始提供少量的阳光, 一段时间后提供正常量的阳光
+  NEW: 僵尸接触后造成核爆炸
+[FUME_SHROOM]
+  OLD: 大喷菇
+  NEW: 喷射战士辅助炮台
+[FUME_SHROOM_TOOLTIP]
+  OLD: 喷射可以穿过门板的气液
+  NEW: 作为玉米重型火炮的攻击系统，可以向敌人喷射黄油孢子 / （无法种植！随玉米炮出现）
+[GRAVE_BUSTER]
+  OLD: 墓碑吞噬者
+  NEW: 墓碑肃清者
+[GRAVE_BUSTER_TOOLTIP]
+  OLD: 把它种在墓碑上用来吞噬墓碑
+  NEW: 把他种在墓碑上用来清除墓碑
+[HYPNO_SHROOM]
+  OLD: 魅惑菇
+  NEW: 尤里蘑菇
+[HYPNO_SHROOM_TOOLTIP]
+  OLD: 让一只僵尸为你作战
+  NEW: 通过心灵感应让一名敌人为你作战
+[SCAREDY_SHROOM]
+  OLD: 胆小菇
+  NEW: 胆小菇狙击手
+[SCAREDY_SHROOM_TOOLTIP]
+  OLD: 远程射手, 但敌人靠近时会蜷缩不动
+  NEW: 远程射手, 但敌人靠近时会变成坚果
+[DOOM_SHROOM_TOOLTIP]
+  OLD: 造成大规模的伤害, 但会在原地留下一个坑, 坑中无法种植物
+  NEW: 造成大规模的核爆炸伤害, 但会在原地留下一个坑, 坑中无法种植物
+[THREEPEATER_TOOLTIP]
+  OLD: 一次射出三行的豌豆
+  NEW: 一次射击三行的寒冰豌豆
+[TANGLE_KELP]
+  OLD: 缠绕海草
+  NEW: 苏维埃水雷
+[TANGLE_KELP_TOOLTIP]
+  OLD: 可以将僵尸拉入水底的水生植物
+  NEW: 在敌人靠近时造成爆炸的毁灭性武器
+[JALAPENO_TOOLTIP]
+  OLD: 消灭整行的敌人
+  NEW: 内部充满大量凝固汽油和白磷助燃剂，可以瞬间消灭整行敌人，同时 / 附带一个D型TNT炸药和土豆地雷
+[SPIKEWEED_TOOLTIP]
+  OLD: 扎破轮胎, 也能伤害走在上面的僵尸
+  NEW: 破坏装甲载具的底盘, 也能伤害走在上面的僵尸
+[TALL_NUT]
+  OLD: 高坚果
+  NEW: 高建国先辈
+[TALL_NUT_TOOLTIP]
+  OLD: 不会被跳过的坚实壁垒
+  NEW: 不会被跳过的坚实壁垒，可靠的同志
+[PLANTERN]
+  OLD: 路灯花
+  NEW: 核能火炬
+[PLANTERN_TOOLTIP]
+  OLD: 照亮一片区域, 让玩家可以看穿战场迷雾
+  NEW: 照亮一片区域, 让玩家可以彻底看穿战场迷 / 雾,并且可以高伤害反伤僵尸,豌豆穿过变成 / 高伤害的火豆
+[CACTUS]
+  OLD: 仙人掌
+  NEW: 防空仙人掌
+[CACTUS_TOOLTIP]
+  OLD: 能发射刺穿气球的子弹
+  NEW: 能发射攻击战斗机的子弹
+[BLOVER_TOOLTIP]
+  OLD: 能吹走所有气球和迷雾
+  NEW: 能吹伤所有僵尸和战争迷雾
+[SPLIT_PEA]
+  OLD: 裂荚射手
+  NEW: 防空炮射手
+[SPLIT_PEA_TOOLTIP]
+  OLD: 前后双向发射豌豆
+  NEW: 对飞机发射紫火球,只能防空
+[CABBAGE_PULT]
+  OLD: 卷心菜投手
+  NEW: 卷心菜机枪射手
+[CABBAGE_PULT_TOOLTIP]
+  OLD: 向敌人投掷卷心菜
+  NEW: 向敌人射击和抛射卷心菜，造成火力覆盖。
+[KERNEL_PULT]
+  OLD: 玉米投手
+  NEW: 玉米迫击炮
+[KERNEL_PULT_TOOLTIP]
+  OLD: 向敌人投掷玉米粒或黄油
+  NEW: 向敌人投掷玉米粒子弹或者定身黄油， / 也可以小概率发射毁灭性的反坦克榴弹
+[UMBRELLA_LEAF_TOOLTIP]
+  OLD: 保护邻近的植物, 免受蹦极僵尸和投石车僵尸的攻击
+  NEW: 保护邻近的植物, 免受V2导弹和重型坦克的攻击
+[MELON_PULT_TOOLTIP]
+  OLD: 可以对成群的僵尸们造成巨大伤害
+  NEW: 可以对成群的敌人造成巨大伤害，很适合用于对抗大部队
+[GATLING_PEA]
+  OLD: 机枪射手
+  NEW: 精英机枪射手
+[GATLING_PEA_TOOLTIP]
+  OLD: 一次发射四颗豌豆 / (需要双发射手)
+  NEW: 进行持续性的火力压制 / (需要双发射手)
+[TWIN_SUNFLOWER_TOOLTIP]
+  OLD: 一次提供两倍于向日葵的阳光量 / (需要向日葵)
+  NEW: 一次补给向日葵两倍的阳光量 / (需要向日葵)
+[GLOOM_SHROOM]
+  OLD: 忧郁蘑菇
+  NEW: 忧郁蘑菇（曾哥）
+[GLOOM_SHROOM_TOOLTIP]
+  OLD: 围绕自身释放大量烟雾 / (需要大喷菇)
+  NEW: 围绕自身释放大量烈焰 / (需要喷射战士)
+[CATTAIL]
+  OLD: 香蒲
+  NEW: 香蒲防空机炮
+[CATTAIL_TOOLTIP]
+  OLD: 攻击任何线上的僵尸以及气球僵尸 / (需要睡莲)
+  NEW: 攻击任何线上的敌人以及战斗机 / (需要睡莲)
+[WINTER_MELON]
+  OLD: “冰”瓜
+  NEW: 冰西瓜
+[WINTER_MELON_TOOLTIP]
+  OLD: 能对成群的僵尸造成巨大伤害, 具有减速效果 / (需要西瓜投手)
+  NEW: 能对成群的敌人造成巨大伤害, 具有减速效果 / (需要西瓜投手)
+[GOLD_MAGNET]
+  OLD: 吸金磁
+  NEW: 银吸金磁
+[GOLD_MAGNET_TOOLTIP]
+  OLD: 帮你收集硬币和钻石 / (需要磁力菇)
+  NEW: 帮你收集硬币和钻石 / (需要磁力菇) / 三连吧！！！
+[SPIKEROCK]
+  OLD: 地刺王
+  NEW: 合金地刺王
+[SPIKEROCK_TOOLTIP]
+  OLD: 能扎破多个轮胎, 并伤害经过上面的僵尸, (需要地刺)
+  NEW: 能毁坏多台载具, 并持续伤害经过上面的敌人 / (需要地刺)
+[COB_CANNON]
+  OLD: 玉米加农炮
+  NEW: 玉米重型火炮
+[COB_CANNON_TOOLTIP]
+  OLD: 点击发射致命的玉米棒 / (需要2个玉米投手)
+  NEW: 点击发射致命的玉米炮弹 / (需要2个玉米投手)
+[IMITATER]
+  OLD: 模仿者
+  NEW: 变身茄子
+[IMITATER_TOOLTIP]
+  OLD: 让玩家能使用两份相同的植物, 分别计算冷却时间.
+  NEW: 让玩家能使用两份相同的植物, 分别计算冷却时间
+[EXPLODE_O_NUT]
+  OLD: 爆炸坚果
+  NEW: 爆炸高坚果
+[EXPLODE_O_NUT_TOOLTIP]
+  OLD: 僵尸接近后爆炸
+  NEW: 残血生成2核+辣，死后变核
+[SPROUT]
+  OLD: 发芽
+  NEW: 小推车
+[ZOMBIE]
+  OLD: 僵尸
+  NEW: 普通僵尸
+[FLAG_ZOMBIE]
+  OLD: 摇旗僵尸
+  NEW: 冲锋摇旗僵尸
+[POLE_VAULTING_ZOMBIE]
+  OLD: 撑杆僵尸
+  NEW: 撑杆特种僵尸
+[NEWSPAPER_ZOMBIE]
+  OLD: 读报僵尸
+  NEW: 读报僵尸（二的平方爷）
+[SCREEN_DOOR_ZOMBIE]
+  OLD: 铁栅门僵尸
+  NEW: 桶钢门磁力菇僵尸（三爷）
+[FOOTBALL_ZOMBIE]
+  OLD: 橄榄球僵尸
+  NEW: 无畏战士（大爷）
+[DANCING_ZOMBIE]
+  OLD: 舞王僵尸
+  NEW: 冲击者
+[BACKUP_DANCER]
+  OLD: 伴舞僵尸
+  NEW: 党卫军喷火兵
+[DUCKY_TUBE_ZOMBIE]
+  OLD: 鸭子救生圈僵尸
+  NEW: 智障钢门寒冰菇僵尸
+[SNORKEL_ZOMBIE]
+  OLD: 潜水僵尸
+  NEW: U型潜艇
+[ZOMBONI]
+  OLD: 雪撬车僵尸
+  NEW: 喷火装甲车
+[ZOMBIE_BOBSLED_TEAM]
+  OLD: 雪橇僵尸小队
+  NEW: 党卫军部队
+[DOLPHIN_RIDER_ZOMBIE]
+  OLD: 海豚骑士僵尸
+  NEW: 海豚冲锋者僵尸
+[JACK_IN_THE_BOX_ZOMBIE]
+  OLD: 玩偶匣僵尸
+  NEW: 自爆TNT炸药僵尸
+[BALLOON_ZOMBIE]
+  OLD: 气球僵尸
+  NEW: 战斗机僵尸
+[DIGGER_ZOMBIE]
+  OLD: 矿工僵尸
+  NEW: 工兵僵尸
+[POGO_ZOMBIE]
+  OLD: 跳跳僵尸
+  NEW: 骚走位僵尸
+[ZOMBIE_YETI]
+  OLD: 僵尸雪人
+  NEW: 雪人僵尸
+[BUNGEE_ZOMBIE]
+  OLD: 蹦极僵尸
+  NEW: V2导弹
+[LADDER_ZOMBIE]
+  OLD: 扶梯僵尸
+  NEW: 迷雾工兵
+[CATAPULT_ZOMBIE]
+  OLD: 投石车僵尸
+  NEW: 重型坦克
+[GARGANTUAR]
+  OLD: 伽刚特尔
+  NEW: 无畏伽刚特尔
+[REDEYED_GARGANTUAR]
+  OLD: 暴走伽刚特尔
+  NEW: 进击の无畏伽刚特尔
+[IMP]
+  OLD: 小鬼僵尸
+  NEW: 航空引导者
+[BOSS]
+  OLD: 僵王博士
+  NEW: 僵尸博士
+[PEASHOOTER_DESCRIPTION]
+  OLD: 豌豆射手，你的第一道防线。它们通过发射豌 / 豆来攻击僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {SHORTLINE} / {FLAVOR}一棵植物，怎么能如此快地生长，并发射如此 / 多的豌豆呢？豌豆射手：“努力工作，奉献自 / 己，再加上一份阳光，高纤维和氧化碳均衡搭 / 配，这种健康早餐让一切成为可能。”
+  NEW: 豌豆射手，你的第一道防线。它们通过发射豌 / 豆来攻击僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {SHORTLINE} / {FLAVOR}一棵植物，怎么能如此快地生长，并射击如此 / 多的豌豆呢？豌豆射手：“努力工作，奉献自 / 己，再加上一份阳光，高纤维和氧化碳均衡搭 / 配，一颗共产主义的心，这种健康早餐让一切 / 成为可能。”
+[SUNFLOWER_DESCRIPTION]
+  OLD: 向日葵，为你生产额外阳光的经济作物。尝试 / 尽可能多种植吧！ / {SHORTLINE} / {KEYWORD}阳光产量：{STAT}中等 / {SHORTLINE} / {FLAVOR} / 向日葵情不自禁地和着节拍起舞。是什么节拍 / 呢？嗨，是大地自己用来提神的爵士节拍，这 / 种频率的节拍，只有向日葵才能听到。
+  NEW: 向日葵，为你生产额外阳光的经济作物。尝试 / 尽可能多的种植吧！ / {SHORTLINE} / {KEYWORD}阳光产量：{STAT}中等 / {SHORTLINE} / {FLAVOR} / 向日葵情不自禁地和着节拍起舞。是什么节拍 / 呢？嗨，是大地自己用来提神的爵士节拍，这 / 种频率的节拍，只有向日葵才能听到。 / “我们不生产阳光，我们只是天然养料的搬运 / 工”
+[WALL_NUT_DESCRIPTION]
+  OLD: 坚果墙拥有足以让你用来保护其它植物的坚硬 / 外壳。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高 / {SHORTLINE} / {FLAVOR}坚果墙：“人们想知道，经常被僵尸啃的感觉 / 怎样？他们不知道，我有限的感官，只能让我 / 感到一种麻麻的感觉，像是，令人放松的背部 / 按摩。”
+  NEW: 坚果墙拥有足以让你保护其它植物的坚硬外壳。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高 / {SHORTLINE} / {FLAVOR}坚果墙：“人们想知道，经常被敌人雷普的感 / 觉怎样？他们不知道，我有限的感官，只能让 / 我感到一种麻麻的感觉，像是，令人放松的直 / 肠按摩。如果说在屏幕前脱出来的话，作为植 / 物的职业生涯就要结束了罢，那么，就用大的 / 声音来掩盖过去罢！噗哩噗哩噗哩！噗流流流 / 流，哼，哼，哼，啊啊啊啊啊啊啊啊啊啊啊， / 啊啊啊啊啊啊啊啊啊啊啊啊啊！额啊啊啊啊啊 / 啊啊啊啊啊啊啊啊啊！哼啊啊啊啊啊啊啊！啊 / 啊啊啊啊啊！额啊啊啊...啊啊啊...啊...啊. / ..”
+[CHERRY_BOMB_DESCRIPTION]
+  OLD: 樱桃炸弹，能以炸掉一定区域内所有僵尸。他 / 们一种下就会立刻引爆，所有请把他们种在僵 / 尸们的身边。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}一个中等区域内的所有僵尸 / {KEYWORD}使用方法：{STAT}单独使用，立即爆炸 / {SHORTLINE} / {FLAVOR}“我要‘爆’开了，”樱桃一号说。“不，我 / 们是要‘炸’开了！”它哥哥樱桃二号说。经 / 过激烈的商议之后，他们才统一“爆炸”这个 / 说法。
+  NEW: 樱桃D型TNT炸弹，能以炸掉一定区域内所有敌 / 人。他们一种下就会立刻引爆，所有请把他们 / 种在敌人们的身边。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}一个中等区域内的所有僵尸 / {KEYWORD}使用方法：{STAT}单独使用，立即爆炸 / {SHORTLINE} / {FLAVOR}“我要‘爆’开了，”樱桃一号说。“不，我 / 们是要‘炸’开了！”它哥哥樱桃二号说。经 / 过激烈的商议之后，它们才统一达成“爆炸” / 这个说法。
+[POTATO_MINE_DESCRIPTION]
+  OLD: 土豆雷具有强大的威力，但是他们需要点时间 / ，来武装自己。你应把他们种在僵尸前进的路 / 上，当他们一被接触就会爆炸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}一个小区域内的所有僵尸 / {KEYWORD}使用方法：{STAT}单独使用，需要一定准备时间才能 / 起作用。 / {SHORTLINE} / {FLAVOR}一些人说土豆雷很懒，因为他总是把所有事情 / 留到最后。土豆雷才没空理他们，他正忙着考 / 虑他的投资战略呢。
+  NEW: 土豆雷具有强大的威力；但是他们需要点时间 / 来武装自己。你应把他们种在僵尸前进的路上 / ，当他们一被接触就会爆炸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}一个小区域内的所有僵尸 / {KEYWORD}使用方法：{STAT}单独使用，需要一定准备时间才能 / 起作用。 / {SHORTLINE} / {FLAVOR}一些人说土豆雷很懒，因为他总是把所有事情 / 留到最后。土豆雷才没空理他们，他正忙着考 / 虑他的投资战略呢。
+[REPEATER_DESCRIPTION]
+  OLD: 双发射手可以一次发射两颗豌豆 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等(每颗) / {KEYWORD}发射速度：{STAT}两倍 / {SHORTLINE} / {FLAVOR} / 双发射手很凶悍，他是在街头混大的。他不在 / 乎任何人的看法，无论是植物还是僵尸，他打 / 出豌豆，是为了让别人离他远点。其实呢，双 / 发射手一直暗暗地渴望着爱情。
+  NEW: 双发射手可以一次发射两颗豌豆 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等(每颗) / {KEYWORD}发射速度：{STAT}两倍 / {SHORTLINE} / {FLAVOR} / 双发射手非常凶悍，可以说他是在街头混大的 / 。他的手枪水平非常优秀。这也使得他成为部 / 队里非常优秀的士兵。他不在乎任何人的看法 / ，无论是植物还是僵尸，他打出豌豆，是为了 / 让别人离他远点。其实呢，双发射手一直暗暗 / 地渴望着爱情。 / “别把我们算在内，咱说走就走！”
+[SNOW_PEA_DESCRIPTION]
+  OLD: 寒冰射手会发射寒冰豌豆，来攻击敌人，并具 / 有减速效果。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等，带有减速效果 / {SHORTLINE} / {FLAVOR} / 人们经常告诉寒冰射手他是多么“冷酷”，或 / 者告诫他要“冷静”。他们叫他要“保持镇静 / ”。寒冰射手只是转转他的眼睛。其实他都听 / 见了。
+  NEW: 寒冰射手会射击寒冰豌豆，来攻击敌人，并具 / 有减速效果。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等，带有减速效果 / {SHORTLINE} / {FLAVOR} / 人们经常告诉寒冰射手他是多么“冷酷”，或 / 者告诫他要“冷静”。他们叫他要“保持镇静 / ”寒冰射手只是转转他的眼睛，其实他都听见 / 了。
+[CHOMPER_DESCRIPTION]
+  OLD: 大嘴花可以一口吞掉一整只僵尸，但是他们消 / 化僵尸的时候很脆弱。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}非常近 / {KEYWORD}特点：{STAT}消化时间很长 / {SHORTLINE} / {FLAVOR}大嘴花几乎可以去“恐怖小店”，来表演它的 / 绝技了，不过他的经济人榨取了他太多的钱， / 所以他没去成。尽管如此，大嘴花没有怨言， / 只说了句这只是交易的一部分。
+  NEW: 喷火大嘴花可以向前方纵向3格的范围喷射火 / 焰，压制你的敌人。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}巨大 / {KEYWORD}范围：{STAT}前方纵向3格 / {KEYWORD}特点：{STAT}能力出色，可以及时控制住僵尸 / {SHORTLINE} / {FLAVOR}大嘴花几乎可以到“恐怖小店”表演它的绝技 / 了，不过它的资本家经济人榨取了它太多的钱 / ，还让他996加班，各种压榨所以他没去成。 / 尽管如此，大嘴花没有怨言，只说了句这只事 / 交易的一部分。 / “时间就是金钱”
+[PUFF_SHROOM_DESCRIPTION]
+  OLD: 小喷菇是免费的，不过射程很近。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}近 / {NOCTURNAL}白天要睡觉 / {SHORTLINE} / {FLAVOR}小喷菇：“我也是最近才知道僵尸的存在，和 / 很多蘑菇一样，我只是把他们想象成童话和电 / 影里的怪物。不过这次的经历已经让我大开眼 / 界了。
+  NEW: 小喷菇是免费的，不过射程很近。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}近 / {NOCTURNAL}白天要睡觉 / {SHORTLINE} / {FLAVOR}小喷菇：“我也是最近才知道纳粹的存在，和 / 很多蘑菇一样，我只是把他们想象成童话和电 / 影里的怪物。不过这次的经历已经让我大开眼 / 界了。
+[SUN_SHROOM_DESCRIPTION]
+  OLD: 阳光菇开始提供少量阳光，稍后提供正常数量 / 阳光。 / {SHORTLINE} / {KEYWORD}生产阳光：{STAT}开始低，之后正常 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}阳光菇讨厌阳光。恨到当它内部产生点阳光时 / ，就尽可能快的吐出来。它就是不能忍受这个 / 。对它来说，阳光令人厌恶。
+  NEW: "惊喜"礼盒被敌人接触后会造成核爆炸 / {SHORTLINE} / {KEYWORD}敌人接触爆炸 / {SHORTLINE} / {FLAVOR}这个盒子事下北泽重工的最新产品，事田所 / 浩二先生用小丑盒和TNT炸药再加上CSGO的箱子加 / 以改装和各种实验得到的，售价1145.14美元，实 / 战效果非常好，老六最爱。 / “年产1919810个，高风险，高回报！” / （PS：由于设计师田所浩二先生在制造过程中脱 / 了出来，导致该武器可能发生安全事故，由该武 / 器所造成的任何人工安全事故本工厂概不负责。 / 如有疑问，请拨打本工厂电话：114-514-1919-810）
+[FUME_SHROOM_DESCRIPTION]
+  OLD: 大喷菇喷出的臭气可以穿透铁丝网门。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通，可穿透铁丝网门 / {KEYWORD}范围：{STAT}臭气中的所有僵尸 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}“我以前那份没前途的工作，是为一个面包房 / 生产酵母孢，”大喷菇说。 / “然后小喷菇，上帝保佑它，告诉了我这个喷 / 杀僵尸的机会。现在我真觉得自己完全不同了 / 。”
+  NEW: 喷射战士喷射的黄油孢子可以贯穿整行，并且 / 对该行的敌人造成伤害。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}高，贯穿整行 / {KEYWORD}范围：{STAT}火焰中的所有僵尸 / {NOCTURNAL}只能随玉米重型火炮种植 / {SHORTLINE} / {FLAVOR}“我以前那份没前途的工作，是为一个叫做华 / 莱士的炸鸡汉堡店做汉堡和炸鸡还有各种小吃 / 。”大喷菇说。“然后小喷菇，上帝保佑它， / 告诉了我这个和玉米重型火炮轰杀僵尸的机 / 会。现在我真觉得自己完全不同了。什么？ / 你说我是*战？我告诉你！今天没你好果子 / 吃的！我要把你吊在歪脖子树上打！站住”
+[GRAVE_BUSTER_DESCRIPTION]
+  OLD: 墓碑吞噬者用来吃掉墓碑。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单次使用，只对墓碑生效。 / {KEYWORD}特点：{STAT}吞噬墓碑。 / {SHORTLINE} / {FLAVOR}尽管墓碑吞噬者的外表十分吓人，但他想要所 / 有人都知道，其实他喜欢小猫咪，而且利用业 / 余时间，在一家僵尸康复中心做志愿者。“我 / 只是在做正确的事情，”他说。
+  NEW: 墓碑肃清者用来清除墓碑。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单次使用，只对墓碑生效。 / {KEYWORD}特点：{STAT}清除墓碑。 / {SHORTLINE} / {FLAVOR}尽管墓碑肃清者的外表十分吓人， / 但他想要所有人都知道，其实他喜欢小猫咪， / 像是雪风，俾斯麦，柴郡，香蒲。而且利用 / 业余时间，在一家僵尸康复中心做志愿者。 / “我只是在做正确的事情，”他开心的说并 / 笑着摸了摸旁边雪风的头。
+[HYPNO_SHROOM_DESCRIPTION]
+  OLD: 当僵尸吃下魅惑菇后，他将会掉转方向为你作 / 战 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，接触生效 / {KEYWORD}特点：{STAT}让一只僵尸为你作战 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}魅惑菇声称：“僵尸们是我们的朋友，他们被 / 严重误解了，僵尸们在我们的生态环境里扮演 / 着重要角色。我们可以也应当更努力地让他们 / 学会用我们的方式来思考。”
+  NEW: 当僵尸吃下尤里蘑菇后，他将会因为心灵感应作用掉转 / 方向为你作战。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，接触生效。 / {KEYWORD}特点：{STAT}让一只僵尸为你作战。 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}魅惑菇声称：“僵尸们是我们的朋友，他们被 / 严重误解了，僵尸们在我们的生态环境里扮演 / 着重要角色。我们可以也应当更努力地让他们 / 学会用我们的方式来思考。” / “yuri is MASTER”
+[SCAREDY_SHROOM_DESCRIPTION]
+  OLD: 胆小菇是一种远程射手，敌人接近后会躲起来 / 。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}特点：{STAT}敌人接近后就停止攻击 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}“谁在那？”胆小菇低声说，声音细微难辨。 / “走开！我不想见任何人。除非……除非你是 / 马戏团的人。”
+  NEW: 胆小菇狙击手是一种远程射手，敌人接近后会 / 变成坚果充当防线。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}特点：{STAT}敌人接近后就停止攻击，变成坚果 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}“谁在那？”胆小菇低声说，声音细微难辨。 / “走开！我不想见任何人。除非……除非你是 / 马戏团的人，我可以变个坚果来给大家表演”
+[ICE_SHROOM_DESCRIPTION]
+  OLD: 寒冰菇，能短暂的冻结屏幕上所有僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}非常低，冻结僵尸 / {KEYWORD}范围：{STAT}屏幕上的所有僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}寒冰菇皱着眉头，倒不是因为它不高兴或不满 / 意，只是因为，它儿时因受创伤而遗留下了面 / 瘫。
+  NEW: 寒冰菇，能短暂的冻结屏幕上所有僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}非常低，冻结僵尸 / {KEYWORD}范围：{STAT}屏幕上的所有僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}寒冰菇皱着眉头，倒不是因为它不高兴或不满 / 意，只是因为，它儿时因受创伤而遗留下了面 / 瘫。 / “压力和时间”
+[DOOM_SHROOM_DESCRIPTION]
+  OLD: 毁灭菇可以摧毁大范围的僵尸，并留下一个不 / 能种植物的大弹坑。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}大范围内的所有僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {KEYWORD}特点：{STAT}留下一个弹坑 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}“你很幸运，我是和你一伙的，”毁灭菇说， / “我能摧毁任何你所珍视的东西，小菜一碟。 / ”
+  NEW: 毁灭菇可以造成核爆炸，毁灭大范围的僵尸， / 并留下一个不能种植物的大弹坑。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}大范围内的所有僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {KEYWORD}特点：{STAT}留下一个弹坑 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}“你很幸运，我是和你一伙的，”毁灭菇说， / “我能摧毁任何你所珍视的东西，小菜一碟。” / “很简单，我们制定个计划，就是要赢！”
+[LILY_PAD_DESCRIPTION]
+  OLD: 睡莲可以让你种植非水生植物在它上面。 / {SHORTLINE} / {KEYWORD}特点：{STAT}非水生植物可以种植在它上面 / {AQUATIC}必须种植在水面 / {SHORTLINE} / {FLAVOR}睡莲从不抱怨，它也从来不想知道发生了什么 / 事。在它身上种植物，它也不会说什么。难道 / ，它有什么惊奇想法或者可怕的秘密？没人知 / 道。睡莲把这些都埋藏在心底。
+  NEW: 睡莲可以让你种植非水生植物在它上面。 / {SHORTLINE} / {KEYWORD}特点：{STAT}非水生植物可以种植在它上面。 / {AQUATIC}必须种植在水面 / {SHORTLINE} / {FLAVOR}睡莲从不抱怨，它也从来不想知道发生了什么 / 事。在它身上种植物，它也不会说什么。难道 / ，它有什么惊奇想法或者可怕的秘密？没人知 / 道。睡莲把这些都埋藏在心底。 / “远看是喜剧，近看是悲剧”
+[SQUASH_DESCRIPTION]
+  OLD: 窝瓜会压扁第一个接近它的僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}短，覆盖所有它压到的僵尸。 / {KEYWORD}用法：{STAT}单独使用 / {SHORTLINE} / {FLAVOR}“我准备好了！”窝瓜大吼道，“干吧！！算 / 我一份！没人比我厉害！我就是你要的人！来 / 啊！等啥啊？要的就是这个！”
+  NEW: 窝瓜会压扁第一个接近它的僵尸。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}短，覆盖所有它压到的僵尸。 / {KEYWORD}用法：{STAT}单独使用 / {SHORTLINE} / {FLAVOR}“我准备好了！”窝瓜大吼道，“干吧！算我 / 一份；没人比我厉害，我就是你要的人！来啊 / ！还等什么？要的就是这个。” / “好好学着点！”
+[THREEPEATER_DESCRIPTION]
+  OLD: 三线射手可以在三条线上同时射出豌豆。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通(每颗) / {KEYWORD}范围：{STAT}三线 / {SHORTLINE} / {FLAVOR}三线射手喜欢读书，下棋和在公园里呆坐。他 / 也喜欢演出，特别是现代爵士乐。“我正在寻 / 找我生命中的另一半，”他说。三线射手最爱 / 的数字是5。
+  NEW: 三线射手可以在三条线上同时射击豌豆。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通(每颗) / {KEYWORD}范围：{STAT}散弹 / {SHORTLINE} / {FLAVOR}三线射手喜欢读书、下棋和在公园里傻坐 / 着，他也喜欢演出，特别是现代爵士乐。“我正 / 在寻找我生命中的另一半，”他说。三线射手 / 最爱的一组数字事114514。 / “我都不需要看，就能杀了他们！”
+[TANGLE_KELP_DESCRIPTION]
+  OLD: 缠绕水草是一种可以把接近他的僵尸拉进水中 / 的水生植物。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}用法：{STAT}单独使用，接触后生效 / {AQUATIC}必须种在水中 / {SHORTLINE} / {FLAVOR}“我是完全隐形的，”缠绕水草自己想，“我 / 就藏在水面下，没人会看到我。”他的朋友告 / 诉他，他们可以清楚地看到他。不过，缠绕水 / 草似乎不想改变自己的看法。
+  NEW: 苏维埃水雷是一种可以把接近他的敌人拉进水中 / 并爆炸的毁灭性武器。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}用法：{STAT}单独使用，接触后生效 / {AQUATIC}必须种在水中 / {SHORTLINE} / {FLAVOR}“我是完全隐形的”苏维埃水雷琢磨着，“我 / 就藏匿在水面下，没人会看到我。”他的朋友 / 告诉他，他们可以清楚地看到他。不过，苏维 / 埃水雷仍保留了自己的看法。就像他那一成不 / 变的共产主义之心。
+[JALAPENO_DESCRIPTION]
+  OLD: 火爆辣椒可以摧毁一整条线上的敌人。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}整条线上的僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {SHORTLINE} / {FLAVOR}“嘎嘎嘎嘎嘎嘎嘎！！！”火爆辣椒说。他现 / 在不会爆炸，还不到时候，不过快了，喔~， / 快了快了，快来了。他知道，他感受到了，他 / 一生都是在等待这个时刻！
+  NEW: 火爆辣椒内部充斥着大量凝固汽油和白磷助燃剂， / 可以摧毁一整条线上的敌人，还可以为你带来樱 / 桃D型TNT炸药和土豆地雷 / {SHORTLINE} / {KEYWORD}伤害：{STAT}极高 / {KEYWORD}范围：{STAT}整条线上的僵尸 / {KEYWORD}用法：{STAT}单独使用，立即生效 / {SHORTLINE} / {FLAVOR}“嘎嘎嘎嘎！”火爆辣椒说："他现在不会爆 / 炸，还不到时候"。不过快了，喔！快了快了 / ，快来了。他知道，他感受到了，他一生都是 / 在等待这一刻！
+[SPIKEWEED_DESCRIPTION]
+  OLD: 地刺可以扎破轮胎，并对踩到他的僵尸造成伤 / 害 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}范围：{STAT}所有踩到他的僵尸 / {KEYWORD}特点：{STAT}不会被僵尸吃掉 / {SHORTLINE} / {FLAVOR}地刺痴迷冰球，他买了包厢的季票。他一直关 / 注着他喜欢的球员，他也始终如一的在赛后清 / 理冰球场。但只有一个问题：他害怕冰球。
+  NEW: 地刺可以毁坏载具底盘，并对踩到他的敌人造成伤 / 害 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}范围：{STAT}所有踩到它的敌人 / {KEYWORD}特点：{STAT}不会被僵尸吃掉 / {SHORTLINE} / {FLAVOR}地刺痴迷冰球，它买了包厢的季票。他一直关 / 注着它喜欢的球员，它也始终如一的在赛后清 / 理冰球场。但只有一个问题：它害怕冰球。 / “...我等！”
+[TORCHWOOD_DESCRIPTION]
+  OLD: 火炬树桩可以把穿过他的豌豆变成火球，可以 / 造成两倍伤害。 / {SHORTLINE} / {KEYWORD}特点：{STAT}让穿过他的火球造成两倍伤害。火球也 / 会对附近僵尸造成溅射伤害 / {SHORTLINE} / {FLAVOR}每个人都喜欢并敬重火炬树桩。他们喜欢他的 / 诚实和坚贞的友谊，以及增强豌豆伤害的能力 / 。但他也有自己的秘密：他不识字！
+  NEW: 火炬树桩可以把穿过他的豌豆变成火球，可以 / 造成两倍伤害。 / {SHORTLINE} / {KEYWORD}特点：{STAT}让穿过他的火球造成两倍伤害。火球也 / 会对附近僵尸造成溅射伤害 / {SHORTLINE} / {FLAVOR}每个人都喜欢和拥戴火炬树桩，他们喜欢他的 / 诚实和坚贞的友谊，以及增强豌豆伤害的能力 / 。但它也有“不能说的秘密”：它不识字！
+[TALL_NUT_DESCRIPTION]
+  OLD: 高坚果是重型壁垒植物，而且不会被跨过。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}非常高 / {KEYWORD}特殊：{STAT}不会被跨过或越过 / {SHORTLINE} / {FLAVOR}人们想知道，坚果墙和高坚果是否在竞争。高 / 坚果以男中音的声调大声笑了。“我们之间怎 / 么会存在竞争关系？我们是哥们儿。你知道坚 / 果墙为我做了什么吗……”高坚果的声音越来 / 越小，他狡黠地笑着。
+  NEW: 高建国先辈事重型壁垒植物，而且不会被跨过。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}非常高 / {KEYWORD}特殊：{STAT}不会被跨过或越过 / {SHORTLINE} / {FLAVOR}人们都想知道，坚果墙和高建国先辈 / 是否在竞争。高建国先辈以男中音的声调大声 / 笑了。“我们之间怎么会存在竞争关系？我们 / 是哥们儿。我们很喜欢王道征途！你知道坚果 / 墙为我做了什么吗…”高建国先辈的声音越来 / 越小，他狡黠地笑着。 / “压力马斯内”
+[SEA_SHROOM_DESCRIPTION]
+  OLD: 海蘑菇，能够发射短程孢子的水生植物。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}射程：{STAT}短 / {AQUATIC}必须种在水上 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}海蘑菇从来没看到过大海，大海就在他的名字 / 里，他总听到关于大海的事。他只是没找到合 / 适的时间，总有一天……是的，他会见到海的 / 。
+  NEW: 海蘑菇，能够发射短程孢子的水生植物。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}普通 / {KEYWORD}射程：{STAT}短 / {AQUATIC}必须种在水上 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}海蘑菇从未目睹过大海，大海仅在它的名字里 / 。它总听到有关于大海的传闻。只是没有合适 / 的时间，总有一天……是的，它会亲眼遥望大 / 海的。
+[PLANTERN_DESCRIPTION]
+  OLD: 路灯花，能照亮一片区域，让你看清战场迷雾 / 。 / {SHORTLINE} / {KEYWORD}范围：{STAT}一片圆形区域 / {KEYWORD}特点：{STAT}使你看清战场迷雾 / {SHORTLINE} / {FLAVOR}路灯花拒绝科学，他只会埋头苦干。其他植物 / 吃的是光，挤出的是氧气。路灯花吃的是黑暗 / ，挤出的却是光。对于他如何能产生光这件事 / ，路灯花持谨慎态度。“我不会说这是‘巫术 / ’，我也不会使用‘黑暗力量’，我只是…… / 我想我说得够多的了。”
+  NEW: 核能火炬: / 照亮一片区域, 让玩家可以看穿战争迷雾, / 并且可以高伤害反伤僵尸,豌豆穿过可以 / 变成火豆。 / {SHORTLINE} / {KEYWORD}范围：{STAT}一片圆形区域 / {KEYWORD}特点：{STA}照亮一片区域, 让玩家可以看穿战争迷雾, / 并且可以高伤害反伤僵尸,豌豆穿过变成火豆 / {SHORTLINE} / {FLAVOR}和哥哥不同，他的性格要更好，你知 / 道为什么他的火焰如此明亮吗？这就要从一次 / 旅行说起了，他曾经去一个叫福岛的地方旅游 / 那里有一片碧绿的海洋，据说叫做硫磺海。他 / 后来不慎掉了下去，虽然上来了，但他也发生 / 了很大的变化，这增强了他的实力，现在他每 / 天都很开心。自己在战场上的表现也很赞。 / “我的火焰是世界上最猛烈的!”
+[CACTUS_DESCRIPTION]
+  OLD: 仙人掌发射的穿刺弹可以用来打击地面和空中 / 目标。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}地面和空中 / {SHORTLINE} / {FLAVOR}确实，仙人掌非常“刺儿”，但是她的刺下， / 隐藏藏着颗温柔的心，充满着爱和善良。她只 / 是想拥抱别人，和被别人拥抱。大多数人都做 / 不到这点，但是仙人掌她并不介意。她盯着一 / 只铠甲鼠好一阵子了，这次好像真的可以抱抱 / 了。
+  NEW: 防空仙人掌发射的牙签穿刺弹可以用来打击地 / 面和空中目标。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}地面和空中 / {SHORTLINE} / {FLAVOR}确实，仙人掌非常“刺儿”，但是她的刺下， / 隐藏藏着颗温柔的心，充满着爱和善良。她只 / 是想拥抱别人，和被别人拥抱。大多数人都做 / 不到这点，但是仙人掌她并不介意。她注视着 / 一只铠甲鼠良久，这次好像真的可以抱抱了。 / “我的签很大，你要忍一下”
+[BLOVER_DESCRIPTION]
+  OLD: 三叶草，能吹走所有的气球僵尸，也可以把雾 / 吹散。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，立即生效 / {KEYWORD}特点：{STAT}吹走屏幕上所有的气球僵尸 / {SHORTLINE} / {FLAVOR}当三叶草五岁生日的时候，他得到了一个闪亮 / 的生日蛋糕。他许好愿，然后深吸一口气却只 / 吹灭了60%的蜡烛。然而他没有放弃，小时候 / 的那次失败促使他更加努力直到现在。
+  NEW: 三叶草，能吹伤所有僵尸，也可以把雾 / 吹散。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，立即生效。 / {KEYWORD}特点：{STAT}吹伤所有僵尸。 / {SHORTLINE} / {FLAVOR}当三叶草五岁生日的时候，他得到了一个闪亮 / 的生日蛋糕。他许好愿，然后深吸一口气却只 / 吹灭了60%的蜡烛。然而他没有放弃，小时候 / 的那次失败促使他更加努力直到现在。
+[SPLIT_PEA_DESCRIPTION]
+  OLD: 裂荚射手，可以向前后两个方向发射豌豆。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}前面和后面 / {KEYWORD}发射速度：{STAT}前面为正常速度，后面为两倍速度 / {SHORTLINE} / {FLAVOR}裂荚射手：“没错，我就是双子座。我知道， / 这的确很令人惊奇。不过，有两个头，或者实 / 际上，长着一个头和一个类似头的东西，在背 / 上，对我这条线上的防守帮助很大。
+  NEW: 防空炮射手，对飞机发射紫火球,只能防空 / {SHORTLINE} / {KEYWORD}伤害：{STAT}高 / {KEYWORD}范围：{STAT}天上 / {KEYWORD}发射速度：{STAT}较快 / {SHORTLINE} / {FLAVOR}防空炮射手：“没错，我与 / 机枪射手是同一批参军者,我们都曾在 / 火炮支援连中服役,他最后去了机枪连, / 而我来到了防空支援连。"
+[PUMPKIN_DESCRIPTION]
+  OLD: 南瓜头，可以用他的外壳保护其他植物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高 / {KEYWORD}特点：{STAT}可以种在其他植物上 / {SHORTLINE} / {FLAVOR}南瓜头最近都没收到，关于他表哥刃菲尔德的 / 消息。很明显，刃菲尔德是个大明星，是一种 / ……叫什么运动来着……的体育明星？佩格跳 / 跳球大师？南瓜头反正搞不懂是什么运动，他 / 只想做好他自己的工作。
+  NEW: 南瓜头，可以用它的外壳保护着其它的植物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高 / {KEYWORD}特点：{STAT}可以种在其他植物上 / {SHORTLINE} / {FLAVOR}南瓜头最近都没有关于它表哥“屑菲尔德”的 / 消息，屑菲尔德是个大明星，是一种叫什么运 / 动来着？的体育明星？佩格跳跳球大师？总之 / 南瓜头搞不懂是什么运动，它只想做好他自己 / 的本职工作。
+[MAGNET_SHROOM_DESCRIPTION]
+  OLD: 磁力菇可以用磁力吸取僵尸的头盔等其它金属 / 物品。 / {SHORTLINE} / {KEYWORD}范围：{STAT}靠近的僵尸 / {KEYWORD}特点：{STAT}移除僵尸们所有的金属物品 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}磁力是一种强大的力量，非常强大，强大到有 / 时都吓到磁力菇自己了。能力越大，责任越大 / ，他不知道自己能否肩负得起这责任。
+  NEW: 磁力菇可以用磁力吸取僵尸的头盔等其它金属 / 物品。 / {SHORTLINE} / {KEYWORD}范围：{STAT}靠近的僵尸 / {KEYWORD}特点：{STAT}移除僵尸们所有的金属物品 / {NOCTURNAL}白天睡觉 / {SHORTLINE} / {FLAVOR}磁力是一种强大的力量；非常强大，强大到有 / 时都吓到磁力菇自己了。能力越大，责任越大 / ，他不知道自己能否肩负得起这重担。
+[CABBAGE_PULT_DESCRIPTION]
+  OLD: 卷心菜投手可以投掷卷心菜。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}抛掷 / {SHORTLINE} / {FLAVOR}卷心菜投手用卷心菜砸僵尸干得很好。他以此 / 赚钱，毕竟，他擅长这个。只是首先他不明白 / 僵尸们是怎么爬上屋顶的。
+  NEW: 卷心菜机枪射手可以快速射击和 / 抛射卷心菜。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等 / {KEYWORD}范围：{STAT}抛掷 / {SHORTLINE} / {FLAVOR}卷心菜投手用卷心菜砸僵尸干得很好，它以此 / 赚钱，毕竟，它擅长这个。他之后花了很多钱 / 改造了自己的发射装置，可以进行有效的火力 / 覆盖，现在他可以赚更多的钱。业余时间也会 / 去射击训练。但有个问题他一直不明白： / 僵尸们是怎么爬上屋顶的?
+[FLOWER_POT_DESCRIPTION]
+  OLD: 花盆可以让你在屋顶上种植植物。 / {SHORTLINE} / {KEYWORD}特点：{STAT}允许你在屋顶上种植 / {SHORTLINE} / {FLAVOR}“我是一个让植物栽种的花盆，但我也是一棵 / 植物。是不是很意外？”
+  NEW: 花盆可以让你在屋顶上种植植物。 / {SHORTLINE} / {KEYWORD}特点：{STAT}允许你在屋顶上种植植物 / {SHORTLINE} / {FLAVOR}“我是一个让植物栽种的花盆，但我也是一棵 / 植物。是不是很意外？”
+[KERNEL_PULT_DESCRIPTION]
+  OLD: 玉米投手，可以投掷玉米粒和黄油。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}少量(玉米粒)，中等(黄油) / {KEYWORD}范围：{STAT}抛掷 / {KEYWORD}特点：{STAT}黄油可以暂时固定住僵尸 / {SHORTLINE} / {FLAVOR}玉米投手是投手兄弟中的老大。他们三兄弟当 / 中，只有玉米记得其他人的生日，只是他记得 / 不太准。
+  NEW: 玉米迫击炮，可以投掷玉米粒和黄油，也有小 / 概率投掷致命的玉米反坦克榴弹。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}少量(玉米粒)，中等(黄油) / {KEYWORD}范围：{STAT}抛掷 / {KEYWORD}特点：{STAT}黄油可以暂时固定住僵尸 / {SHORTLINE} / {FLAVOR}玉米迫击炮是投手兄弟中的老大；他们三兄弟 / 当中，只有玉米记得其它人的生日，只不过他记 / 得不太准而已。不过在战场上的抛物线公式和敌 / 人方位以及打击角度他倒是样样精通，毕竟这是 / 作为一位优秀的投手所需要的各种技巧，不是吗 / ？
+[COFFEE_BEAN_DESCRIPTION]
+  OLD: 咖啡豆，可以唤醒睡眠中的蘑菇们。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，立即生效 / {KEYWORD}特点：{STAT}可以种在其他植物上，用来唤醒蘑菇们 / {SHORTLINE} / {FLAVOR}咖啡豆：“嘿，伙计们！嘿，怎么回事？是谁 / ？嘿！你瞧见那个东西没？什么东西？哇！是 / 狮子！”嗯，咖啡豆确定，这样可以让自己很 / 兴奋。
+  NEW: 咖啡豆，可以唤醒睡眠中的蘑菇们。 / {SHORTLINE} / {KEYWORD}使用方法：{STAT}单独使用，立即生效。 / {KEYWORD}特点：{STAT}可以种在其他植物上，用来唤醒蘑菇们 / 。 / {SHORTLINE} / {FLAVOR}咖啡豆：“嘿，伙计们！嘿，怎么回事？是谁 / ？嘿！你瞧见那个玩意了没？什么东西？哇， / “是狮子”！嗯，咖啡豆深信这样可以让自己 / 兴奋。
+[GARLIC_DESCRIPTION]
+  OLD: 大蒜可以让僵尸改变前进的路线。 / {SHORTLINE} / {KEYWORD}范围：{STAT}近距离接触 / {KEYWORD}特点：{STAT}改变僵尸的前进路线 / {SHORTLINE} / {FLAVOR}路线转向，这不仅仅是大蒜的专业，更是他的 / 热情所在。他在布鲁塞尔大学里，获得了转向 / 学的博士学位。他能把路线向量和反击阵列， / 讲上一整天。他甚至会把家里的东西，推到街 / 上去。不知道为啥，他老婆还可以忍受这些。
+  NEW: 大蒜可以让僵尸改变前进的路线。 / {SHORTLINE} / {KEYWORD}范围：{STAT}近距离接触 / {KEYWORD}特点：{STAT}改变僵尸的前进路线 / {SHORTLINE} / {FLAVOR}路线转向；这不仅仅是大蒜的专业，更是它的 / 热情所在。他在布鲁塞尔大学里，获得了转向 / 学的博士学位。它能把路线向量和反击阵列， / 扯上一整天。它甚至会把家里的东西，搬到大 / 街上去。不知道为什么，他老婆还可以忍受这 / 些？
+[UMBRELLA_LEAF_DESCRIPTION]
+  OLD: 叶子保护伞保护着邻近的植物不被蹦极僵尸和 / 投石车僵尸所伤害。 / {SHORTLINE} / {KEYWORD}特点：{STAT}保护邻近的植物，不被蹦极僵尸和投石 / 车僵尸所伤害 / {SHORTLINE} / {FLAVOR}叶子保护伞：“砰！你喜欢这样不，我还可以 / 做给你瞧。砰！哇！我快速向上张开我的叶子 / ，来保护我的邻居。耶！就是这样。没错，就 / 是这样，相信我。
+  NEW: 叶子保护伞保护着邻近的植物不被V2飞弹和 / 重型坦克所伤害。 / {SHORTLINE} / {KEYWORD}特点：{STAT}保护邻近的植物，不被蹦极僵尸和投石 / 车僵尸所伤害 / {SHORTLINE} / {FLAVOR}叶子保护伞：“砰！你喜欢这样不，我还可以 / 做给你瞧。砰！哇！我快速向上张开我的叶子 / ，来保护我的邻居。耶！就是这样。没错，就 / 是这样，相信我。
+[MARIGOLD_DESCRIPTION]
+  OLD: 金盏花可以提供金币和银币。 / {SHORTLINE} / {KEYWORD}特点：{STAT}提供金币和银币 / {SHORTLINE} / {FLAVOR}金盏花花了许多时间，来考虑是吐出一枚金币 / ，还是吐出一枚银币。她权衡着各个角度不停 / 地思索着。她做了坚实的研究，并且，继续出 / 版她当前的研究成果。这就是成功者们，总是 / 最先进的原因。
+  NEW: 金盏花可以提供金币和银币。 / {SHORTLINE} / {KEYWORD}特点：{STAT}提供金币和银币 / {SHORTLINE} / {FLAVOR}“你，与众不同，你喜欢超越。你有梦想，你 / 有力量，你从不把成就作为终点，记住，你的 / 名字叫做：成功！8848钛金手机，钛合金24° / 黄金角立体切割，荷兰进口小牛皮，视网膜高 / 清屏幕，128G顶配内存，1300万高清摄像，向 / 成功的人生致敬。8848钛金手机。成功并不是 / 高瞻远瞩，而是你本来就站在高处，运筹帷幄 / ，掌控未来，这才是8848，这才是胸怀天下。 / 顶峰的目标，钛金的气概，真皮的情怀，让我 / 们向成功的人生致敬，8848钛金手机。”
+[MELON_PULT_DESCRIPTION]
+  OLD: 西瓜投手可以对成群的僵尸造成巨大伤害。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}大 / {KEYWORD}范围：{STAT}抛掷 / {KEYWORD}特点：{STAT}西瓜可以对目标附近的僵尸造成伤害 / {SHORTLINE} / {FLAVOR}低调从来不是西瓜投手的风格，“太阳——赐 / 予我——力量，我可是草地上最能打的人”， / 他说“我不是吹牛，瞅瞅那些统计数字，你就 / 就明白了。”
+  NEW: 西瓜投手可以对成群的僵尸造成巨大伤害。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}大 / {KEYWORD}范围：{STAT}抛掷 / {KEYWORD}特点：{STAT}西瓜可以对目标附近的僵尸造成伤害 / {SHORTLINE} / {FLAVOR}低调从来不是西瓜投手的风格，“太阳——赐 / 予我——力量，我可是草地上最能打的人”， / 他说“我不是吹牛，瞅瞅那些统计数据，你就 / 会明白了。” / “不过现在，另外两位兄弟的输出可比我强多 / 了”西瓜投手抿了一口红茶，喃喃地说。
+[GATLING_PEA_DESCRIPTION]
+  OLD: 机枪射手可以一次发射四颗豌豆 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等(每颗) / {KEYWORD}发射速度：{STAT}四倍 / {KEYWORD}只能种在双发射手上 / {SHORTLINE} / {FLAVOR}当机枪射手宣布他要参军的时候，他的父母很 / 为他担心，他们异口同声地对他说：“亲爱的 / ，但这太危险了。”机枪射手拒绝让步，“生 / 活本就危险，”他这样回答着，此时他的眼睛 / 里，正闪烁着钢铁般的信念。
+  NEW: 精英机枪射手可以向前方进行纵向3格的 / 豌豆子弹火力覆盖，而且还可以发射不同 / 的子弹。 / {SHORTLINE} / {KEYWORD}伤害：{STAT}中等或者高 / {KEYWORD}发射速度：{STAT}持续火力覆盖 / {KEYWORD}只能种在双发射手上 / {SHORTLINE} / {FLAVOR}双发射手服役后，在军队中精湛的手枪技 / 巧使他快速的成长，很快，他就成为了豌 / 豆团队中的领导者，傲慢、聪明、又及其 / 冷漠，特别是在对他面前的敌人的痛苦这 / 一方面。当别人找他聊天时，他自称只是 / 一个喜欢在战场上给当地敌军部队和装甲 / 部队找乐子的家伙。他可以说对自己面临 / 的任何问题都嗤之以鼻，或是蛮不在乎， / 即使这意味着党卫军部队的半履带车已经 / 开到面前，或是面前有无数的敌军士兵， / 又或是即将遭到重型坦克致命的炮火打击 / ，或是喷火兵的火焰喷射器已经开始倾泻 / 怒火，或是TNT炸药爆炸的时间仅剩几秒， / 他也毫不在乎，即使战死沙场，也是十分 / 光荣的事嘛DA☆ZE。 / 他的头盔和上面的黄金勋章以及头盔下的 / 黑色墨镜可以说是他军队生涯中最爱的装 / 扮，它们给予了精英机枪射手钢铁般的意 / 志，让他在战场上所向披靡。 / “梳个大背头，带个太阳镜。”
+[TWIN_SUNFLOWER_DESCRIPTION]
+  OLD: 双子向日葵的阳光产量是普通向日葵的两倍。 / {SHORTLINE} / {KEYWORD}阳光产量：{STAT}双倍 / {KEYWORD}只能种在普通向日葵上 / {SHORTLINE} / {FLAVOR}这是一个疯狂的夜晚，禁忌的科学技术，让双 / 子向日葵来到了这个世界。电闪雷鸣，狂风怒 / 吼，都在表示着这个世界对他的拒绝。但是一 / 切都无济于事，双子向日葵他却仍然活着！
+  NEW: 双子向日葵的阳光产量是普通向日葵的两倍。 / {SHORTLINE} / {KEYWORD}阳光产量：{STAT}双倍 / {KEYWORD}只能种在普通向日葵上 / {SHORTLINE} / {FLAVOR}这是一个疯狂的夜晚，禁忌的科学技术，让双 / 子向日葵来到了这个世界。电闪雷鸣，狂风怒 / 吼，这个世界对它的到来都表示抗议。但是这 / 一切都于事无补，双子向日葵它仍然高调的活 / 着！
+[GLOOM_SHROOM_DESCRIPTION]
+  OLD: 忧郁蘑菇围绕自身释放大量烟雾 / {SHORTLINE} / {KEYWORD}必须种植在大喷菇上 / {SHORTLINE} / {FLAVOR}“我一直喜欢释放大量烟雾，”忧郁蘑菇说。 / “我知道很多人受不了这样，他们说这又粗鲁 / 又恶臭。我只能说，你们更想被僵尸吃掉大脑 / 么？”
+  NEW: 曾哥围绕自身释放大量沼气烈焰 / {SHORTLINE} / {KEYWORD}必须种植在喷射战士菇上 / {SHORTLINE} / {FLAVOR}“我一直喜欢释放大量氤氲和沼气火 / 焰”忧郁蘑菇说。“我知道很多人受不了这样 / ，它们说这样：“很低俗很恶臭很1145141919 / 810”。我只能说，你们更想被僵尸雷普然后 / 林檎撅烂然后成为朴秀么？（呕）”
+[CATTAIL_DESCRIPTION]
+  OLD: 攻击任何线上的僵尸以及气球僵尸 / {SHORTLINE} / {KEYWORD}必须种植在睡莲上 / {SHORTLINE} / {FLAVOR}“嗷！”香蒲说。“嗷！嗷！嗷！这让你困惑 / 么？你不会就因为我名字里有猫还有我看着像 / 只猫就期待我喵喵喵的叫？这里可不是这样滴 / ~~我可拒绝被随便归类。”
+  NEW: 攻击任何线上的僵尸以及气球僵尸 / {SHORTLINE} / {KEYWORD}必须种植在睡莲上 / {SHORTLINE} / {FLAVOR}“嗷！”香蒲说：“嗷！嗷！嗷！这让你困惑 / 么？你不会就因为我名字里有猫，还有我看着 / 像只猫就期待我喵喵喵的叫？这里可不是这样 / 的，我可不想被随便归类的那一种。”
+[WINTER_MELON_DESCRIPTION]
+  OLD: “冰”瓜可以造成范围性伤害并让僵尸减速 / {SHORTLINE} / {KEYWORD}伤害：{STAT}非常高 / {KEYWORD}范围：{STAT}吊射 / {KEYWORD}减速：{STAT}1/2x / {KEYWORD}特点：{STAT}击中后造成范围伤害并减速 / {KEYWORD}必须种植在西瓜投石车上 / {SHORTLINE} / {FLAVOR}“冰”瓜试着让自己紧绷的神经冷静下来。他 / 听到僵尸的接近。他能做到么？有人能做到么 / ？
+  NEW: 冰西瓜可以造成范围性伤害并让僵尸减速 / {SHORTLINE} / {KEYWORD}伤害：{STAT}非常高 / {KEYWORD}范围：{STAT}吊射 / {KEYWORD}减速：{STAT}1/2x / {KEYWORD}特点：{STAT}击中后造成范围伤害并减速 / {KEYWORD}必须种植在西瓜投手上 / {SHORTLINE} / {FLAVOR}“冰”瓜试着让自己紧绷的神经冷静下来，他 / 听到僵尸的步步逼近。它真能做到么？有人能 / 做到么？ / “不要啊！冲动是魔鬼！”
+[GOLD_MAGNET_DESCRIPTION]
+  OLD: 吸金磁可以为你收集硬币和钻石 / {SHORTLINE} / {KEYWORD}必须种植在磁力菇上 / {SHORTLINE} / {FLAVOR}“我怎么在这终老一生”吸金磁问道，“我曾 / 经也有是平步青云的——坐在办公室的一角， / 完全的福利啊，股票期权啊。我曾经也是中美 / 公司副总裁啊！现在呢？我却在这，在这个破 / 草地上，时刻担心会被僵尸吃掉！喔~等等， / 有枚硬币！”
+  NEW: 银吸金磁可以为你收集硬币和钻石 / {SHORTLINE} / {KEYWORD}必须种植在磁力菇上 / {SHORTLINE} / {FLAVOR}“我怎么能在这虚度此生？”吸金磁说道，“ / 怎么说我曾经也是坐在办公室的，还有我的福 / 利，股票、期货。我曾经也算是中美公司副总 / 裁！肆意的压榨我的员工！像是坂齐！JR！老 / 张！现在呢？我却蹲在这个破草丛的旮旯里， / 担忧随时会被僵尸皮炎子撅烂的命运！喔—— / 等等，有枚硬币！” / “求求你们，三连吧！！！（磕头）”
+[COB_CANNON_DESCRIPTION]
+  OLD: 点击玉米加农炮发射致命的玉米炮弹 / {SHORTLINE} / {KEYWORD}必须种植在两个相邻的玉米投石车上 / {SHORTLINE} / {FLAVOR}玉米加农炮到底是怎样？，嗯~他曾经在哈佛 / 学习，并就职于一家著名的纽约法律事务所。 / 他发射一次就能炸烂大范围的僵尸。这是大家 / 都知道的事。不过往深了想，到底是什么激发 / 了他？
+  NEW: 点击玉米重型火炮发射致命的玉米炮弹 / {SHORTLINE} / {KEYWORD}必须种植在两个相邻的玉米迫击炮上 / 可以自主攻击。 / {SHORTLINE} / {FLAVOR}玉米加农炮到底是怎样？，嗯—它曾经在哈佛 / 深造，并就职于纽约一家著名的律师事务所。 / 众所周知，它发射一次火炮就能大范围歼灭僵 / 尸，不过话说回来，是什么激发了它？ / 他之后找到了一位下手，帮助他进行 / 辅助攻击。 / “我工作，我自豪！”
+[IMITATER_DESCRIPTION]
+  OLD: 模仿者允许你在同一个关卡使用两份相同的植 / 物！ / {SHORTLINE} / {FLAVOR}“我还记得76年的那次僵尸战争，模仿者以沙 / 哑的口吻叙述着，“那时候，我们可没有像豌 / 豆射手和火爆辣椒，这样的好伙计。我们只能 / 靠自己的勇气，以及手中的小铲子！”
+  NEW: 变身茄子允许你在同一个关卡使用两份相同的 / 植物！ / {SHORTLINE} / {FLAVOR}“我还记得76年的那次僵尸战争， / 模仿者以沙哑的口吻叙述着：“那时候，我们 / 可没有像豌豆射手和火爆辣椒，这样的好同志 / 。我们只能靠自己的勇气，以及手中的小铲子 / ！和一把龙狙，或者一把多普勒的蝴蝶刀！” / “何时可以射击？”
+[SPIKEROCK_DESCRIPTION]
+  OLD: 地刺王可以扎破多个轮胎，并对踩到他的僵尸 / 造成伤害。 / {SHORTLINE} / {KEYWORD}必须种植在地刺上 / {SHORTLINE} / {FLAVOR}地刺王刚刚从欧洲旅行回来。他玩的很高兴， / 也认识了很多有趣的人。这些都真的拓展了他 / 的视野——他从来不知道，他们建造了这么大 / 的博物馆，有这么多的画作。这对他来说太惊 / 奇了。
+  NEW: 合金地刺王可以毁坏多台载具的底盘，并对踩 / 到他的僵尸造成伤害。 / {SHORTLINE} / {KEYWORD}必须种植在地刺上 / {SHORTLINE} / {FLAVOR}地刺王刚刚从欧洲旅行回来；在玩的尽兴同时 / 也结识了很多逗趣的人。这增长了它的见识— / —它从来不知道，他们建造了这么大的博物馆 / ，有如此多的艺术创作，这对它而言太神奇了 / 。
+[ZOMBIE_DESCRIPTION]
+  OLD: 普通僵尸 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}这种僵尸喜爱脑髓，贪婪而不知足。脑髓，脑 / 髓，脑髓，夜以继日地追求着。 / 老而臭的脑髓？腐烂的脑髓？都没关系。僵尸 / 需要它们。
+  NEW: 普通的僵尸 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}这种僵尸酷爱脑子，贪婪而不知足。脑子、脑 / 子、脑子，——夜以继日地追求着。 / 恶臭难闻的脑子？腐烂的脑子？我想这都没关 / 系，僵尸不介意。他们任劳任怨的接着自己的 / 每一份工作，然后拿取报酬，而且每天都可以 / 吃新鲜的炸鸡。自身心情也很好。
+[FLAG_ZOMBIE_DESCRIPTION]
+  OLD: 摇旗僵尸标志着即将来袭的一大堆僵尸“流” / 。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}毫无疑问，摇旗僵尸喜爱脑髓。但在私下里他 / 也迷恋旗帜。也许是因为旗帜上也画有脑子吧 / ，这很难说。
+  NEW: 冲锋摇旗僵尸标志着即将来袭的一大群僵尸。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}铁栅门韧性：{STAT}高{1100} / {SHORTLINE} / {FLAVOR}无需置疑；摇旗僵尸喜爱自己的信仰，但在私 / 下里他也迷恋旗帜。或许是因为旗帜上也画有 / 符号罢，这很难说。他平时喜欢运动，而且很 / 喜欢去健身房，或是去更衣室摔♂跤。在战场 / 上很努力，这使得他可以快速成长，每天吃着 / 鲜嫩的五分熟牛排配芝士碱水黑面包加鸡汁土 / 豆泥和可口可乐，这是他最爱的餐点，牛排不 / 论是加何种调料，他都很喜欢。战场上的努力 / 使他得到了齐全的装备和盾牌，以提供良好的 / 防御。平日里积极的运动也让他可以迅速冲击 / 你的防线。此外，他很喜欢《东方project》 / 的西行寺幽幽子，食量和吃东西的速度都和幽 / 幽子大人相仿。
+[CONEHEAD_ZOMBIE_DESCRIPTION]
+  OLD: 他的路障头盔，使他两倍坚韧于普通僵尸。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{640} / {SHORTLINE} / {FLAVOR}和其他僵尸一样，路障头僵尸盲目地向前。但 / 某些事物却使他停下脚步，捡起一个交通路障 / ，并固实在自己的脑袋上。是的，他很喜欢参 / 加聚会。
+  NEW: 他的路障头盔，使他两倍坚韧于普通僵尸。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{640} / {SHORTLINE} / {FLAVOR}和其他僵尸一样，路障头僵尸盲目地向前。但 / 某些事物却使他停下脚步，捡起一个交通路障 / ，并固实在自己的脑袋上。是的，他很喜欢参 / 加聚会，而且他和队长摇旗僵尸的关系也不错 / ，他们有时间就会去参加烤肉派对。 / 说起来他的驾照已经快下来了耶...
+[BUCKETHEAD_ZOMBIE_DESCRIPTION]
+  OLD: 他的铁桶头盔，能极大程度的承受伤害。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1370} / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {SHORTLINE} / {FLAVOR}铁桶头僵尸经常戴着水桶，在冷漠的世界里显 / 得独一无二。但事实上，他只是忘记了，那铁 / 桶还在他头上而已。
+  NEW: 他的铁桶头盔，能极大程度的承受伤害。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1370} / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {FLAVOR}铁桶头僵尸经常戴着水桶，在冷漠的世界里显 / 得独一无二。但事实上，他或许只是忘记了， / 那铁桶还在他头上而已。但事实显然相反这家 / 伙很有心机，不过他也很开心，这个铁通极大 / 的便利了他的生活，不管是打水、吃饭、盛东 / 西、或是作为头盔，都是不错的选择。平时也 / 会和朋友出去钓鱼。偶尔也会冲击你的防线。
+[POLE_VAULTING_ZOMBIE_DESCRIPTION]
+  OLD: 撑杆僵尸运用标杆高高地跃过障碍物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快，而后慢(跳跃后) / {KEYWORD}特点：{STAT}跃过他所碰到的第一株植物 / {SHORTLINE} / {FLAVOR}一些僵尸渴望走得更远、得到更多，这也促使 / 他们由普通成为非凡。那就是撑杆僵尸。
+  NEW: 撑杆特种僵尸运用标杆高高地跃过障碍物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快，而后慢(跳跃后) / {KEYWORD}特点：{STAT}跃过他所碰到的第一株植物 / {SHORTLINE} / {FLAVOR}一些僵尸渴望走得更远、得到更多，这也促使 / 他们由普通成为非凡。那就是撑杆僵尸。撑杆僵 / 尸平时喜欢运动，每日积极训练，现在可以直接 / 越过小推车。他也有一个喷火器面具，可以焚烧 / 你的防线。他之前一次训练被铁桶僵尸看到了。 / 铁桶僵尸当场被震惊。“那简直就是各种高难度 / 动作的缝合怪”铁桶僵尸这样描述。
+[NEWSPAPER_ZOMBIE_DESCRIPTION]
+  OLD: 他的报纸只能提供有限的防御。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}报纸韧性：{STAT}低{150} / {KEYWORD}速度：{STAT}正常，而后快(失去报纸后) / {SHORTLINE} / {FLAVOR}读报僵尸，他正痴迷于完成他的数独难题。难 / 怪他这么反常。
+  NEW: 二爷的技术报纸只能提供有限的防御， / 但他的头盔就... / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}头盔韧性：{STAT}极高{3000} / {KEYWORD}报纸韧性：{STAT}低{150} / {KEYWORD}速度：{STAT}正常，而后悲愤(失去报纸后) / {SHORTLINE} / {FLAVOR}二爷在之后进入了老年大学进修 / 深造了高等数学和物理学。提交了优秀的 / 论文，然后进入了技术部参与学术研究。 / 他正痴迷于完成他的高等数学题和战术技 / 巧，同时他也参与了一些武器的设计。在 / 报纸被打烂后，他会十分悲愤，然后迅速 / 撕裂你的防线。
+[SCREEN_DOOR_ZOMBIE_DESCRIPTION]
+  OLD: 他的铁栅门是有效的盾牌。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}铁栅门韧性：{STAT}高{1100} / {KEYWORD}弱点：{STAT}大喷菇{METAL}和磁力菇{KEYWORD} / {SHORTLINE} / {FLAVOR}铁栅门僵尸上次拜访过的房主防守并不专业， / 在吃掉那房主的脑子后拿走了他家的铁栅门。
+  NEW: 他可以让磁力菇暂时失灵 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}铁栅门韧性：{STAT}高{1100} / {KEYWORD}弱点：{STAT}大喷菇{METAL} / {SHORTLINE} / {FLAVOR}他是一所大学的教师,专修物理， / 曾经担任过二爷的老师，他有一句口头禅 / :同性相斥，异性相吸".... / 他自己制作的磁力菇面罩有着很好的物理 / 学原理，可以让磁力菇瞬间失灵。 / 他也很喜欢整天坐在沙发上读书。 / 他也会携带一些枪支，从一般步枪到机枪
+[FOOTBALL_ZOMBIE_DESCRIPTION]
+  OLD: 橄榄球僵尸的表演秀。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{1670} / {KEYWORD}速度：{STAT}快 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {SHORTLINE} / {FLAVOR}在球场上，橄榄球僵尸表现出110%的激情，他 / 进攻防守样样在行。虽然他完全不知道橄榄球 / 是什么。
+  NEW: 无畏战士大爷的表演秀。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{1670} / {KEYWORD}速度：{STAT}快 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {SHORTLINE} / {FLAVOR}在球场上，橄榄球僵尸大爷表现出114514191981 / 0%的激情，他的防守进攻样样在行。非常优秀， / 年薪500万美元，过着舒适的生活，平时也很关 / 心工人运动。在世界大战开始之后，他自发参 / 军，军队中表现优良，不仅如此，他的机枪扫 / 射技术无可恭维。一挺完美的机枪，一身厚重 / 的护甲，一颗热血的心，无畏战士大爷，参上！ / 他对于一切事情的处理都显得临危不惧，和队 / 长摇旗僵尸关系不错。他每次都冲在队伍的最 / 前面RUSH B，队友们都很喜欢他。他的高防御 / 力为自己的队友挡下了很多子弹。他的机枪面 / 具不仅兼顾防毒面具，也可以让他使用机枪进 / 行精确的射击。他也很喜欢整天带个墨镜，或 / 是和朋友一起去参加美食派对，他平时很注意 / 身体，很自律，每天坚持运动，奔跑的速度也 / 很快。顺带一提，他也很喜欢西行寺幽幽子， / 据说他已经预定了一个西行寺幽幽子的1:1等 / 身手办，而且他还很喜欢《碧蓝航线》的企业 / 、赤城、欧根一类，据说她们的等身手办也被 / 他预定了！
+[DANCING_ZOMBIE_DESCRIPTION]
+  OLD: 舞王僵尸和人类(在世或者死去的)如有雷同， / 纯属巧合。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}特点：{STAT}召唤伴舞僵尸 / {SHORTLINE} / {FLAVOR}舞王僵尸的最新唱片“哇脑乳阿卜阿卜”在僵 / 尸界的人气正急速飙升。
+  NEW: 冲击者舞王僵尸和人类(在世或者死去的)如 / 有雷同，纯属巧合。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}特点：{STAT}召唤党卫军喷火兵 / {SHORTLINE} / {FLAVOR}舞王僵尸的最新唱片 / “哇脑乳阿卜阿卜” / “Never Gonna Give You Up” / “GET STICKBUGGD LOL” / “Goyang Ubur Ubur Remix” / “草原最美的花 DJ修改潮音咚鼓” / “下北泽疯人”“下北泽狂欢节” / “生 而 为 野 兽 我 很 抱 歉” / “一般男性脱粪系列” / 在僵尸界的人气正急速飙升。 / 和其他快速僵尸不同，他更喜欢 / 扎肾上腺素。而且在开战前往往 / 会三天不吃饭。
+[BACKUP_DANCER_DESCRIPTION]
+  OLD: 当舞王僵尸摇摆时，这种僵尸四个结伙出现。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}伴舞僵尸曾在位于僵尸纽约城的“咀利牙”表 / 演艺术学院钻研过六年的舞技。
+  NEW: 当冲锋者舞王僵尸突击时，这种僵尸四个粉墨登场。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}伴舞僵尸曾在位于僵尸纽约城的“咀利牙”表 / 演艺术学院深造过六年的舞技，他借此赚 / 了很多钱，在开战之后，他就进入了军队 / ，但枪法不咋地......不过他的体能，心 / 态，作战素养，近战体术样样在行，于是 / 他凭借这些进入了党卫军部队，成为一名 / 强大的喷火兵。用自己手中的火焰喷射器 / 愤怒的将前方的障碍焚为灰烬。同时他是 / 一位V家的粉丝，很喜欢初音和天依，他 / 买了很多傻fufu和手办。而且也会把一些 / 应援或是粉丝的小挂件带在身上，然后直 / 接冲向危机四伏的战场。 / “为公主殿下而战！”
+[DUCKY_TUBE_ZOMBIE_DESCRIPTION]
+  OLD: 鸭子救生圈能让僵尸能浮在水面上。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {AQUATIC}只在水池关卡出现 / {SHORTLINE} / {FLAVOR}只有特定的僵尸才能成为救生圈僵尸。并不是 / 每个僵尸都能胜任的。 / 有些救生圈有点漏气，但他们没能注意到，所 / 以他们离开并放弃了对脑子的渴求。
+  NEW: 寒冰菇僵尸可以留下冰道，不仅可以让你无法种植物， / 还可以让半履带车开过来。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {AQUATIC}只在水池关卡出现 / {SHORTLINE} / {FLAVOR}他曾经与冰车僵尸合作 / (当然是在以前的时候，那时冰车 / 僵尸还只是个卖冰棍和雪糕一类 / 冷饮的)， / 直到植僵大战战争开始后一切都变了 / 他的寒冰菇面罩和自身携带的冰冻设 / 备可以迅速制造冰道。
+[SNORKEL_ZOMBIE_DESCRIPTION]
+  OLD: 潜水僵尸可以在水下前行。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}特点：{STAT}潜泳以避免遭到攻击 / {AQUATIC}只在水池关卡出现 / {SHORTLINE} / {FLAVOR}僵尸不呼吸。他们不需要空气。那么为什么潜 / 水僵尸需要一套潜水装置来潜水呢？{KEYWORD} / {FLAVOR}答案：同行的压力。
+  NEW: 内部的潜水员僵尸可以通过这款U型潜艇在水下前行。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{2000} / {KEYWORD}特点：{STAT}潜泳以避免遭到攻击 / {AQUATIC}只在水池关卡出现 / {SHORTLINE} / {FLAVOR}僵尸不呼吸，他们不需要空气，那么为什么潜 / 水僵尸还需要一套噱头的潜水装置来潜水呢？{KEYWORD} / {FLAVOR}答案：同行的压力。 / 不仅如此，这套完整的装甲潜艇还配备了一挺 / 机枪和鱼雷发射器，对你的防线火力打击。 / “AF缺少淡水”
+[ZOMBONI_DESCRIPTION]
+  OLD: 造冰车僵尸运用冰雪，碾过你的植物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1350} / {KEYWORD}特点：{STAT}碾压植物，留下条冰道 / {SHORTLINE} / {FLAVOR}经常被误以为是在驾驶着造冰车的僵尸，但事 / 实上造冰车僵尸是种完全不同的生物形式，他 / 与太空兽人联系更紧密而不是僵尸。
+  NEW: 造冰车僵尸的装甲车可以运用冰雪，碾过你的植物。 / 还可以用前面的喷火器对你的防线进行攻击。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{3000} / {KEYWORD}特点：{STAT}碾压植物，留下条冰道，喷火。 / {SHORTLINE} / {FLAVOR}经常被误以为是在驾驶着造冰车的僵尸，但事 / 实上造冰车僵尸是种完全不同的生物形式，他 / 与太空兽人联系更紧密而不是僵尸。 / 他们将自己的冰车进行了现代化改良，改动的部分包括 / 将车轮替换为履带，发动机更换，引擎改良，和一台巨 / 大的短管喷火器。他们有着完好的驾照，而且他和党卫 / 队的关系不错，他们经常一起打CSGO。
+[ZOMBIE_BOBSLED_TEAM_DESCRIPTION]
+  OLD: 这些僵尸以四人小队形式出现。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低(每个僵尸){270} / {KEYWORD}冰车韧性：{STAT}低{300} / {KEYWORD}特点：{STAT}只在雪地里出现 / {SHORTLINE} / {FLAVOR}雪橇僵尸小队尽力到达他们所要去的地方。他 / 们互相依赖、分享脑子并共同训练成为一个合 / 作无间的僵尸小队。
+  NEW: 这些僵尸以四人小队形式出现。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中等(每个僵尸){900} / {KEYWORD}盾牌韧性：{STAT}高{1200} / {KEYWORD}sd.kfz251半履带车韧性：{STAT}高{2000} / {KEYWORD}特点：{STAT}随坦克或者喷火装甲车行动， / 也会自主出现。 / {SHORTLINE} / {FLAVOR}党卫军部队（SS）是军队中的精英， / 他们是从军队里精挑细选选拔出来的。 / 他们尽力到达他们所要去的地方。他们互相依赖、 / 分享脑子，食物，报酬并共同训练成为一个合 / 作无间的僵尸小队。而且他们很喜欢打游戏， / 尤其是CSGO，GTAV，战地。 / 他们也很喜欢企业和贝尔法斯特，以及赤城一类， / 虽然他们的薪水也很高，不过他们 / 似乎并不想像大爷那样买个等身手办， / 对他们来说，一个等身抱枕，一个普通手办就足够了！ / 他们在军队中的表现也很出色，通常会乘坐 / sd.kfz.251半履带车冲向你的防线。然后下 / 车使用自己的荣耀短剑作战。 / “只要我还有一口气，就会战斗到底！” / “这与手头任务无关！” / “谁敢来试试？赢给你看！”
+[DOLPHIN_RIDER_ZOMBIE_DESCRIPTION]
+  OLD: 海豚骑士僵尸善于利用你水池防御的弱点。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快，慢(跳跃后) / {KEYWORD}特点：{STAT}跃过他所碰到的第一株植物 / {AQUATIC}只在水池关卡出现 / {SHORTLINE} / {FLAVOR}那海豚其实也是个僵尸。
+  NEW: 海豚冲锋者僵尸善于利用你水池防御的弱点。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}头盔韧性：{STAT}高{1350} / {KEYWORD}速度：{STAT}快，慢(跳跃后) / {KEYWORD}特点：{STAT}跃过他所碰到的第一株植物 / {AQUATIC}只在水池关卡出现 / {FLAVOR}那海豚其实也是个僵尸。 / 海豚冲锋者僵尸配备了全套的潜 / 水服和冲锋衣。可以迅速对防线 / 进行突破。他平时很喜欢逛B站。 / 也会在图书室阅读，喝一杯咖啡 / 享受一下属于自己的“小资生活”
+[ZOMBIE_YETI_DESCRIPTION]
+  OLD: 一种罕见而古怪的生物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1350} / {KEYWORD}特点：{STAT}一小会儿后会逃跑 / {SHORTLINE} / {FLAVOR}关于僵尸雪人的资料很少，除了他的名字、出 / 生日期、社保号、受教育程度、工作履历以及 / 喜爱夹心三明治(烤牛肉及瑞士人肉口味)。
+  NEW: 一种罕见而古怪的生物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1350} / {KEYWORD}特点：{STAT}一小会儿后会逃跑 / {SHORTLINE} / {FLAVOR}关于雪人僵尸的资料很少，除了他的名字、出 / 生日期、社保号、受教育程度、工作履历、 / 家乡在广door♂以及喜爱芝士培根土豆泥夹 / 心三明治(黑椒烤牛肉，月兔肉，小孩火锅， / xcjsuze以及瑞士人肉口味)。 / 同时他也很喜欢铁板烧（海鲜，猪肉，黑椒 / 墨鱼，月兔肉，兽受肉以及福建人口味） / 以及各种火锅（小孩，田所浩二，月兔肉， / xcjsuze口味）
+[JACK_IN_THE_BOX_ZOMBIE_DESCRIPTION]
+  OLD: 这种僵尸带着个会爆炸的潘多拉盒子。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快 / {KEYWORD}特点：{STAT}打开玩偶匣会爆炸 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {FLAVOR}这种僵尸令人不寒而栗，不是因为他的冰冷身 / 躯而是因为他的疯狂。
+  NEW: 这种僵尸携带了大量的TNT炸药，会冲向你的防线 / 然后自爆。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快 / {KEYWORD}特点：{STAT}冲向你的防线后自爆 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {FLAVOR}这种僵尸令人不寒而栗，不是因为他的冰冷身 / 躯而是因为他的疯狂。他自愿担任了自爆这一职责... / “为了元首！” / 不过他每次都能奇迹般生还。
+[BALLOON_ZOMBIE_DESCRIPTION]
+  OLD: 气球僵尸漂浮在空中，躲过大多数攻击。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {KEYWORD}特点：{STAT}飞行 / {KEYWORD}弱点：{STAT}仙人掌和三叶草 / {SHORTLINE} / {FLAVOR}气球僵尸真幸运。气球有很多功效，而其他僵 / 尸都不曾捡到过。
+  NEW: 战斗机僵尸使用三翼战斗机或者零式战斗机 / 进行空战。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{2000} / {KEYWORD}特点：{STAT}飞行 / {KEYWORD}弱点：{STAT}仙人掌和三叶草以及香蒲 / {SHORTLINE} / {FLAVOR}战斗机飞行员有着严格的筛选标准战斗机僵尸看 / 中了这个机会，他随后去飞行学院学习飞机驾驶技巧，最 / 终在24岁拿到了全套的飞行员驾照。 / 战友们说他：“24岁，是飞行员” / 战斗机可以构成完整的空中威胁。 / 他喜欢刷B站，不过自从战争开始 / 后，一切都变了...他开始驾驶战 / 斗机频繁穿越于战场之中，在空 / 军基地或者企业/赤城号航母上起 / 飞后，他就开始了自己的作战任 / 务，但他的眼中，总是闪烁着钢 / 铁般的信念。 / “无论如何，我们都要完成这个任务！”
+[DIGGER_ZOMBIE_DESCRIPTION]
+  OLD: 这种僵尸通过挖隧道来穿过你的防御。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{370} / {KEYWORD}速度：{STAT}快，而后慢 / {KEYWORD}特点：{STAT}穿过地下隧道并出现在草坪的左侧 / {KEYWORD}弱点：{STAT}裂荚射手{METAL}和磁力菇{KEYWORD} / {SHORTLINE} / {FLAVOR}矿工僵尸每周花费三天时间来申请他的挖掘许 / 可证。
+  NEW: 这种僵尸通过挖隧道来穿过你的防御。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{370} / {KEYWORD}速度：{STAT}快，而后慢 / {KEYWORD}特点：{STAT}穿过地下隧道并出现在草坪的左侧 / {KEYWORD}弱点：{STAT}裂荚射手{METAL}和磁力菇{KEYWORD} / {SHORTLINE} / {FLAVOR}这位工兵僵尸每周花费三天时间来申请他的挖掘许 / 可证。他很喜欢油炸洋葱圈或是培根芝士土豆泥。 / 每天勤勤恳恳工作，拿着不算太多的薪水。 / 他也很喜欢抽雪茄，从不过肺。
+[POGO_ZOMBIE_DESCRIPTION]
+  OLD: 跳跳僵尸能跳跃过你的防守。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}特点：{STAT}跃过植物 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {FLAVOR}蹦！蹦！蹦！那是跳跳僵尸发出的有力且有效 / 地声音。
+  NEW: 骚走位僵尸能跳跃过你的防守。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}特点：{STAT}跃过植物，使用机枪扫射。 / {KEYMETAL}弱点：{METAL}磁力菇 / {SHORTLINE} / {FLAVOR}骚走位僵尸给自己配备了一整套走位装备，全新的 / 改良肾上腺素和内部机械骨骼使他成为高机动的 / 典范，和大爷一样，他也给自己配备了一副特制 / 的机枪面具，可以提高瞄准技巧。他平时喜欢把 / 自己关在房间里搞技术研究。 / 目前的设备问题在于进行走位时会发出某种怪异 / 声音。
+[BUNGEE_ZOMBIE_DESCRIPTION]
+  OLD: 蹦极僵尸从天上攻击。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{400} / {KEYWORD}特点：{STAT}从天而降并窃取你的植物 / {SHORTLINE} / {FLAVOR}蹦极僵尸最爱冒险。毕竟，如果你不再活着， / 那再体验次死亡又有何妨呢？
+  NEW: V2导弹从天上攻击，造成3x3范围的爆炸。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{3000} / {KEYWORD}特点：{STAT}从天而降然后爆炸，将你的防线摧毁。 / {SHORTLINE} / {FLAVOR}你可能会问我为什么这款V2导弹会比历史上的版 / 本要小？实际上这款V2导弹经过了全面改良，拥 / 有着精准的制导系统，有着很好的爆炸威力，在 / 落地前会有一个瞄准标志和其具有代表性的“嗡 / 嗡”声。而这款缩小版的V2导弹也十分利于量产 / ，成本低廉，非常受欢迎。在落地后会延缓爆炸 / ，如果不及时处理就会使引信激活，然后造成爆 / 炸，是僵尸用于进行火力打击的重要武器。
+[LADDER_ZOMBIE_DESCRIPTION]
+  OLD: 梯子僵尸能爬过障碍物。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}梯子韧性：{STAT}中{500} / {KEYWORD}速度：{STAT}快，而后慢(放置梯子后) / {KEYWORD}弱点：{STAT}大喷菇{METAL}和磁力菇{KEYWORD} / {SHORTLINE} / {FLAVOR}这架梯子花了他$8.99。
+  NEW: 迷雾工兵可以用自己的仪器来制造战争迷雾， / 造成视线干扰。也会在你的防线上安放梯子。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{500} / {KEYWORD}设备韧性：{STAT}中{500} / {KEYWORD}头盔韧性：{STAT}高{1350} / {KEYWORD}速度：{STAT}快 / {KEYWORD}弱点：{STAT}喷射战士菇{METAL}和磁力菇{KEYWORD} / {SHORTLINE} / {FLAVOR}这副高级迷雾制造仪器花了他$8000。 / 梯子花了他$8.99 / 他用这幅仪器给玩家造成强大的视线干扰，使玩家 / 无法快速做出反应。他的每次行动都可以给队友提 / 供机会，而且这些战争迷雾无法被照明。而且他有 / 些时候还会在你的防线上放梯子，让敌人绕过你的 / 防线，十分烦人。 / 他在部队里名声还是不错的，喜欢抽烟斗，坐在炉 / 前谈话，还很喜欢军帽，戴墨镜。据说他有个表亲 / 叫做“D格垃思-麦克斯阿瑟曼，据说还是一位有私 / （死）人专用飞机的将军” / “安静但致命！”
+[CATAPULT_ZOMBIE_DESCRIPTION]
+  OLD: 投石车僵尸操作着重型机器。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}中{850} / {KEYWORD}特点：{STAT}对你的植物投掷篮球 / {SHORTLINE} / {FLAVOR}投石车僵尸可以利用弹射器来发射任何东西， / 但篮球似乎是绝佳选择。
+  NEW: 坦克驾驶员僵尸操作着致命的重型机器。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{3000} / {KEYWORD}特点：{STAT}对你的防线进行火力打 / {SHORTLINE} / {FLAVOR}坦克驾驶员有着很高的门槛，驾驶员僵尸努力 / 的考着自己的驾照，最终他用了11.4个月拿到 / 了自己的驾照，之后他抽出514美元，去嗨了一 / 把，非常开心。之后他可以拿到1919美元的每 / 周工资。这也意味着他将前往战场，用他自己 / 的坦克。 / 这款重型坦克采取了十分有趣的设计，完美的 / 沙漠涂装，105mm的重型短榴弹炮，和前面的 / 一挺机枪构成了这个完美的战争机器，榴弹炮 / 在发射后会造成3x3范围的爆炸，迅速给你的 / 防线开个口子。机枪扫射也可以提供完美的火 / 力补充，这款坦克采用了复合装甲和涡轮油电 / 混合发动机，可以提供1145.14马力，完全可 / 以撑起这台45吨的战争机器。其原型为一战法 / 军的雷诺FT17坦克但我们的版本与其截然不同 / ，上文提到的复合装甲，涡轮发动机，45吨的 / 重量，105mm榴弹炮便是典型例子。这款坦克 / 的各方面都很优秀，无论是越野还是火力方面 / 。驾驶感舒适，只需一人即可操作，还配有输 / 弹机和炮塔旋转辅助设备，提供完美的作战体 / 验，而且造价不高，便于量产。僵尸的完美武 / 器。 / “我已锁定目标！” / “关门放狗，机械出动，火炮伺候，好极了！” / “我知道一条近路！”
+[GARGANTUAR_DESCRIPTION]
+  OLD: 伽刚特尔是一种巨型僵尸 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{3000} / {SHORTLINE} / {FLAVOR}当伽刚特尔走动的时候，大地在震颤。当他悲 / 叹的时候，所有的僵尸都沉寂了。他是僵尸们 / 梦想成为的偶像。不过呢，他到现在还没交到 / 女朋友。
+  NEW: 无畏伽刚特尔是典型的魔改版肌肉金轮。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}极高{3000} / {SHORTLINE} / {FLAVOR}当伽刚特尔走动的时候，大地在震颤。当他悲 / 叹的时候，所有的僵尸都沉寂了。他是僵尸们 / 梦想成为的偶像。 / 伽刚特尔之后参加了军队，随即入伍，他经常 / 做一些体能训练，而且一日三餐饭量很大！ / 不过他之后也进行了一些改造，包括肌肉增强 / ，加强训练，体能耐力训练，战斗技巧，火炮 / 瞄准等等。他认为枪并不适合他，于是他准备 / 了一挺崭新出厂的128mm重型火炮背在身上。 / 这也是他进行火炮瞄准和射击训练的理由。他 / 还可以进行骚走位，上下移动，也会用身上的 / 128mm火炮给予火力打击。此外他在军队中可 / 是个万人迷，经常和朋友出席聚会，很喜欢烤 / 肉或是铁板烧、披萨派对，僵尸们和他关系也 / 不错，尤其是冰车僵尸，他也会在作战途中将 / 这位好友投放到你的防线。 / 此外他还有一个玉米炮装备，戴上后可以持续 / 发射坦克的105mm榴弹进行火力压制，真正的 / 恐怖噩梦！不过即使他如此优秀，如此受欢迎 / ，如此战功显赫，他的感情问题依旧十分艰难 / ，即使现在，他还是一枚单身狗。 / “敌人看见我就害怕，害怕了就歇菜！”
+[IMP_DESCRIPTION]
+  OLD: 小淘气们是一群小型僵尸，他们被伽刚特尔用 / 来投掷进你的防御体系。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}低{270} / {SHORTLINE} / {FLAVOR}小淘气虽然瘦小，却很结实。他精通僵尸柔道 / ，僵尸空手道和僵尸关节技。另外，他还会吹 / 口琴。
+  NEW: 这些精英改造僵尸有着半机械的身躯，可以 / 利用身上的定位器呼叫大批空军部队。 / {SHORTLINE} / {KEYWORD}韧性：{STAT}高{1500} / {SHORTLINE} / {FLAVOR}这是最新的科技，采用了半僵尸半机械的改造 / 技术，事实证明这样进行航空呼叫十分有效。
+[BOSS_DESCRIPTION]
+  OLD: 僵王博士统治所有的僵尸 / {SHORTLINE} / {KEYWORD}韧性(受僵尸机器人保护)：{STAT}极高 / {SHORTLINE} / {FLAVOR}僵王?乔治?埃德加只花了两年就获得了死亡学 / 的博士学位。很快就掌握了死亡学的技术，他 / 制造了一只恐怖的巨型僵尸机器人，着手建立 / 起一个独裁的地方势力。
+  NEW: 僵王博士统领所有的僵尸 / {SHORTLINE} / {KEYWORD}韧性(受僵尸机器人保护)：{STAT}极高 / {SHORTLINE} / {FLAVOR}僵王·乔治·埃德加·阿道夫·吸忒勒只花了 / 两年就获得了死亡学的博士学位，很快就掌 / 握了死亡学的技术。他之后想成为一名画家 / ，随后去了维也纳考取美术学院，但最终落 / 榜，悲愤不已的他开始在街头流浪，在此期 / 间，他服役并成为一名士兵，为自己的国家 / 而战斗，但随着失败和国家的没落使得他十 / 分愤恨，他之后通过一些机遇（加入了一个 / 工人政党）开始去街头演讲，期间也不断努 / 力奋斗，他也学会了重工业加工，随着实力 / 日益强大，他也变得富可敌国，随后他制造 / 了一台恐怖的巨型僵尸机甲，着手建立起一 / 个独裁的地方势力，并且发动了大战。
+[CRAZY_DAVE_304]
+  OLD: 瞧一瞧！你是否找到了一些你喜 / 欢的东西！ {MOUTH_SMALL_SMILE}
+  NEW: 瞧一瞧！你是否淘到了一些你中 / 意的物品！ {MOUTH_SMALL_SMILE}
+[CRAZY_DAVE_403]
+  OLD: 你看，那些毛茸茸的小老鼠是在 / 你的草坪里打洞吗？
+  NEW: 你看，那些毛茸茸的花栗鼠是在 / 你的草坪里打洞吗？
+[CRAZY_DAVE_405]
+  OLD: {SHOW_HAMMER}并且不是铁锹，是短槌。
+  NEW: {SHOW_HAMMER}并且不是tun—— / （是铲子啊！）铲子，是短槌。
+[CRAZY_DAVE_502]
+  OLD: 现在他们想试试你的后院。
+  NEW: 现在他们想试试你的后院（迫真）
+[CRAZY_DAVE_504]
+  OLD: 因为他们白天时要睡觉！
+  NEW: 因为他们白天时会昏睡！
+[CRAZY_DAVE_505]
+  OLD: 这难道不是花花公子的作风吗？
+  NEW: 这难道不是田所先辈的作风吗？ / （不是远野后辈吗？(恼)）
+[CRAZY_DAVE_604]
+  OLD: 为什么我要花这么多钱买你那个 / 零件？ / [CRAZY_DAVE_605] {SHAKE} / 因为我很疯—狂——！！！！ {MOUTH_BIG_SMILE}
+  NEW: 为什么我要花这么多钱买你那个 / 零件？ / [CRAZY_DAVE_605] {SHAKE} / 因为我很疯—狂！{MOUTH_BIG_SMILE}
+[CRAZY_DAVE_1306]
+  OLD: 为什么？ 因为接下来是一个接 / 一个的蹦极僵尸。
+  NEW: 为什么？ 因为接下来是一个接 / 一个的V2导弹。
+[CRAZY_DAVE_1307]
+  OLD: 我讨厌这些困惑的蹦极僵尸!!! / {SCREAM2}
+  NEW: 我讨厌这些困惑的V2导弹!!! / {SCREAM2}
+[CRAZY_DAVE_2000]
+  OLD: {NO_SOUND}{NO_CLICK}把这些种在你的双发射手上，把 / 它变成机枪射手！机枪射手一次 / 能射出4颗豌豆！
+  NEW: {NO_SOUND}{NO_CLICK}把这些种在你的双发射手上，把 / 它变成精英机枪射手！精英机枪 / 射手可以进行强大的火力压制！ / 一切恐惧来源于火力不足！
+[CRAZY_DAVE_2002]
+  OLD: {NO_SOUND}{NO_CLICK}把这些种在你的大喷菇上，把它 / 变成忧郁菇！忧郁菇能在小范围 / 内做迅速的攻击！
+  NEW: {NO_SOUND}{NO_CLICK}把这些种在你的喷射战士上， / 把他变成曾哥！曾哥能在小范围内做 / 迅速的攻击！
+[CRAZY_DAVE_2003]
+  OLD: {NO_SOUND}{NO_CLICK}把这些种在你的睡莲上，把它变 / 成香蒲！香蒲能攻击任何一条线 / 路，而且能打下气球僵尸！
+  NEW: {NO_SOUND}{NO_CLICK}把这些种在你的睡莲上，把它变 / 成香蒲防空机炮！香蒲防空机炮能 / 攻击任何一条线路，进行强大的火 / 力覆盖！而且能打下战斗机僵尸！
+[CRAZY_DAVE_2007]
+  OLD: {NO_SOUND}{NO_CLICK}把这些种在你的玉米投手上，把 / 它变成玉米加农炮！点击一个玉 / 米加农炮，发动致命的攻击！
+  NEW: {NO_SOUND}{NO_CLICK}把这些种在你的玉米迫击炮上， / 把他变成玉米重型火炮！点击 / 一个玉米重型火炮，发动致命 / 的攻击！
+[CRAZY_DAVE_2008]
+  OLD: {NO_SOUND}{NO_CLICK}这个模仿者，让你在游戏中，会 / 拥有两个相同的植物！
+  NEW: {NO_SOUND}{NO_CLICK}卡片大礼包! / 购买后会获得变身茄子与4张隐藏 / 卡。
+[CRAZY_DAVE_2020]
+  OLD: {NO_SOUND}{NO_CLICK}你禅境花园里的植物需要施肥！
+  NEW: {NO_SOUND}{NO_CLICK}你禅境花园里的植物需要金坷垃 / ！非洲农业不发达，必须要有金 / ↓坷↓垃↑，金坷垃！一袋能顶 / 两袋撒，小麦亩产一千八！日本 / 的粮食再也不用从美国进口啦！ / 哈↑哈↓哈↑！
+[CRAZY_DAVE_2028]
+  OLD: {NO_SOUND}{NO_CLICK}这把草耙能送第一只僵尸归西！
+  NEW: {NO_SOUND}{NO_CLICK}这把草耙能送第一只僵尸趋势！
+[CRAZY_DAVE_2030]
+  OLD: {NO_SOUND}{NO_CLICK}智慧树会告诉一些有关僵尸的秘 / 密，只要你让它生长的足够高！
+  NEW: {NO_SOUND}{NO_CLICK}智慧树会告诉一些有关僵尸的秘 / 密，以及共产主义名人名言， / 只要你让它生长的足够高！
+[CRAZY_DAVE_2033]
+  OLD: {NO_SOUND}{NO_CLICK}坚果包扎术，能治愈你的受伤的 / 坚果墙！对高坚果和南瓜头同样 / 有效！
+  NEW: {NO_SOUND}{NO_CLICK}坚果包扎术，能治愈你的受伤的 / 坚果墙！对高建国先辈和南瓜头 / 同样有效！
+[CRAZY_DAVE_2302]
+  OLD: 这将会是一场大战役！
+  NEW: 这将会是一场带战役！
+[CRAZY_DAVE_2304]
+  OLD: 你必须攻击他的胰腺！
+  NEW: 你必须攻击他的林檎！
+[CRAZY_DAVE_2306]
+  OLD: 你必须……呃……踢他的……
+  NEW: 你必须……呃……雷普他的……
+[CRAZY_DAVE_2308]
+  OLD: 你必须按 上上下下左右……
+  NEW: 你必须要 哼哼哼啊啊啊啊啊……
+[CRAZY_DAVE_2310]
+  OLD: 等等，我想起来了！它是……{MOUTH_SMALL_OH}
+  NEW: 等等，我想起来了！他是一个一个一个……{MOUTH_SMALL_OH}
+[CRAZY_DAVE_2405]
+  OLD: 用你的铲子挖出那些植物！
+  NEW: 用你的tuny老婆（划掉）铲子挖 / 出那些植物！
+[CRAZY_DAVE_2500]
+  OLD: 我和我的哥们，弗莱科斯卡斯特 / ?哈维，以前在无聊的时候就打 / 花瓶。
+  NEW: 我和我的哥们，弗莱科斯卡斯特 / ·哈维，以前在无聊的时候就打 / 花瓶。
+[CRAZY_DAVE_3303]
+  OLD: {TIME_275}是的，我将要跟……树根一个高 / 度了……{DELAY_50}
+  NEW: {TIME_275}是的，我将要跟……命根子一个 / 高度了……{DELAY_50}
+[CRAZY_DAVE_3313]
+  OLD: {TIME_300}{SCREAM2}更多的25级的战斗！{DELAY_300}
+  NEW: {TIME_300}{SCREAM2}更多的114514级的战斗！{DELAY_300}
+[CRAZY_DAVE_3316]
+  OLD: {TIME_300}{SCREAM2}这足够把你的脑子吹到火星，再 / 吹回来！{DELAY_300}
+  NEW: {TIME_300}{SCREAM2}这足够把你的脑子吹到火星，再 / 吹回来！然后掉到血腥之地遇到 / 血肉宿主然后变成克苏鲁之脑！{DELAY_300}
+[CRAZY_DAVE_3400]
+  OLD: {NO_CLICK}想让坚果墙得到急救， 很简单 / ，种一个新坚果墙覆盖已受伤的 / ！
+  NEW: {NO_CLICK}想让坚果墙得到急救， 很简单 / ，种一个新坚果墙覆盖已受伤的 / 二B卵子！
+[ADVICE_MORE_ZOMBIES]
+  OLD: 更多的僵尸要来了！
+  NEW: 更多的敌人要来了！
+[ADVICE_MORE_SCARY_POTS]
+  OLD: 更多的花瓶要来了！ / 目前一系列： {STREAK}
+  NEW: 更多的花瓶要来了！ / 目前连胜： {STREAK}
+[ADVICE_SCARY_POTTER_TUTORIAL]
+  OLD: 临时工- 戴夫，在草坪上放了更多的瓶子！ / {STREAK} 在五波攻势结束后
+  NEW: 临时工- 戴夫，在草坪上放了NTMB更多的瓶子！ / {STREAK} 在五波攻势结束后
+[ADVICE_GRAVEBUSTERS_ON_GRAVES]
+  OLD: 墓碑吞噬者只能种在墓碑上
+  NEW: 墓碑肃清者只能种在墓碑上啊（恼）
+[ADVICE_LILYPAD_ON_WATER]
+  OLD: 睡莲只能种在水里
+  NEW: 睡莲只能种在水里啊（恼）
+[ADVICE_TANGLEKELP_ON_WATER]
+  OLD: 缠绕水草只能种在水里
+  NEW: 苏维埃水雷只能种在水里啊（恼）
+[ADVICE_SEASHROOM_ON_WATER]
+  OLD: 海蘑菇只能种在水里
+  NEW: 海蘑菇只能种在水里啊（恼）
+[ADVICE_POTATO_MINE_ON_LILY]
+  OLD: 土豆类不能种在睡莲上
+  NEW: 土豆雷不能种在睡莲上啊（恼）
+[ADVICE_NOT_PASSED_LINE]
+  OLD: 在红线的左边才能放坚果墙
+  NEW: 在红线的左边才能放坚果墙啊（恼）
+[ADVICE_I_ZOMBIE_NOT_PASSED_LINE]
+  OLD: 把僵尸放在线的右边
+  NEW: 把僵尸放在线的右边啊（恼）
+[ADVICE_I_ZOMBIE_LEFT_OF_LINE]
+  OLD: 把蹦极僵尸放在线的左边
+  NEW: 把蹦极僵尸放在线的左边啊憨批！
+[ADVICE_ONLY_ON_KERNELPULT]
+  OLD: 只能种在一对玉米投手上
+  NEW: 只能种在一对玉米迫击炮上
+[ADVICE_ONLY_ON_FUMESHROOM]
+  OLD: 只能种在大喷菇上
+  NEW: 只能种在喷射战士菇上
+[ADVICE_PLANT_NEED_POT2]
+  OLD: 请先种花盆
+  NEW: 先种花盆，请（无慈悲）
+[ADVICE_PLANT_NOT_ON_WATER]
+  OLD: 请先种睡莲
+  NEW: 先种睡莲，请（无慈悲）
+[ADVICE_PLANTING_NEED_SLEEPING]
+  OLD: 咖啡豆只能种在睡觉中的蘑菇上
+  NEW: 咖啡豆只能种在昏睡中的蘑菇上
+[ADVICE_PLANTING_NEEDS_GROUND]
+  OLD: 地刺只能种在坚固的地面上
+  NEW: 地刺只能种在坚固的地面上（迫真）
+[ADVICE_SHOVEL_REFRESH]
+  OLD: 铲子仍在冷却中
+  NEW: 铲子仍在冷却中！铲子你在干什么啊！铲子！
+[ADVICE_PLANT_SUNFLOWER3]
+  OLD: 至少种下三棵向日葵，来提高你在僵尸进攻下的生存率！
+  NEW: 玩家！你在干什么啊！玩家！种向日葵啊你个二逼卵子！
+[ADVICE_PLANT_SUNFLOWER4]
+  OLD: 请至少种下三棵向日葵！
+  NEW: 至少种下三棵向日葵，请（无慈悲）
+[ADVICE_ENOUGH_SUN]
+  OLD: 太棒了！你已为种一棵植物收集得够多了！
+  NEW: 好耶！你已为种一棵植物收集得够多了！
+[ADVICE_CLICK_ON_GRASS]
+  OLD: 点击草地种下你的种子！
+  NEW: 点击草地种下你的种子啊！你是笨蛋吗？
+[ADVICE_ZOMBIE_ONSLAUGHT]
+  OLD: 别让僵尸靠近你的房子！
+  NEW: 不要让僵尸靠近你的房子啊！
+[ADVICE_CLICK_SHOVEL]
+  OLD: 点击拾取铲子！
+  NEW: 点击拾取tuny老婆（划掉）铲子！
+[ADVICE_FILL_IN_WALLNUTS]
+  OLD: 用坚果墙填满所有的外线区域！
+  NEW: 用坚果墙填满所有的外线区域！GKD！
+[ADVICE_FILL_IN_SPACES]
+  OLD: 把外线区域填满！
+  NEW: 把外线区域填满！GKD！
+[ADVICE_FILL_IN_STARFRUIT]
+  OLD: 用杨桃填满外线区域！
+  NEW: 用杨桃填满外线区域！GKD！
+[ADVICE_BEGHOULED_NO_MOVES]
+  OLD: 没有配对的植物了！
+  NEW: 没有配对的植物了（悲）
+[ADVICE_BEGHOULED_USE_CRATER_1]
+  OLD: 僵尸们吃掉了你的一株植物！
+  NEW: 僵尸们吃掉了你的一株植物（悲）
+[SLOT_MACHINE_PULL_TOOLTIP]
+  OLD: 花费25点阳光拉动拉霸
+  NEW: 花费25点阳光拉动拉杆
+[ADVICE_SLOT_MACHINE_2_DIAMONDS]
+  OLD: 两个相同图案！钻石！
+  NEW: 两个相同图案！砖需！
+[ADVICE_SLOT_MACHINE_DIAMOND_JACKPOT]
+  OLD: 钻石头等奖！
+  NEW: 砖需头等奖！
+[SLOT_MACHINE_DIAMOND_TOOLTIP]
+  OLD: 钻石
+  NEW: 砖需
+[ADVICE_BUNGEES_INCOMING]
+  OLD: 蹦极僵尸来啦！
+  NEW: V2导弹开始空袭！
+[ADVICE_PLANT_NEEDS_KERNELPULT]
+  OLD: 请先种下一对玉米投手！
+  NEW: 请先种下一对玉米迫击炮！
+[ADVICE_PLANT_NEEDS_FUMESHROOM]
+  OLD: 请先种植一株大喷菇！
+  NEW: 请先种植一株喷射战士！
+[PLAYERS_HOUSE]
+  OLD: {PLAYER}的房子
+  NEW: {PLAYER}的快乐老家
+[PLAYERS_BACKYARD]
+  OLD: {PLAYER}的后院
+  NEW: {PLAYER}的防线
+[SHOVEL]
+  OLD: 铁铲
+  NEW: 铲子
+[GOT_SHOVEL]
+  OLD: 你得到一把铁铲！
+  NEW: 你得到了tuny老婆（你在干什么啊！是铲子啊kora(恼)）！
+[FOUND_SUBURBAN_ALMANAC]
+  OLD: 你发现了张郊区图鉴！
+  NEW: 你发现了一本郊区图鉴！ / 注:只可在选卡界面关看它 / （别问我为什么崩溃，问 / 就是NMSL！(BE老梗了)）
+[SUBURBAN_ALMANAC_DESCRIPTION]
+  OLD: 记载所有你遇到的植物和僵尸
+  NEW: 记载所有你遇到的植物和僵尸 / 注:只可在选卡界面关看它
+[KEYS]
+  OLD: 疯狂戴夫的车钥匙
+  NEW: 车钥匙
+[FOUND_KEYS]
+  OLD: 你发现了疯狂戴夫的车钥匙！
+  NEW: 16.8万喜提二手宝马X1， / 别人都以为提了宝马X5！ / 想想就开心！(豆瓣6.8) / 叭叭叭叭！叭叭 叭叭！ / 叭叭叭叭！阿三吃药！ / 来自—撞飞了狗窝！ / 撞飞了狗窝！撞飞了 / 狗窝！撞飞了狗窝！ / 碎，兔，万，够！
+[TACO]
+  OLD: 玉米卷
+  NEW: 芝士培根鸡肉土豆泥炖菜玉米卷
+[FOUND_TACO]
+  OLD: 你发现了一个玉米卷！
+  NEW: 你发现了一个芝士培根鸡肉土豆泥炖菜玉米卷！
+[TACO_DESCRIPTION]
+  OLD: 你准备拿这个玉米卷做什么呢？
+  NEW: 你准备拿这个芝士培根鸡肉土豆泥炖菜玉米卷做什么呢？
+[BEGHOULED_FUMESHROOM_UPGRADE_TOOLTIP]
+  OLD: 将所有的小喷菇升为大喷菇
+  NEW: 将所有的小喷菇升为喷射战士
+[BEGHOULED_TALLNUT_UPGRADE_TOOLTIP]
+  OLD: 将所有的坚果墙升为高坚果
+  NEW: 将所有的坚果墙升为高建国先辈
+[REQUIRES_KERNELPULTS]
+  OLD: 需要一对玉米投手
+  NEW: 需要一对玉米迫击炮
+[REQUIRES_FUMESHROOM]
+  OLD: 需要大喷菇
+  NEW: 需要喷射战士
+[SEED_CHOOSER_FLYER_WARNING]
+  OLD: 你没有选能干掉气球僵尸的植物，确定要继续吗？
+  NEW: 你没有选能干掉战斗机僵尸的植物，确定要继续吗？
+[ADVICE_ALMOST_THERE]
+  OLD: 就要成功了！
+  NEW: 完 全 胜 利 ！
+[ZOMBIQUARIUM_SNORKEL_TOOLTIP]
+  OLD: 购买潜水僵尸
+  NEW: 购买潜水僵尸！
+[ZOMBIQUARIUM_DEATH_MESSAGE]
+  OLD: 你的宠物僵尸已经全部死亡了！
+  NEW: 你的宠物U型潜艇已经全部去世了！（悲）
+[I_ZOMBIE_DEATH_MESSAGE]
+  OLD: 你失去了所有的僵尸！
+  NEW: 你失去了所有的僵尸！（悲）
+[ENDLESS_STREAK]
+  OLD: 一系列： {STREAK}
+  NEW: 连胜： {STREAK}
+[SURVIVAL_NIGHT_NORMAL]
+  OLD: 生存模式：黑夜
+  NEW: 生存模式：半夜
+[SURVIVAL_POOL_NORMAL]
+  OLD: 生存模式：泳池
+  NEW: 生存模式：防线
+[SURVIVAL_FOG_NORMAL]
+  OLD: 生存模式：浓雾
+  NEW: 生存模式：雾霾
+[SURVIVAL_NIGHT_HARD]
+  OLD: 生存模式：黑夜 (困难)
+  NEW: 生存模式：半夜 (困难)
+[SURVIVAL_POOL_HARD]
+  OLD: 生存模式：泳池 (困难)
+  NEW: 生存模式：防线 (困难)
+[SURVIVAL_FOG_HARD]
+  OLD: 生存模式：浓雾 (困难)
+  NEW: 生存模式：雾霾 (困难)
+[SURVIVAL_NIGHT_ENDLESS]
+  OLD: 生存模式：黑夜 (无尽版)
+  NEW: 生存模式：半夜 (无尽版)
+[SURVIVAL_POOL_ENDLESS]
+  OLD: 生存模式：泳池 (无尽版)
+  NEW: 生存模式：防线 (无尽版)
+[SURVIVAL_FOG_ENDLESS]
+  OLD: 生存模式：浓雾 (无尽版)
+  NEW: 生存模式：雾霾 (无尽版)
+[WAR_AND_PEAS]
+  OLD: 植物僵尸
+  NEW: 特种僵尸
+[SEEING_STARS]
+  OLD: 看星星
+  NEW: 看猩猩哥
+[SCARY_POTTER_5]
+  OLD: M的意思是金属
+  NEW: M的意思是金属啊kora！（恼）
+[SCARY_POTTER_10]
+  OLD: 破罐者 破脸者
+  NEW: 破罐者 我TM裂开
+[GRAVE_DANGER]
+  OLD: 坟墓模式
+  NEW: 伦敦保卫战
+[BOBSLED_BONANZA]
+  OLD: 雪橇区
+  NEW: 装甲战区
+[DARK_STORMY_NIGHT]
+  OLD: 黑暗的暴风雨夜
+  NEW: 黑♂暗door♂爆风雨yeah♂
+[BUNGEE_BLITZ]
+  OLD: 蹦极闪电战
+  NEW: 导弹空袭！
+[POGO_PARTY]
+  OLD: 跳跳舞会
+  NEW: "烟火"盛宴
+[ART_CHALLENGE_WALL_NUT]
+  OLD: 坚果保龄球 艺术锦标赛
+  NEW: 建国保龄球 艺术锦标赛
+[SUNNY_DAY]
+  OLD: 晴天
+  NEW: "烟火"盛宴2
+[UNSODDED]
+  OLD: 无草皮之地
+  NEW: 秃了皮之地
+[BIG_TIME]
+  OLD: 重要时间
+  NEW: 重要nmb
+[ART_CHALLENGE_SUNFLOWER]
+  OLD: 挑战 种太阳花的艺术
+  NEW: 挑战 种太阳花的艺术 / （种nmb！）
+[ZOMBIES_ON_SPEED]
+  OLD: 僵尸快跑
+  NEW: 僵尸の卡其脱离太！ / （不要停下来啊！）
+[ICE_LEVEL]
+  OLD: 冰冻关卡
+  NEW: 冰冻关卡（玩nm）
+[WAR_AND_PEAS_2]
+  OLD: 植物僵尸 2
+  NEW: 特种僵尸 2
+[I_ZOMBIE_TOO]
+  OLD: 我,僵尸 2
+  NEW: 我tm是僵尸 2
+[ADVICE_USE_SHOVEL_ON_POTS]
+  OLD: 推荐在盆上使用铲子
+  NEW: 推荐在盆上使用tuny老婆（划掉）铲子啊！（恼）
+[STORE_PAGE]
+  OLD: 页{PAGE}的 {NUM_PAGES}
+  NEW: 第{PAGE}页，共 {NUM_PAGES} 页
+[SQUIRRELS]
+  OLD: 松鼠
+  NEW: 花栗鼠
+[ADVICE_SQUIRRELS_ONE_LEFT]
+  OLD: {COUNT} 还有更多的松鼠！
+  NEW: {COUNT} 还有更多的花栗鼠！
+[ADVICE_SQUIRRELS_LEFT]
+  OLD: {COUNT}还有更多的松鼠！
+  NEW: {COUNT}还有更多的花栗鼠！
+[ADVICE_SQUIRREL_ZOMBIE]
+  OLD: 噢，不！在僵尸进你家前找到所有的松鼠！
+  NEW: 噢，不！在僵尸进你家前找到所有的花栗鼠！
+[I_ZOMBIE_2]
+  OLD: 我也是僵尸！
+  NEW: 我tm也是僵尸啊kora！（恼）
+[I_ZOMBIE_4]
+  OLD: 完全傻了
+  NEW: 我tm傻了
+[I_ZOMBIE_5]
+  OLD: 死亡飞艇
+  NEW: 空袭
+[I_ZOMBIE_6]
+  OLD: 我烂了！
+  NEW: 我tm裂开！
+[I_ZOMBIE_7]
+  OLD: 僵尸摇摆
+  NEW: 摇摆阳
+[SOLD_OUT]
+  OLD: 卖光了
+  NEW: 卖光了（恼）
+[GOLD_SUNFLOWER_TOOLTIP]
+  OLD: 你已经完成1次冒险咯!
+  NEW: 你已经完成1次冒险喽！
+[GOLD_SUNFLOWER_TOOLTIP_PLURAL]
+  OLD: 你已经完成{COUNT} 次冒险！
+  NEW: 你已经完成了{COUNT}次冒险！
+[TREE_OF_WISDOM_1]
+  OLD: 谢谢你给我施肥！继续施肥，我 / 将给你有价值的信息！
+  NEW: 感谢你!同志!
+[TREE_OF_WISDOM_2]
+  OLD: 大嘴花和坚果墙，能够一起发挥 / 最大的效用——这并不奇怪，因 / 为他们上大学时是舍友。
+  NEW: 没有天堂,只有人间 / 没有上帝,只有人民
+[TREE_OF_WISDOM_3]
+  OLD: 如果你真的在听我说话，那就竖 / 起耳朵听：种两排向日葵吧—— / 我可是非常，非常认真的！
+  NEW: 资本家为了利益甚至会 / 贩卖吊死自己的绞绳
+[TREE_OF_WISDOM_4]
+  OLD: 潜水僵尸？真是讨厌！怎么处置 / 他们？我的建议是：在睡莲上种 / 植坚果墙，就是这样。
+  NEW: 一切权力归苏维埃!
+[TREE_OF_WISDOM_5]
+  OLD: 嗯，试试在游戏时输入“futur / e”……以期会晤来自“未来” / 的僵尸！
+  NEW: 人民万岁!
+[TREE_OF_WISDOM_6]
+  OLD: 究竟需要多少樱桃炸弹才能解决 / 掉巨型僵尸？提示：多于一个， / 少于三个。进一步提示：两个。
+  NEW: 要推翻暴君! / 要铲除财阀! / 彻底消灭寄生虫无耻走狗!
+[TREE_OF_WISDOM_7]
+  OLD: 如果你想为自己的禅镜花园添加 / 一些蘑菇，那么最好尝试一些晚 / 上的关卡。
+  NEW: 为崇高理念, / 光荣的牺牲!
+[TREE_OF_WISDOM_8]
+  OLD: 我可不担心，毁灭蘑菇不会对草 / 地造成永久破坏——大地会通过 / 时间来治愈自己。
+  NEW: 无产者失去的只是枷锁, / 但他们获得的是整个世界!
+[TREE_OF_WISDOM_9]
+  OLD: 有没有尝试过，点击主菜单上的 / 花朵呢？试试看！我在这儿等着 / 。
+  NEW: 英特纳雄耐尔就一定要实现!
+[TREE_OF_WISDOM_10]
+  OLD: 传说被冰冻的僵尸吃得比较慢， / 我认为传说是有它的道理的。
+  NEW: 从来就没有什么救世主, / 也不靠神仙皇帝!
+[TREE_OF_WISDOM_11]
+  OLD: 你听说过隐藏的僵尸雪人吗？有 / 人说他喜欢躲在暗处。
+  NEW: 要创造人类的幸福, / 全靠我们自己!
+[TREE_OF_WISDOM_12]
+  OLD: 有什么比免费还要便宜的？没有 / ！这就小喷菇，在所有夜晚关卡 / 都必不可少！
+  NEW: 对于被人民意志所判决的 / 叛徒们,一定要无情的消灭!
+[TREE_OF_WISDOM_13]
+  OLD: 你想不想给你的禅境花园里，找 / 一些水生植物？我用我的肚皮打 / 赌，你会在池塘关卡里碰到好运 / 。
+  NEW: 人民不需要资本家与地主 / 也可以自己劳动。 / -----列宁
+[TREE_OF_WISDOM_14]
+  OLD: 你注意到过吗？巨人僵尸有时候 / 会用其他的僵尸，来砸你的植物 / ？我也不知道这是怎么回事。
+  NEW: 红军最强大
+[TREE_OF_WISDOM_15]
+  OLD: 臭臭蜗牛显然很喜欢他的巧克力 / 。或许有点太过喜欢了，你知道 / 吗？吃过一些巧克力后，他一刻 / 也不愿静下来。
+  NEW: 马列主义万岁
+[TREE_OF_WISDOM_16]
+  OLD: 若你认为玩生存模式无尽版，只 / 会出现水生植物的话，再好好想 / 想吧！这里可是会有每种植物的 / 。
+  NEW: 资本来到世间,每一个毛孔 / 都滴着血与肮脏的东西
+[TREE_OF_WISDOM_17]
+  OLD: 人们总会这样问：你在哪里能 / 找到巧克力呢？也许这样问更恰 / 当：你在哪里会找不到巧克力？ / 在每一种模式中都会掉落巧克力 / ！
+  NEW: 因为野蛮的资本主义, / 我们的精神变得越来越匮乏
+[TREE_OF_WISDOM_18]
+  OLD: 墓碑吞噬者是吧？你最好在右 / 侧那边有墓碑时，才选择他们。 / 换了我就会这么做。
+  NEW: 共产国际万岁！
+[TREE_OF_WISDOM_19]
+  OLD: 我听说，水桶拥有一般僵尸五 / 倍的防御。
+  NEW: 我期待下一次的国际共运
+[TREE_OF_WISDOM_20]
+  OLD: 我听说输入“mustache”，会给 / 僵尸们带来惊人的改变！
+  NEW: 资本主义必将如封建贵族般 / 消灭殆尽!
+[TREE_OF_WISDOM_21]
+  OLD: 多个寒冰豌豆，能让僵尸们变 / 得更慢吗？真相是残酷的：不会 / 。
+  NEW: 公有制万岁!
+[TREE_OF_WISDOM_22]
+  OLD: 我想你知道僵尸会从墓碑出现， / 对吧？用墓碑吞噬者来摆脱他们 / ，没理由能阻止你这样做？
+  NEW: 死亡不属于工人阶级!
+[TREE_OF_WISDOM_23]
+  OLD: 若你想知道某关的剩余时间， / 数数关卡表上的旗帜。他们会很 / 好地告诉你。
+  NEW: 无产阶级必胜!
+[TREE_OF_WISDOM_24]
+  OLD: 屋顶清理车，经典道具，强烈推 / 荐。最大的优点？它们会在跳跳 / 舞会中多给你一次机会。
+  NEW: 同志往往比"同胞"更可靠
+[TREE_OF_WISDOM_25]
+  OLD: 给一个舞王僵尸喂催眠蘑菇， / 他会为你召唤伴舞僵尸吗？答案 / 是肯定的！
+  NEW: 帝国主义是资本主义的最高 / 阶段
+[TREE_OF_WISDOM_26]
+  OLD: 想快速致富吗？那就玩生存模式 / 无尽版吧！然后记得把你的银行 / 账号发送给我！
+  NEW: 资本主义只不过是比他更 / 肮脏的东西--封建主义的 / 升级版
+[TREE_OF_WISDOM_27]
+  OLD: 你可能想过火炬树桩会弄灭冰 / 豆。那么你是对的，因为你，我 / 的朋友，是个聪明的家伙。
+  NEW: 哪里有压迫哪里就有反抗!
+[TREE_OF_WISDOM_28]
+  OLD: 这些可恨的植物僵尸！他们以 / 为自己是谁，竟然敢向你的植物 / 开火？坚果墙会让他们好好冷静 / 一下．
+  NEW: 从剥削者的手里, / 人民讨回的只是血债!
+[TREE_OF_WISDOM_29]
+  OLD: 跳跳舞会和滑车当道，这两个 / 游戏非常非常非常地难。想去掉 / 上一句话中的一个“非常”吗？ / 快使用窝瓜吧。
+  NEW: 富人无义务的逍遥, / 穷人的权力只是空话
+[TREE_OF_WISDOM_30]
+  OLD: 当你认为火爆辣椒一无是处的 / 时候 ，让智慧树来告诉你，他 / 们也能摧毁僵尸们的冰道！嘭！
+  NEW: 没有无义务的权力, / 也没有无权利的义务
+[TREE_OF_WISDOM_31]
+  OLD: 当你买了模仿者后，试着点击 / 图鉴里左上角的小图表，以激活 / 根枝的进入。
+  NEW: 矿井和铁路的帝王, / 在神坛上奇丑无比。 / 除了搜刮别人的劳动, / 他们还做了些什么?
+[TREE_OF_WISDOM_32]
+  OLD: 在坚果墙保龄球游戏里，打倒 / 越多，你能得到的硬币也就越多 / 。
+  NEW: 苏联的解体并不代表社会主义 / 是错误的，他所代表的是修正 / 主义这条路永远走不远
+[TREE_OF_WISDOM_35]
+  OLD: 我是僵尸模式中，舞王僵尸看起 / 来有点贵，但是在需要的时候， / 它绝对对得起你花的每一分钱。
+  NEW: 要有直视真理的勇气 / -列宁
+[TREE_OF_WISDOM_36]
+  OLD: 我做过一个梦，在梦里，香蒲 / 的刺刺破了气球，，然后僵尸就 / 摔在了地上。我不知道这个梦有 / 什么含义。
+  NEW: 我做过一个梦，在梦里，香蒲 / 的子弹击落了战斗机，然后上面 / 的飞行员僵尸就摔在了地上。我 / 不知道这个梦有肾摸含义。
+[TREE_OF_WISDOM_37]
+  OLD: 如果没有水族馆，想在禅境花园 / 里种水生植物，恐怕不太可能呢 / 。呃……我只是随便说说。
+  NEW: 如果没有水族馆，想在禅境花园 / 里种水生植物，恐怕不太可能呢 / 。啊这……我只是随便说说。
+[TREE_OF_WISDOM_41]
+  OLD: 累了？郁闷了？架在高坚果上 / 的梯子让你不爽了？ 一个磁力 / 菇能快速的让这些消失！
+  NEW: 累了？郁闷了？架在高建国先 / 辈上的梯子让你不爽了？ 一个 / 磁力菇能快速的让这些消失！
+[TREE_OF_WISDOM_42]
+  OLD: 高坚果的高度赢得了大家的称赞 / ，因为他们对付海豚骑士僵尸、 / 跳跳僵尸很有一套。
+  NEW: 高建国先辈的高度赢得了大家的 / 称赞，因为他们对付海豚冲锋者 / 僵尸、骚走位僵尸很有一套。
+[TREE_OF_WISDOM_43]
+  OLD: 樱桃炸弹、火爆辣椒爆发出的力 / 量，和把梯子从坚果墙上推倒的 / 力量，前者要大得多。
+  NEW: 樱桃D型TNT炸弹、火爆辣椒爆发 / 出的力量，和把梯子从坚果墙上 / 推倒的力量，前者要大得多。
+[TREE_OF_WISDOM_44]
+  OLD: 把全部的巧克力喂给臭臭蜗牛？ / 确实很诱惑。他真的是非常喜欢 / 巧克力。但是别忘了：禅境花园 / 里的植物也喜欢巧克力！
+  NEW: 把全部的巧克力喂给臭臭蜗牛？ / 确实很诱惑。他真的是非常喜欢 / 巧克力。但是别忘了：禅境花园 / 里的植物也喜欢巧克力！难道香 / 子兰就没人喜欢吗？（悲）
+[TREE_OF_WISDOM_45]
+  OLD: 火炬树桩之火异常之猛烈，但 / 是僵尸，铁栅栏，扶梯和投掷车 / 可以承受热量
+  NEW: 火炬树桩之火异常之猛烈，但 / 是僵尸，铁栅栏，防爆盾，扶 / 梯和装甲载具可以承受热量
+[TREE_OF_WISDOM_47]
+  OLD: 小鬼在“我是僵尸”中看起来很 / 弱。但当你清除了其他敌人的时 / 候，他们会为那诱人的脑子变得 / 极快。
+  NEW: 航空引导者在“我是僵尸”中看 / 起来很弱。但当你为敌人的防线 / 而苦恼时，他们可以用自身的航 / 空定位器呼叫大批空军部队。
+[TREE_OF_WISDOM_101]
+  OLD: 呣，我确信我享用了些美味的? / 柿希?
+  NEW: 嗯，我确信我享用了些美味的肥料！
+[TREE_OF_WISDOM_900]
+  OLD: 啊哈！我500英尺高了！来点舞 / 蹈吧！输入“dance”，让僵尸 / 们都摇摆起来吧！
+  NEW: 啊哈！我500英尺高了！来点舞 / 蹈吧！输入“dance”，让僵尸 / 们都变成摇摆阳罢！
+[TREE_OF_WISDOM_1100]
+  OLD: 谢谢你的照料！我可以给你我所 / 有的智慧，但是你也可以让我长 / 的更高！
+  NEW: 关掉电脑,放弃幻想,准备革命, / 为工人阶级创造永久的和平与自由!
+[CREDITS_GAMENAME]
+  OLD: 植物大战僵尸
+  NEW: Eagrace MAX
+[CREDITS_NAMES1]
+  OLD: {CREDITS1}GEORGE FAN / TOD SEMPLE / RICH WERNER / LAURA SHIGIHARA / ENRIQUE CORTS / MATT HOLMBERG / STEPHEN NOTLEY
+  NEW: {CREDITS1} / Blossom and END团队出品
+[CREDITS_ROLES1]
+  OLD: {CREDITS1}游戏设计 / PROGRAMMING / ART 音乐 & 音效 / BACKGROUND ART 背景设计 / UI ART 界面设计 / WRITING  背景设计/界面设计/脚本
+  NEW: {CREDITS1} / 我们也曾经像你一样 / 有一天你会像我们一样 / 我们遗产的生 / 活在你们的心中, / 同志, / 我们已经为你们提供了所需的 / 所有工具。 / 完成革命并取得最终胜利 / 为工人阶级创造持久的 / 和平与自由。 / 你的身体里继承了数待人的 / 力量。 / 让我们感到骄傲。
+[CREDITS_NAMES2]
+  OLD: {CREDITS2}SUKHBIR SIDHU / MIKE RACIOPPI / SHAWN CONARD， ED MILLER， ADAM MACDONNELL / BRIAN FIETE， CHRIS HARGROVE， DAVID PARTON / DAVID P。 WYCLIFF / JASON KAPALKA， JOHN VECHEY， DAVE HAAS， / DAVE ROBERTS， ED BROWN， LINDSEY KURZ， / JEFF GATES， MYSTICSAGE， DAVE ROHRL， / POPCAP BETA TESTERSPOPCAP 测试员
+  NEW: {CREDITS2}
+[CREDITS_ROLES2]
+  OLD: {CREDITS2}STUDIO DIRECTOR / QA LEAD / QA TESTING / POPCAP FRAMEWORK / MARMOT / SALESMAN / SPECIAL THANKS / 工作室监督；质监负责人；游戏检测；特别感谢
+  NEW: {CREDITS2}
+[INTRO_PRESENTS]
+  OLD: PopCap Games 出品
+  NEW: Blossom and END出品
+[REPLAY_LEVEL_BODY]
+  OLD: 重玩3-4关吗？
+  NEW: 重玩3-4关吗？我还没捞到赤城和加贺（悲）【赤城我老婆！】
+[DIO]
+  OLD: 
+  NEW: 幻世【ザ-ワールド】 The World！停止吧时间！（然而并没有飞刀(悲)）

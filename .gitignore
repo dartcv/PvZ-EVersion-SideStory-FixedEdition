@@ -1,0 +1,13 @@
+# build / runtime artifacts
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+crash.txt
+waves_debug.txt
+perf.txt
+__pycache__/
+*.pyc
+.vs/

@@ -1,0 +1,5482 @@
+{
+ "added": [
+  {
+   "name": "compiled\\particles\\fumecloud.xml_.compiled",
+   "size": 282
+  },
+  {
+   "name": "compiled\\particles\\gloomcloud.xml_.compiled",
+   "size": 857
+  },
+  {
+   "name": "compiled\\particles\\lanternshine.xml_2.compiled",
+   "size": 212
+  },
+  {
+   "name": "compiled\\reanim\\fumecloud.xml.compiled",
+   "size": 282
+  },
+  {
+   "name": "compiled\\reanim\\fumecould.xml.compiled",
+   "size": 399
+  },
+  {
+   "name": "compiled\\reanim\\zombie_balloon.reanim",
+   "size": 197013
+  },
+  {
+   "name": "compiled\\reanim\\zombie_football.reanim1.compiled",
+   "size": 17396
+  },
+  {
+   "name": "data\\_houseofterror16.png",
+   "size": 11424
+  },
+  {
+   "name": "data\\briannetod12.txt",
+   "size": 5578
+  },
+  {
+   "name": "data\\briannetod16.txt",
+   "size": 6624
+  },
+  {
+   "name": "data\\briannetod32.txt",
+   "size": 7592
+  },
+  {
+   "name": "data\\briannetod32black.txt",
+   "size": 7092
+  },
+  {
+   "name": "data\\continuumbold14.txt",
+   "size": 3357
+  },
+  {
+   "name": "data\\continuumbold14outback.txt",
+   "size": 3364
+  },
+  {
+   "name": "data\\dwarventodcraft12.txt",
+   "size": 7433
+  },
+  {
+   "name": "data\\dwarventodcraft15.txt",
+   "size": 7562
+  },
+  {
+   "name": "data\\dwarventodcraft18.txt",
+   "size": 7583
+  },
+  {
+   "name": "data\\dwarventodcraft18brightgreeninset.txt",
+   "size": 7600
+  },
+  {
+   "name": "data\\dwarventodcraft18greeninset.txt",
+   "size": 7594
+  },
+  {
+   "name": "data\\dwarventodcraft18yellow.txt",
+   "size": 7590
+  },
+  {
+   "name": "data\\dwarventodcraft24.txt",
+   "size": 7595
+  },
+  {
+   "name": "data\\dwarventodcraft36brightgreeninset.txt",
+   "size": 7622
+  },
+  {
+   "name": "data\\dwarventodcraft36greeninset.txt",
+   "size": 7616
+  },
+  {
+   "name": "data\\houseofterror16.txt",
+   "size": 7131
+  },
+  {
+   "name": "data\\houseofterror20.txt",
+   "size": 7095
+  },
+  {
+   "name": "data\\houseofterror28.png",
+   "size": 47490
+  },
+  {
+   "name": "data\\houseofterror28.txt",
+   "size": 7136
+  },
+  {
+   "name": "data\\pico129.txt",
+   "size": 7088
+  },
+  {
+   "name": "data\\pix118bold.txt",
+   "size": 7091
+  },
+  {
+   "name": "font\\font1 - o,.png",
+   "size": 393344
+  },
+  {
+   "name": "font\\font1.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font1.dds",
+   "size": 393344
+  },
+  {
+   "name": "font\\font2.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font2.dds",
+   "size": 393344
+  },
+  {
+   "name": "font\\font3.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font3.dds",
+   "size": 3211392
+  },
+  {
+   "name": "font\\font4.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font4.dds",
+   "size": 491648
+  },
+  {
+   "name": "font\\font5.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font5.dds",
+   "size": 655488
+  },
+  {
+   "name": "font\\font6.bin",
+   "size": 27798
+  },
+  {
+   "name": "font\\font6.dds",
+   "size": 917632
+  },
+  {
+   "name": "images\\1 - o,.png",
+   "size": 6849
+  },
+  {
+   "name": "images\\1.jpg",
+   "size": 58758
+  },
+  {
+   "name": "images\\5kfjj@f@2}u@o66nohj(v}1.jpg",
+   "size": 186349
+  },
+  {
+   "name": "images\\almanac.png",
+   "size": 19369
+  },
+  {
+   "name": "images\\almanac_groundday.png",
+   "size": 68767
+  },
+  {
+   "name": "images\\almanac_groundice.png",
+   "size": 53140
+  },
+  {
+   "name": "images\\almanac_groundnight.png",
+   "size": 56419
+  },
+  {
+   "name": "images\\almanac_groundnightpool.png",
+   "size": 64201
+  },
+  {
+   "name": "images\\almanac_groundpool.png",
+   "size": 75906
+  },
+  {
+   "name": "images\\approaching.png",
+   "size": 15856
+  },
+  {
+   "name": "images\\aquarium1.png",
+   "size": 1189079
+  },
+  {
+   "name": "images\\aquarium1_1.jpg",
+   "size": 171848
+  },
+  {
+   "name": "images\\awardscreen_back.png",
+   "size": 583387
+  },
+  {
+   "name": "images\\az.png",
+   "size": 718
+  },
+  {
+   "name": "images\\background1 - o,.jpg",
+   "size": 100185
+  },
+  {
+   "name": "images\\background2.png",
+   "size": 1568028
+  },
+  {
+   "name": "images\\background3.png",
+   "size": 1082355
+  },
+  {
+   "name": "images\\background3_.png",
+   "size": 1761324
+  },
+  {
+   "name": "images\\background4.png",
+   "size": 717158
+  },
+  {
+   "name": "images\\background5.png",
+   "size": 883815
+  },
+  {
+   "name": "images\\background6boss.png",
+   "size": 876528
+  },
+  {
+   "name": "images\\background7.png",
+   "size": 1715855
+  },
+  {
+   "name": "images\\background7_gameover_interior_overlay.png",
+   "size": 183
+  },
+  {
+   "name": "images\\background7_gameover_mask.png",
+   "size": 39778
+  },
+  {
+   "name": "images\\background_greenhouse - o, (2).jpg",
+   "size": 220285
+  },
+  {
+   "name": "images\\background_greenhouse - o,.jpg",
+   "size": 504161
+  },
+  {
+   "name": "images\\background_greenhouse.png",
+   "size": 1662917
+  },
+  {
+   "name": "images\\background_greenhouse_pool.jpg.png",
+   "size": 1322879
+  },
+  {
+   "name": "images\\background_mushroomgarde n.jpg",
+   "size": 161484
+  },
+  {
+   "name": "images\\bacon.png",
+   "size": 5955
+  },
+  {
+   "name": "images\\boom!.png",
+   "size": 198170
+  },
+  {
+   "name": "images\\boom2.png",
+   "size": 273351
+  },
+  {
+   "name": "images\\car.jpg",
+   "size": 34735
+  },
+  {
+   "name": "images\\ce3b5947c5413c489614d5eccdd984eb_2_1_art.jpg",
+   "size": 54654
+  },
+  {
+   "name": "images\\change_logo.png",
+   "size": 133514
+  },
+  {
+   "name": "images\\change_logo_2.png",
+   "size": 114740
+  },
+  {
+   "name": "images\\credits_zombienote.png",
+   "size": 33431
+  },
+  {
+   "name": "images\\dirt00001.png",
+   "size": 3005
+  },
+  {
+   "name": "images\\flagmeterlevelprogress.png",
+   "size": 183
+  },
+  {
+   "name": "images\\fog.png",
+   "size": 50620
+  },
+  {
+   "name": "images\\hhitepixel.png",
+   "size": 4060
+  },
+  {
+   "name": "images\\image_bacon.png",
+   "size": 5955
+  },
+  {
+   "name": "images\\m - o, - o,.png",
+   "size": 870968
+  },
+  {
+   "name": "images\\m - o,.jpg",
+   "size": 239560
+  },
+  {
+   "name": "images\\m - o,.png",
+   "size": 738240
+  },
+  {
+   "name": "images\\m.jpg",
+   "size": 278895
+  },
+  {
+   "name": "images\\mail_background_note2_.gif",
+   "size": 66895
+  },
+  {
+   "name": "images\\mushroomgarden_tree.png",
+   "size": 17795
+  },
+  {
+   "name": "images\\myst.png",
+   "size": 567303
+  },
+  {
+   "name": "images\\nightstold.jpg",
+   "size": 33181
+  },
+  {
+   "name": "images\\nnn .png",
+   "size": 1128621
+  },
+  {
+   "name": "images\\noties.png",
+   "size": 288987
+  },
+  {
+   "name": "images\\noties3.png",
+   "size": 317083
+  },
+  {
+   "name": "images\\oif9kf8d]%pg$u1t~]}]z@o.jpg",
+   "size": 134489
+  },
+  {
+   "name": "images\\options_menuback.png",
+   "size": 319494
+  },
+  {
+   "name": "images\\pool.png",
+   "size": 584
+  },
+  {
+   "name": "images\\pool_base_.jpg",
+   "size": 9599
+  },
+  {
+   "name": "images\\pool_base_night.png",
+   "size": 583
+  },
+  {
+   "name": "images\\pool_nigh .png",
+   "size": 584
+  },
+  {
+   "name": "images\\pool_night.png",
+   "size": 3497
+  },
+  {
+   "name": "images\\pool_shading.png",
+   "size": 110431
+  },
+  {
+   "name": "images\\pool_shading_night .jpg",
+   "size": 28741
+  },
+  {
+   "name": "images\\pool_shading_night.png",
+   "size": 44290
+  },
+  {
+   "name": "images\\popcap_logo2.png",
+   "size": 128308
+  },
+  {
+   "name": "images\\popcap_logo2_ico.png",
+   "size": 150154
+  },
+  {
+   "name": "images\\pvz_logo.jpg",
+   "size": 29668
+  },
+  {
+   "name": "images\\pvz_logo_.png",
+   "size": 59910
+  },
+  {
+   "name": "images\\pvzeagracemaxlogo.ico",
+   "size": 67646
+  },
+  {
+   "name": "images\\selectorscreen_almanac.png",
+   "size": 17039
+  },
+  {
+   "name": "images\\selectorscreen_almanachighlight.png",
+   "size": 18547
+  },
+  {
+   "name": "images\\selectorscreen_help1.png",
+   "size": 3498
+  },
+  {
+   "name": "images\\selectorscreen_help2.png",
+   "size": 4180
+  },
+  {
+   "name": "images\\selectorscreen_options1.png",
+   "size": 3483
+  },
+  {
+   "name": "images\\selectorscreen_options2.png",
+   "size": 4397
+  },
+  {
+   "name": "images\\selectorscreen_quit1.png",
+   "size": 3323
+  },
+  {
+   "name": "images\\selectorscreen_quit2.png",
+   "size": 3840
+  },
+  {
+   "name": "images\\selectorscreen_store.png",
+   "size": 11615
+  },
+  {
+   "name": "images\\selectorscreen_storehighlight.png",
+   "size": 11947
+  },
+  {
+   "name": "images\\selectorscreen_zengarden.png",
+   "size": 19313
+  },
+  {
+   "name": "images\\selectorscreen_zengardenhighlight.png",
+   "size": 20503
+  },
+  {
+   "name": "images\\sod1row.png",
+   "size": 164937
+  },
+  {
+   "name": "images\\sod3row.png",
+   "size": 494373
+  },
+  {
+   "name": "images\\store_background.png",
+   "size": 953664
+  },
+  {
+   "name": "images\\store_backgroundnight.png",
+   "size": 905015
+  },
+  {
+   "name": "images\\store_car.png",
+   "size": 2313
+  },
+  {
+   "name": "images\\store_carclosed.png",
+   "size": 122578
+  },
+  {
+   "name": "images\\store_nextbutton.png",
+   "size": 16228
+  },
+  {
+   "name": "images\\store_nextbuttonhighlight.png",
+   "size": 16779
+  },
+  {
+   "name": "images\\store_prevbutton.png",
+   "size": 11316
+  },
+  {
+   "name": "images\\store_prevbuttonhighlight.png",
+   "size": 11790
+  },
+  {
+   "name": "images\\store_sign.png",
+   "size": 118250
+  },
+  {
+   "name": "images\\titlescreen - o, (2).jpg",
+   "size": 170961
+  },
+  {
+   "name": "images\\titlescreen - o,.jpg",
+   "size": 159011
+  },
+  {
+   "name": "images\\titlescreen_2.jpg",
+   "size": 183859
+  },
+  {
+   "name": "images\\tombstone_mounds - copy.png",
+   "size": 60322
+  },
+  {
+   "name": "images\\tombstones.png",
+   "size": 125571
+  },
+  {
+   "name": "images\\x~`n11e@f90$rzss3%0xz)t.png",
+   "size": 5954
+  },
+  {
+   "name": "images\\zenshopbutton.png",
+   "size": 8342
+  },
+  {
+   "name": "images\\zenshopbutton_highlight.png",
+   "size": 8252
+  },
+  {
+   "name": "images\\zombie_bobsled1.png",
+   "size": 51728
+  },
+  {
+   "name": "images\\zombie_bobsled2.png",
+   "size": 51196
+  },
+  {
+   "name": "images\\zombie_bobsled3.png",
+   "size": 54227
+  },
+  {
+   "name": "images\\zombie_bobsled4.png",
+   "size": 54344
+  },
+  {
+   "name": "images\\zombiebow.jpg",
+   "size": 25723
+  },
+  {
+   "name": "images\\zombiefinalnote.png",
+   "size": 46787
+  },
+  {
+   "name": "images\\zombienote - o,.png",
+   "size": 256103
+  },
+  {
+   "name": "images\\zombienote.png",
+   "size": 215535
+  },
+  {
+   "name": "images\\zombienote1.png",
+   "size": 90437
+  },
+  {
+   "name": "images\\zombienote2.png",
+   "size": 132210
+  },
+  {
+   "name": "images\\zombienote3.png",
+   "size": 119815
+  },
+  {
+   "name": "images\\zombienote4.png",
+   "size": 144786
+  },
+  {
+   "name": "images\\zombienotehelp.png",
+   "size": 144785
+  },
+  {
+   "name": "news\\background7 .png",
+   "size": 1715855
+  },
+  {
+   "name": "news\\background7.png",
+   "size": 1554005
+  },
+  {
+   "name": "news\\background7_gameover_interior_overlay.png",
+   "size": 183
+  },
+  {
+   "name": "news\\background7_gameover_mask.png",
+   "size": 39778
+  },
+  {
+   "name": "news\\background8.png",
+   "size": 1715855
+  },
+  {
+   "name": "news\\background8_gameover_interior_overlay.png",
+   "size": 183
+  },
+  {
+   "name": "news\\background8_gameover_mask.png",
+   "size": 183
+  },
+  {
+   "name": "news\\bacon.png",
+   "size": 5955
+  },
+  {
+   "name": "particles\\bacon.png",
+   "size": 5955
+  },
+  {
+   "name": "particles\\cabbagepult.png",
+   "size": 119555
+  },
+  {
+   "name": "particles\\doom.png",
+   "size": 7276
+  },
+  {
+   "name": "particles\\explosionpowie.png",
+   "size": 3902
+  },
+  {
+   "name": "particles\\explosionspudow.png",
+   "size": 9412
+  },
+  {
+   "name": "particles\\pea_particles_.png",
+   "size": 477
+  },
+  {
+   "name": "particles\\peasplat.png",
+   "size": 3687
+  },
+  {
+   "name": "particles\\pow.png",
+   "size": 9597
+  },
+  {
+   "name": "particles\\puffshroom_puff1_2.png",
+   "size": 998
+  },
+  {
+   "name": "particles\\puffshroom_puff_butter.png",
+   "size": 1071
+  },
+  {
+   "name": "particles\\sproing.png",
+   "size": 18169
+  },
+  {
+   "name": "particles\\zombie_boss_fireball_particles2.png",
+   "size": 18792
+  },
+  {
+   "name": "particles\\zombie_boss_fireball_particles3.png",
+   "size": 20363
+  },
+  {
+   "name": "particles\\zombie_boss_fireball_particles_2.png",
+   "size": 21597
+  },
+  {
+   "name": "properties\\lawnstrings.txt",
+   "size": 77405
+  },
+  {
+   "name": "properties\\partner.xml",
+   "size": 232
+  },
+  {
+   "name": "properties\\partner.xml.sig",
+   "size": 24
+  },
+  {
+   "name": "properties\\partner_logo.jpg",
+   "size": 14487
+  },
+  {
+   "name": "properties\\resources .xml",
+   "size": 41062
+  },
+  {
+   "name": "reanim\\1.png",
+   "size": 638684
+  },
+  {
+   "name": "reanim\\2.png",
+   "size": 549939
+  },
+  {
+   "name": "reanim\\3.png",
+   "size": 508533
+  },
+  {
+   "name": "reanim\\4.png",
+   "size": 549939
+  },
+  {
+   "name": "reanim\\5.png",
+   "size": 452016
+  },
+  {
+   "name": "reanim\\6.png",
+   "size": 294722
+  },
+  {
+   "name": "reanim\\7.png",
+   "size": 180765
+  },
+  {
+   "name": "reanim\\8.png",
+   "size": 87979
+  },
+  {
+   "name": "reanim\\az.png",
+   "size": 718
+  },
+  {
+   "name": "reanim\\bacon.png",
+   "size": 5955
+  },
+  {
+   "name": "reanim\\boom.png",
+   "size": 3843
+  },
+  {
+   "name": "reanim\\boom1.png",
+   "size": 1154
+  },
+  {
+   "name": "reanim\\boom2.png",
+   "size": 1192
+  },
+  {
+   "name": "reanim\\boom3.png",
+   "size": 1227
+  },
+  {
+   "name": "reanim\\boom4.png",
+   "size": 1318
+  },
+  {
+   "name": "reanim\\butter_barrel.png",
+   "size": 19031
+  },
+  {
+   "name": "reanim\\cactus_helmet.png",
+   "size": 11021
+  },
+  {
+   "name": "reanim\\caltrop_body_water.png",
+   "size": 2073
+  },
+  {
+   "name": "reanim\\cattail_fire.png",
+   "size": 3146
+  },
+  {
+   "name": "reanim\\cattail_gun.png",
+   "size": 7901
+  },
+  {
+   "name": "reanim\\cattail_helmet.png",
+   "size": 8399
+  },
+  {
+   "name": "reanim\\cattail_helmet2.png",
+   "size": 3357
+  },
+  {
+   "name": "reanim\\cattail_helmet_head.png",
+   "size": 5539
+  },
+  {
+   "name": "reanim\\chomper.reanim.compiled",
+   "size": 17582
+  },
+  {
+   "name": "reanim\\chomper_fire.png",
+   "size": 4461
+  },
+  {
+   "name": "reanim\\cobcannon_boom.png",
+   "size": 15608
+  },
+  {
+   "name": "reanim\\cobcannon_boom1.png",
+   "size": 31893
+  },
+  {
+   "name": "reanim\\cobcannon_boom2.png",
+   "size": 24970
+  },
+  {
+   "name": "reanim\\cobcannon_boom3.png",
+   "size": 21384
+  },
+  {
+   "name": "reanim\\cobcannon_boom3_1.png",
+   "size": 5224
+  },
+  {
+   "name": "reanim\\cobcannon_boom4.png",
+   "size": 38354
+  },
+  {
+   "name": "reanim\\cobcannon_boom5.png",
+   "size": 41926
+  },
+  {
+   "name": "reanim\\cobcannon_boom6.png",
+   "size": 41926
+  },
+  {
+   "name": "reanim\\cobcannon_explode.png",
+   "size": 42456
+  },
+  {
+   "name": "reanim\\cobcannon_explode2.png",
+   "size": 42593
+  },
+  {
+   "name": "reanim\\cobcannon_foot3.png",
+   "size": 9957
+  },
+  {
+   "name": "reanim\\cobcannon_foot4.png",
+   "size": 6328
+  },
+  {
+   "name": "reanim\\crazydave_beard_2.png",
+   "size": 1989
+  },
+  {
+   "name": "reanim\\crazydave_body1.png",
+   "size": 42916
+  },
+  {
+   "name": "reanim\\crazydave_body1_2.png",
+   "size": 29940
+  },
+  {
+   "name": "reanim\\crazydave_head_2.png",
+   "size": 21128
+  },
+  {
+   "name": "reanim\\crazydave_mouth2_2.png",
+   "size": 1806
+  },
+  {
+   "name": "reanim\\credits_mtv.png",
+   "size": 23201
+  },
+  {
+   "name": "reanim\\credits_wearetheundead.png",
+   "size": 55396
+  },
+  {
+   "name": "reanim\\explosioncloud.png",
+   "size": 2798
+  },
+  {
+   "name": "reanim\\finalwave.png",
+   "size": 7105
+  },
+  {
+   "name": "reanim\\fire1_.png",
+   "size": 10204
+  },
+  {
+   "name": "reanim\\fire2_1.png",
+   "size": 9389
+  },
+  {
+   "name": "reanim\\fire3_1.png",
+   "size": 10667
+  },
+  {
+   "name": "reanim\\fire4_1.png",
+   "size": 11017
+  },
+  {
+   "name": "reanim\\fire4b_1.png",
+   "size": 9080
+  },
+  {
+   "name": "reanim\\fire5_1.png",
+   "size": 5420
+  },
+  {
+   "name": "reanim\\fire5b_1.png",
+   "size": 5467
+  },
+  {
+   "name": "reanim\\fire6_1.png",
+   "size": 5761
+  },
+  {
+   "name": "reanim\\fire6b_1.png",
+   "size": 3552
+  },
+  {
+   "name": "reanim\\fire7_1.png",
+   "size": 2830
+  },
+  {
+   "name": "reanim\\firechomper_1.png",
+   "size": 22576
+  },
+  {
+   "name": "reanim\\firechomper_2.png",
+   "size": 23906
+  },
+  {
+   "name": "reanim\\firechomper_3.png",
+   "size": 22536
+  },
+  {
+   "name": "reanim\\firechomper_4.png",
+   "size": 5615
+  },
+  {
+   "name": "reanim\\firechomper_fire.png",
+   "size": 34703
+  },
+  {
+   "name": "reanim\\firechomper_fire_2.png",
+   "size": 37456
+  },
+  {
+   "name": "reanim\\firechomper_fire_3.png",
+   "size": 37456
+  },
+  {
+   "name": "reanim\\fireexplosion.png",
+   "size": 8873
+  },
+  {
+   "name": "reanim\\fireexplosion1.png",
+   "size": 28855
+  },
+  {
+   "name": "reanim\\fireexplosion10.png",
+   "size": 27861
+  },
+  {
+   "name": "reanim\\fireexplosion11.png",
+   "size": 12228
+  },
+  {
+   "name": "reanim\\fireexplosion2.png",
+   "size": 49920
+  },
+  {
+   "name": "reanim\\fireexplosion3.png",
+   "size": 64188
+  },
+  {
+   "name": "reanim\\fireexplosion4.png",
+   "size": 69674
+  },
+  {
+   "name": "reanim\\fireexplosion5.png",
+   "size": 63717
+  },
+  {
+   "name": "reanim\\fireexplosion6.png",
+   "size": 55633
+  },
+  {
+   "name": "reanim\\fireexplosion7.png",
+   "size": 50856
+  },
+  {
+   "name": "reanim\\fireexplosion8.png",
+   "size": 56740
+  },
+  {
+   "name": "reanim\\fireexplosion9.png",
+   "size": 38546
+  },
+  {
+   "name": "reanim\\firepea_flame4.png",
+   "size": 2962
+  },
+  {
+   "name": "reanim\\firepea_flame5.png",
+   "size": 2850
+  },
+  {
+   "name": "reanim\\firepea_flame6.png",
+   "size": 2689
+  },
+  {
+   "name": "reanim\\gatlingpea_barrel2.png",
+   "size": 5164
+  },
+  {
+   "name": "reanim\\gatlingpea_helmet_1.png",
+   "size": 9176
+  },
+  {
+   "name": "reanim\\gatlingpea_helmet_2.png",
+   "size": 8514
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth1.png",
+   "size": 5109
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth_1.png",
+   "size": 4333
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth_1_2.png",
+   "size": 4536
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth_2.png",
+   "size": 4809
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth_overlay2.png",
+   "size": 3953
+  },
+  {
+   "name": "reanim\\gloomshroom_fire.png",
+   "size": 9607
+  },
+  {
+   "name": "reanim\\gloomshroom_fire_1_1.png",
+   "size": 9250
+  },
+  {
+   "name": "reanim\\gloomshroom_fire_1_2.png",
+   "size": 6661
+  },
+  {
+   "name": "reanim\\gloomshroom_fire_2.png",
+   "size": 9030
+  },
+  {
+   "name": "reanim\\gloomshroom_fire_2_1.png",
+   "size": 8432
+  },
+  {
+   "name": "reanim\\gloomshroom_fire_2_2.png",
+   "size": 6045
+  },
+  {
+   "name": "reanim\\hypnoshroom_head_changelogo.png",
+   "size": 11452
+  },
+  {
+   "name": "reanim\\imitaterclouds1.png",
+   "size": 18646
+  },
+  {
+   "name": "reanim\\imitaterclouds2.png",
+   "size": 18297
+  },
+  {
+   "name": "reanim\\mine.png",
+   "size": 14236
+  },
+  {
+   "name": "reanim\\mushroomgarden_tree.jpg",
+   "size": 5046
+  },
+  {
+   "name": "reanim\\nazi_dunpai.png",
+   "size": 10416
+  },
+  {
+   "name": "reanim\\nazi_knife.png",
+   "size": 4439
+  },
+  {
+   "name": "reanim\\peashooter_head2.png",
+   "size": 1880
+  },
+  {
+   "name": "reanim\\peashooter_head_fire.png",
+   "size": 7535
+  },
+  {
+   "name": "reanim\\peashooter_head_fire_eyes.png",
+   "size": 1999
+  },
+  {
+   "name": "reanim\\peashooter_mouth_2.png",
+   "size": 3570
+  },
+  {
+   "name": "reanim\\peashooter_mouth_3.png",
+   "size": 3432
+  },
+  {
+   "name": "reanim\\peashooter_mouth_fire.png",
+   "size": 3410
+  },
+  {
+   "name": "reanim\\plane.png",
+   "size": 9830
+  },
+  {
+   "name": "reanim\\plantshadow.png",
+   "size": 919
+  },
+  {
+   "name": "reanim\\present.png",
+   "size": 10411
+  },
+  {
+   "name": "reanim\\presentopen.png",
+   "size": 10551
+  },
+  {
+   "name": "reanim\\puffshroom_puff1.png",
+   "size": 1232
+  },
+  {
+   "name": "reanim\\puffshroom_puff1_2.png",
+   "size": 998
+  },
+  {
+   "name": "reanim\\rake.png",
+   "size": 2069
+  },
+  {
+   "name": "reanim\\scary_pot.png",
+   "size": 13853
+  },
+  {
+   "name": "reanim\\selectorscreen_adventure_button.png",
+   "size": 54626
+  },
+  {
+   "name": "reanim\\selectorscreen_adventure_highlight.png",
+   "size": 55209
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_left.png",
+   "size": 284818
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_right.png",
+   "size": 508362
+  },
+  {
+   "name": "reanim\\selectorscreen_challenges_button.png",
+   "size": 24785
+  },
+  {
+   "name": "reanim\\selectorscreen_challenges_highlight.png",
+   "size": 27295
+  },
+  {
+   "name": "reanim\\selectorscreen_startadventure_button1.png",
+   "size": 63046
+  },
+  {
+   "name": "reanim\\selectorscreen_startadventure_highlight.png",
+   "size": 63307
+  },
+  {
+   "name": "reanim\\selectorscreen_survival_button.png",
+   "size": 45125
+  },
+  {
+   "name": "reanim\\selectorscreen_survival_highlight.png",
+   "size": 45906
+  },
+  {
+   "name": "reanim\\selectorscreen_vasebreaker_button.png",
+   "size": 27734
+  },
+  {
+   "name": "reanim\\selectorscreen_vasebreaker_highlight.png",
+   "size": 30333
+  },
+  {
+   "name": "reanim\\selectorscreen_woodsign1.png",
+   "size": 43530
+  },
+  {
+   "name": "reanim\\selectorscreen_woodsign2.png",
+   "size": 24286
+  },
+  {
+   "name": "reanim\\selectorscreen_woodsign2_press.png",
+   "size": 25572
+  },
+  {
+   "name": "reanim\\slotmachine_ballswa.png",
+   "size": 3224
+  },
+  {
+   "name": "reanim\\snowpea_head_2.png",
+   "size": 1477
+  },
+  {
+   "name": "reanim\\snowpea_mouth_1.png",
+   "size": 2915
+  },
+  {
+   "name": "reanim\\snowpea_mouth_2.png",
+   "size": 2742
+  },
+  {
+   "name": "reanim\\startplant.png",
+   "size": 16069
+  },
+  {
+   "name": "reanim\\startready.png",
+   "size": 6592
+  },
+  {
+   "name": "reanim\\startset.png",
+   "size": 5604
+  },
+  {
+   "name": "reanim\\stoptime.png",
+   "size": 3812242
+  },
+  {
+   "name": "reanim\\stoptime_2.png",
+   "size": 4235
+  },
+  {
+   "name": "reanim\\stoptime_3.png",
+   "size": 479977
+  },
+  {
+   "name": "reanim\\stoptime_4.png",
+   "size": 14283
+  },
+  {
+   "name": "reanim\\stoptime_5.png",
+   "size": 1900
+  },
+  {
+   "name": "reanim\\tallnut1.png",
+   "size": 2323
+  },
+  {
+   "name": "reanim\\tankpea.png",
+   "size": 25241
+  },
+  {
+   "name": "reanim\\tankpea2.png",
+   "size": 2225
+  },
+  {
+   "name": "reanim\\tankpea3.png",
+   "size": 11346
+  },
+  {
+   "name": "reanim\\tankpea4.png",
+   "size": 11215
+  },
+  {
+   "name": "reanim\\tankpea_helmet.png",
+   "size": 10037
+  },
+  {
+   "name": "reanim\\tankpea_helmet2.png",
+   "size": 15481
+  },
+  {
+   "name": "reanim\\torchwood_body _2.png",
+   "size": 45630
+  },
+  {
+   "name": "reanim\\torchwood_fire1a_1.png",
+   "size": 15844
+  },
+  {
+   "name": "reanim\\torchwood_fire1a_1_2.png",
+   "size": 20910
+  },
+  {
+   "name": "reanim\\torchwood_fire1a_2.png",
+   "size": 20172
+  },
+  {
+   "name": "reanim\\torchwood_fire1b_1.png",
+   "size": 15373
+  },
+  {
+   "name": "reanim\\torchwood_fire1b_1_2.png",
+   "size": 20965
+  },
+  {
+   "name": "reanim\\torchwood_fire1b_2.png",
+   "size": 20137
+  },
+  {
+   "name": "reanim\\torchwood_fire1c_1.png",
+   "size": 15523
+  },
+  {
+   "name": "reanim\\torchwood_fire1c_1_2.png",
+   "size": 19398
+  },
+  {
+   "name": "reanim\\torchwood_fire1c_2.png",
+   "size": 21665
+  },
+  {
+   "name": "reanim\\tree_grass.png",
+   "size": 307531
+  },
+  {
+   "name": "reanim\\vase_chunks_1.png",
+   "size": 1583
+  },
+  {
+   "name": "reanim\\vase_chunks_2.png",
+   "size": 2247
+  },
+  {
+   "name": "reanim\\vase_chunks_3.png",
+   "size": 932
+  },
+  {
+   "name": "reanim\\vase_chunks_4.png",
+   "size": 1269
+  },
+  {
+   "name": "reanim\\vase_chunks_5.png",
+   "size": 1537
+  },
+  {
+   "name": "reanim\\vase_chunks_6.png",
+   "size": 1345
+  },
+  {
+   "name": "reanim\\vase_chunks_7.png",
+   "size": 1679
+  },
+  {
+   "name": "reanim\\vase_chunks_8.png",
+   "size": 682
+  },
+  {
+   "name": "reanim\\vase_chunks_9.png",
+   "size": 528
+  },
+  {
+   "name": "reanim\\zombie_boss.png",
+   "size": 4949
+  },
+  {
+   "name": "reanim\\zombie_boss_7.png",
+   "size": 36582
+  },
+  {
+   "name": "reanim\\zombie_boss_7_2.png",
+   "size": 5189
+  },
+  {
+   "name": "reanim\\zombie_boss_7_3.png",
+   "size": 78880
+  },
+  {
+   "name": "reanim\\zombie_boss_7_4.png",
+   "size": 2641
+  },
+  {
+   "name": "reanim\\zombie_boss_7_5.png",
+   "size": 5352
+  },
+  {
+   "name": "reanim\\zombie_boss_7_6.png",
+   "size": 21452
+  },
+  {
+   "name": "reanim\\zombie_boss_7_7.png",
+   "size": 11981
+  },
+  {
+   "name": "reanim\\zombie_boss_fireball_particles.png",
+   "size": 17159
+  },
+  {
+   "name": "reanim\\zombie_boss_fireball_particles2.png",
+   "size": 20363
+  },
+  {
+   "name": "reanim\\zombie_boss_fireball_particles3.png",
+   "size": 18792
+  },
+  {
+   "name": "reanim\\zombie_boss_head_damage2_2.png",
+   "size": 141807
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_1.png",
+   "size": 6575
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_2.png",
+   "size": 13455
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_2_1.png",
+   "size": 13098
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_3.png",
+   "size": 2881
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_4.png",
+   "size": 9957
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_5.png",
+   "size": 6328
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_6.png",
+   "size": 4394
+  },
+  {
+   "name": "reanim\\zombie_catapult_body_7.png",
+   "size": 2833
+  },
+  {
+   "name": "reanim\\zombie_catapult_siding - o,.png",
+   "size": 2742
+  },
+  {
+   "name": "reanim\\zombie_cone1_green.png",
+   "size": 4569
+  },
+  {
+   "name": "reanim\\zombie_cone1_green_chest.png",
+   "size": 5712
+  },
+  {
+   "name": "reanim\\zombie_cone1_green_chest2.png",
+   "size": 1780
+  },
+  {
+   "name": "reanim\\zombie_firegun.png",
+   "size": 3132
+  },
+  {
+   "name": "reanim\\zombie_firegun_3.png",
+   "size": 2616
+  },
+  {
+   "name": "reanim\\zombie_flag2.png",
+   "size": 85918
+  },
+  {
+   "name": "reanim\\zombie_flag4.png",
+   "size": 83777
+  },
+  {
+   "name": "reanim\\zombie_flag5.png",
+   "size": 85643
+  },
+  {
+   "name": "reanim\\zombie_football_helmet_1.png",
+   "size": 8214
+  },
+  {
+   "name": "reanim\\zombie_football_helmet_2.png",
+   "size": 8646
+  },
+  {
+   "name": "reanim\\zombie_football_helmet_3.png",
+   "size": 9087
+  },
+  {
+   "name": "reanim\\zombie_football_leftarm_eatinghand_1.png",
+   "size": 1989
+  },
+  {
+   "name": "reanim\\zombie_football_leftarm_hand_1.png",
+   "size": 2146
+  },
+  {
+   "name": "reanim\\zombie_football_outerarm_eatinghand_1.png",
+   "size": 1822
+  },
+  {
+   "name": "reanim\\zombie_football_rightarm_hand_1.png",
+   "size": 2063
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody2_1.png",
+   "size": 5643
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody3_1.png",
+   "size": 5416
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody_1.png",
+   "size": 6611
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody_2.png",
+   "size": 7282
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_duckxing_2.png",
+   "size": 4039
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_flash1.png",
+   "size": 7549
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_flash2.png",
+   "size": 9211
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_flash3.png",
+   "size": 6732
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_flash4.png",
+   "size": 6048
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_flash5.png",
+   "size": 4950
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_nazi_gun.png",
+   "size": 12421
+  },
+  {
+   "name": "reanim\\zombie_gun.png",
+   "size": 3006
+  },
+  {
+   "name": "reanim\\zombie_head_angry.png",
+   "size": 6966
+  },
+  {
+   "name": "reanim\\zombie_jackbox_box_box.png",
+   "size": 7809
+  },
+  {
+   "name": "reanim\\zombie_ma.png",
+   "size": 2673
+  },
+  {
+   "name": "reanim\\zombie_minecart.png",
+   "size": 39586
+  },
+  {
+   "name": "reanim\\zombie_minecart1.png",
+   "size": 5720
+  },
+  {
+   "name": "reanim\\zombie_minecart2.png",
+   "size": 5780
+  },
+  {
+   "name": "reanim\\zombie_minecart3.png",
+   "size": 5961
+  },
+  {
+   "name": "reanim\\zombie_plane.png",
+   "size": 17445
+  },
+  {
+   "name": "reanim\\zombie_plane4.png",
+   "size": 14008
+  },
+  {
+   "name": "reanim\\zombie_plane_1_1.png",
+   "size": 18955
+  },
+  {
+   "name": "reanim\\zombie_plane_1_2.png",
+   "size": 18824
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine.png",
+   "size": 35580
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine2.png",
+   "size": 13098
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine2_1.png",
+   "size": 2174
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine3.png",
+   "size": 2171
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine4.png",
+   "size": 2172
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine5.png",
+   "size": 4454
+  },
+  {
+   "name": "reanim\\zombie_snorkle_submarine6.png",
+   "size": 2098
+  },
+  {
+   "name": "reanim\\zombie_zamboni_fire.png",
+   "size": 3708
+  },
+  {
+   "name": "reanim\\zombie_zamboni_fire2.png",
+   "size": 2360
+  },
+  {
+   "name": "reanim\\zombie_zamboni_fire_3.png",
+   "size": 2487
+  },
+  {
+   "name": "reanim\\zombie_zombion.png",
+   "size": 3462
+  },
+  {
+   "name": "reanim\\zombiearm.png",
+   "size": 2870
+  },
+  {
+   "name": "reanim\\zombieswon.jpg",
+   "size": 70743
+  },
+  {
+   "name": "reanim\\zombieswon_.png",
+   "size": 118216
+  },
+  {
+   "name": "sounds\\achievement.ogg",
+   "size": 15381
+  },
+  {
+   "name": "sounds\\fume_.ogg",
+   "size": 28899
+  },
+  {
+   "name": "sounds\\zombiesonyourlawn.mp3",
+   "size": 2395324
+  }
+ ],
+ "changed": [
+  {
+   "name": "compiled\\particles\\award.xml.compiled",
+   "old": 1029,
+   "new": 1073
+  },
+  {
+   "name": "compiled\\particles\\awardpickuparrow.xml.compiled",
+   "old": 283,
+   "new": 290
+  },
+  {
+   "name": "compiled\\particles\\blastmark.xml.compiled",
+   "old": 127,
+   "new": 129
+  },
+  {
+   "name": "compiled\\particles\\bossexplosion.xml.compiled",
+   "old": 650,
+   "new": 658
+  },
+  {
+   "name": "compiled\\particles\\bossiceballtrail.xml.compiled",
+   "old": 317,
+   "new": 321
+  },
+  {
+   "name": "compiled\\particles\\buttersplat.xml.compiled",
+   "old": 252,
+   "new": 256
+  },
+  {
+   "name": "compiled\\particles\\cabbagesplat.xml.compiled",
+   "old": 361,
+   "new": 185
+  },
+  {
+   "name": "compiled\\particles\\catapultexplosion.xml.compiled",
+   "old": 956,
+   "new": 971
+  },
+  {
+   "name": "compiled\\particles\\coinpickuparrow.xml.compiled",
+   "old": 194,
+   "new": 196
+  },
+  {
+   "name": "compiled\\particles\\credits_fog.xml.compiled",
+   "old": 263,
+   "new": 268
+  },
+  {
+   "name": "compiled\\particles\\credits_rayswipe.xml.compiled",
+   "old": 912,
+   "new": 932
+  },
+  {
+   "name": "compiled\\particles\\credits_strobe.xml.compiled",
+   "old": 166,
+   "new": 168
+  },
+  {
+   "name": "compiled\\particles\\credits_zombieheadwipe.xml.compiled",
+   "old": 385,
+   "new": 385
+  },
+  {
+   "name": "compiled\\particles\\daisy.xml.compiled",
+   "old": 233,
+   "new": 237
+  },
+  {
+   "name": "compiled\\particles\\dancerrise.xml.compiled",
+   "old": 517,
+   "new": 518
+  },
+  {
+   "name": "compiled\\particles\\diggerrise.xml.compiled",
+   "old": 281,
+   "new": 281
+  },
+  {
+   "name": "compiled\\particles\\diggertunnel.xml.compiled",
+   "old": 496,
+   "new": 506
+  },
+  {
+   "name": "compiled\\particles\\doom.xml.compiled",
+   "old": 1406,
+   "new": 1467
+  },
+  {
+   "name": "compiled\\particles\\dust_foot.xml.compiled",
+   "old": 265,
+   "new": 268
+  },
+  {
+   "name": "compiled\\particles\\dust_squash.xml.compiled",
+   "old": 339,
+   "new": 339
+  },
+  {
+   "name": "compiled\\particles\\fireball_trail.xml.compiled",
+   "old": 404,
+   "new": 411
+  },
+  {
+   "name": "compiled\\particles\\fumecloud.xml.compiled",
+   "old": 285,
+   "new": 292
+  },
+  {
+   "name": "compiled\\particles\\gloomcloud.xml.compiled",
+   "old": 831,
+   "new": 296
+  },
+  {
+   "name": "compiled\\particles\\gravebuster.xml.compiled",
+   "old": 282,
+   "new": 287
+  },
+  {
+   "name": "compiled\\particles\\gravebusterdie.xml.compiled",
+   "old": 273,
+   "new": 278
+  },
+  {
+   "name": "compiled\\particles\\gravestonerise.xml.compiled",
+   "old": 320,
+   "new": 323
+  },
+  {
+   "name": "compiled\\particles\\iceball_trail.xml.compiled",
+   "old": 198,
+   "new": 198
+  },
+  {
+   "name": "compiled\\particles\\iceballdeath.xml.compiled",
+   "old": 252,
+   "new": 254
+  },
+  {
+   "name": "compiled\\particles\\icesparkle.xml.compiled",
+   "old": 177,
+   "new": 180
+  },
+  {
+   "name": "compiled\\particles\\icetrail.trail.compiled",
+   "old": 101,
+   "new": 104
+  },
+  {
+   "name": "compiled\\particles\\icetrap.xml.compiled",
+   "old": 380,
+   "new": 382
+  },
+  {
+   "name": "compiled\\particles\\icetraprelease.xml.compiled",
+   "old": 255,
+   "new": 259
+  },
+  {
+   "name": "compiled\\particles\\icetrapzombie.xml.compiled",
+   "old": 243,
+   "new": 245
+  },
+  {
+   "name": "compiled\\particles\\imitatermorph.xml.compiled",
+   "old": 386,
+   "new": 390
+  },
+  {
+   "name": "compiled\\particles\\jackexplode.xml.compiled",
+   "old": 694,
+   "new": 697
+  },
+  {
+   "name": "compiled\\particles\\lanternshine.xml.compiled",
+   "old": 210,
+   "new": 290
+  },
+  {
+   "name": "compiled\\particles\\melonimpact.xml.compiled",
+   "old": 273,
+   "new": 278
+  },
+  {
+   "name": "compiled\\particles\\mindcontrol.xml.compiled",
+   "old": 244,
+   "new": 246
+  },
+  {
+   "name": "compiled\\particles\\mowercloud.xml.compiled",
+   "old": 440,
+   "new": 438
+  },
+  {
+   "name": "compiled\\particles\\moweredzombiearm.xml.compiled",
+   "old": 264,
+   "new": 272
+  },
+  {
+   "name": "compiled\\particles\\moweredzombiehead.xml.compiled",
+   "old": 245,
+   "new": 252
+  },
+  {
+   "name": "compiled\\particles\\pinata.xml.compiled",
+   "old": 274,
+   "new": 281
+  },
+  {
+   "name": "compiled\\particles\\planting.xml.compiled",
+   "old": 248,
+   "new": 246
+  },
+  {
+   "name": "compiled\\particles\\plantingpool.xml.compiled",
+   "old": 256,
+   "new": 255
+  },
+  {
+   "name": "compiled\\particles\\poolsparkly.xml.compiled",
+   "old": 318,
+   "new": 324
+  },
+  {
+   "name": "compiled\\particles\\poolsplash.xml.compiled",
+   "old": 249,
+   "new": 255
+  },
+  {
+   "name": "compiled\\particles\\popcornsplash.xml.compiled",
+   "old": 231,
+   "new": 232
+  },
+  {
+   "name": "compiled\\particles\\portalcircle.xml.compiled",
+   "old": 255,
+   "new": 256
+  },
+  {
+   "name": "compiled\\particles\\portalsquare.xml.compiled",
+   "old": 246,
+   "new": 246
+  },
+  {
+   "name": "compiled\\particles\\potatomine.xml.compiled",
+   "old": 745,
+   "new": 767
+  },
+  {
+   "name": "compiled\\particles\\potatominerise.xml.compiled",
+   "old": 320,
+   "new": 328
+  },
+  {
+   "name": "compiled\\particles\\pottedplantglow.xml.compiled",
+   "old": 378,
+   "new": 382
+  },
+  {
+   "name": "compiled\\particles\\pottedwaterplantglow.xml.compiled",
+   "old": 389,
+   "new": 385
+  },
+  {
+   "name": "compiled\\particles\\pottedzenglow.xml.compiled",
+   "old": 255,
+   "new": 256
+  },
+  {
+   "name": "compiled\\particles\\pow.xml.compiled",
+   "old": 183,
+   "new": 187
+  },
+  {
+   "name": "compiled\\particles\\powie.xml.compiled",
+   "old": 487,
+   "new": 492
+  },
+  {
+   "name": "compiled\\particles\\presentpickup.xml.compiled",
+   "old": 480,
+   "new": 499
+  },
+  {
+   "name": "compiled\\particles\\puffshroommuzzle.xml.compiled",
+   "old": 263,
+   "new": 273
+  },
+  {
+   "name": "compiled\\particles\\puffshroomtrail.xml.compiled",
+   "old": 310,
+   "new": 313
+  },
+  {
+   "name": "compiled\\particles\\puffsplat.xml.compiled",
+   "old": 252,
+   "new": 255
+  },
+  {
+   "name": "compiled\\particles\\screenflash.xml.compiled",
+   "old": 184,
+   "new": 187
+  },
+  {
+   "name": "compiled\\particles\\seedpacket.xml.compiled",
+   "old": 278,
+   "new": 286
+  },
+  {
+   "name": "compiled\\particles\\seedpacketflash.xml.compiled",
+   "old": 156,
+   "new": 157
+  },
+  {
+   "name": "compiled\\particles\\seedpacketpick.xml.compiled",
+   "old": 224,
+   "new": 227
+  },
+  {
+   "name": "compiled\\particles\\snowpeapuff.xml.compiled",
+   "old": 419,
+   "new": 428
+  },
+  {
+   "name": "compiled\\particles\\snowpeasplat.xml.compiled",
+   "old": 369,
+   "new": 390
+  },
+  {
+   "name": "compiled\\particles\\snowpeatrail.xml.compiled",
+   "old": 306,
+   "new": 309
+  },
+  {
+   "name": "compiled\\particles\\sodroll.xml.compiled",
+   "old": 298,
+   "new": 306
+  },
+  {
+   "name": "compiled\\particles\\starburst.xml.compiled",
+   "old": 472,
+   "new": 495
+  },
+  {
+   "name": "compiled\\particles\\starsplat.xml.compiled",
+   "old": 360,
+   "new": 367
+  },
+  {
+   "name": "compiled\\particles\\tallnutblock.xml.compiled",
+   "old": 265,
+   "new": 267
+  },
+  {
+   "name": "compiled\\particles\\trophysparkle.xml.compiled",
+   "old": 284,
+   "new": 291
+  },
+  {
+   "name": "compiled\\particles\\umbrellareflect.xml.compiled",
+   "old": 216,
+   "new": 220
+  },
+  {
+   "name": "compiled\\particles\\upsellarrow.xml.compiled",
+   "old": 230,
+   "new": 236
+  },
+  {
+   "name": "compiled\\particles\\vaseshatter.xml.compiled",
+   "old": 267,
+   "new": 269
+  },
+  {
+   "name": "compiled\\particles\\vaseshatterleaf.xml.compiled",
+   "old": 266,
+   "new": 269
+  },
+  {
+   "name": "compiled\\particles\\vaseshatterzombie.xml.compiled",
+   "old": 269,
+   "new": 268
+  },
+  {
+   "name": "compiled\\particles\\wallnuteatlarge.xml.compiled",
+   "old": 289,
+   "new": 302
+  },
+  {
+   "name": "compiled\\particles\\wallnuteatsmall.xml.compiled",
+   "old": 270,
+   "new": 280
+  },
+  {
+   "name": "compiled\\particles\\whackazombierise.xml.compiled",
+   "old": 505,
+   "new": 512
+  },
+  {
+   "name": "compiled\\particles\\wintermelonimpact.xml.compiled",
+   "old": 272,
+   "new": 276
+  },
+  {
+   "name": "compiled\\particles\\zamboniexplosion.xml.compiled",
+   "old": 935,
+   "new": 958
+  },
+  {
+   "name": "compiled\\particles\\zamboniexplosion2.xml.compiled",
+   "old": 1001,
+   "new": 1027
+  },
+  {
+   "name": "compiled\\particles\\zambonismoke.xml.compiled",
+   "old": 332,
+   "new": 341
+  },
+  {
+   "name": "compiled\\particles\\zambonitire.xml.compiled",
+   "old": 402,
+   "new": 402
+  },
+  {
+   "name": "compiled\\particles\\zombie_boss_fireball.xml.compiled",
+   "old": 379,
+   "new": 383
+  },
+  {
+   "name": "compiled\\particles\\zombie_seaweed.xml.compiled",
+   "old": 162,
+   "new": 162
+  },
+  {
+   "name": "compiled\\particles\\zombiearm.xml.compiled",
+   "old": 235,
+   "new": 239
+  },
+  {
+   "name": "compiled\\particles\\zombieballoonhead.xml.compiled",
+   "old": 514,
+   "new": 522
+  },
+  {
+   "name": "compiled\\particles\\zombiedoor.xml.compiled",
+   "old": 255,
+   "new": 258
+  },
+  {
+   "name": "compiled\\particles\\zombieflag.xml.compiled",
+   "old": 279,
+   "new": 280
+  },
+  {
+   "name": "compiled\\particles\\zombiefutureglasses.xml.compiled",
+   "old": 284,
+   "new": 284
+  },
+  {
+   "name": "compiled\\particles\\zombiehead.xml.compiled",
+   "old": 265,
+   "new": 268
+  },
+  {
+   "name": "compiled\\particles\\zombieheadlight.xml.compiled",
+   "old": 263,
+   "new": 263
+  },
+  {
+   "name": "compiled\\particles\\zombieheadpool.xml.compiled",
+   "old": 220,
+   "new": 225
+  },
+  {
+   "name": "compiled\\particles\\zombiehelmet.xml.compiled",
+   "old": 261,
+   "new": 269
+  },
+  {
+   "name": "compiled\\particles\\zombieladder.xml.compiled",
+   "old": 260,
+   "new": 262
+  },
+  {
+   "name": "compiled\\particles\\zombiemustache.xml.compiled",
+   "old": 282,
+   "new": 285
+  },
+  {
+   "name": "compiled\\particles\\zombienewspaper.xml.compiled",
+   "old": 254,
+   "new": 256
+  },
+  {
+   "name": "compiled\\particles\\zombienewspaperhead.xml.compiled",
+   "old": 402,
+   "new": 406
+  },
+  {
+   "name": "compiled\\particles\\zombiepail.xml.compiled",
+   "old": 251,
+   "new": 253
+  },
+  {
+   "name": "compiled\\particles\\zombiepogo.xml.compiled",
+   "old": 246,
+   "new": 253
+  },
+  {
+   "name": "compiled\\particles\\zombiepogohead.xml.compiled",
+   "old": 410,
+   "new": 414
+  },
+  {
+   "name": "compiled\\particles\\zombierise.xml.compiled",
+   "old": 717,
+   "new": 728
+  },
+  {
+   "name": "compiled\\particles\\zombietrafficcone.xml.compiled",
+   "old": 255,
+   "new": 252
+  },
+  {
+   "name": "compiled\\reanim\\blover.reanim.compiled",
+   "old": 4332,
+   "new": 4340
+  },
+  {
+   "name": "compiled\\reanim\\cabbagepult.reanim.compiled",
+   "old": 11257,
+   "new": 10004
+  },
+  {
+   "name": "compiled\\reanim\\cactus.reanim.compiled",
+   "old": 10973,
+   "new": 12907
+  },
+  {
+   "name": "compiled\\reanim\\caltrop.reanim.compiled",
+   "old": 2058,
+   "new": 2836
+  },
+  {
+   "name": "compiled\\reanim\\cattail.reanim.compiled",
+   "old": 4093,
+   "new": 5382
+  },
+  {
+   "name": "compiled\\reanim\\cherrybomb.reanim.compiled",
+   "old": 5280,
+   "new": 5270
+  },
+  {
+   "name": "compiled\\reanim\\chomper.reanim.compiled",
+   "old": 22504,
+   "new": 19461
+  },
+  {
+   "name": "compiled\\reanim\\cobcannon.reanim.compiled",
+   "old": 7346,
+   "new": 7348
+  },
+  {
+   "name": "compiled\\reanim\\coffeebean.reanim.compiled",
+   "old": 746,
+   "new": 750
+  },
+  {
+   "name": "compiled\\reanim\\coin_gold.reanim.compiled",
+   "old": 1075,
+   "new": 1083
+  },
+  {
+   "name": "compiled\\reanim\\coin_silver.reanim.compiled",
+   "old": 946,
+   "new": 946
+  },
+  {
+   "name": "compiled\\reanim\\cornpult.reanim.compiled",
+   "old": 11064,
+   "new": 10301
+  },
+  {
+   "name": "compiled\\reanim\\crazydave.reanim.compiled",
+   "old": 40011,
+   "new": 40022
+  },
+  {
+   "name": "compiled\\reanim\\credits_anyhour.reanim.compiled",
+   "old": 3308,
+   "new": 3305
+  },
+  {
+   "name": "compiled\\reanim\\credits_bigbrain.reanim.compiled",
+   "old": 308,
+   "new": 308
+  },
+  {
+   "name": "compiled\\reanim\\credits_bossdance.reanim.compiled",
+   "old": 2562,
+   "new": 2566
+  },
+  {
+   "name": "compiled\\reanim\\credits_crazydave.reanim.compiled",
+   "old": 6070,
+   "new": 6085
+  },
+  {
+   "name": "compiled\\reanim\\credits_discolights.reanim.compiled",
+   "old": 462,
+   "new": 463
+  },
+  {
+   "name": "compiled\\reanim\\credits_flower_petals.reanim.compiled",
+   "old": 468,
+   "new": 473
+  },
+  {
+   "name": "compiled\\reanim\\credits_football.reanim.compiled",
+   "old": 837,
+   "new": 839
+  },
+  {
+   "name": "compiled\\reanim\\credits_infantry.reanim.compiled",
+   "old": 635,
+   "new": 636
+  },
+  {
+   "name": "compiled\\reanim\\credits_jackbox.reanim.compiled",
+   "old": 467,
+   "new": 468
+  },
+  {
+   "name": "compiled\\reanim\\credits_main.reanim.compiled",
+   "old": 5905,
+   "new": 5864
+  },
+  {
+   "name": "compiled\\reanim\\credits_main2.reanim.compiled",
+   "old": 6424,
+   "new": 6430
+  },
+  {
+   "name": "compiled\\reanim\\credits_main3.reanim.compiled",
+   "old": 23894,
+   "new": 23893
+  },
+  {
+   "name": "compiled\\reanim\\credits_solarpower.reanim.compiled",
+   "old": 2746,
+   "new": 2719
+  },
+  {
+   "name": "compiled\\reanim\\credits_stage.reanim.compiled",
+   "old": 820,
+   "new": 822
+  },
+  {
+   "name": "compiled\\reanim\\credits_throat.reanim.compiled",
+   "old": 1930,
+   "new": 1927
+  },
+  {
+   "name": "compiled\\reanim\\credits_tombstones.reanim.compiled",
+   "old": 366,
+   "new": 368
+  },
+  {
+   "name": "compiled\\reanim\\credits_wearetheundead.reanim.compiled",
+   "old": 1670,
+   "new": 1664
+  },
+  {
+   "name": "compiled\\reanim\\credits_zombiearmy1.reanim.compiled",
+   "old": 1216,
+   "new": 1217
+  },
+  {
+   "name": "compiled\\reanim\\credits_zombiearmy2.reanim.compiled",
+   "old": 931,
+   "new": 930
+  },
+  {
+   "name": "compiled\\reanim\\diamond.reanim.compiled",
+   "old": 440,
+   "new": 438
+  },
+  {
+   "name": "compiled\\reanim\\digger_rising_dirt.reanim.compiled",
+   "old": 209,
+   "new": 210
+  },
+  {
+   "name": "compiled\\reanim\\doomshroom.reanim.compiled",
+   "old": 2246,
+   "new": 2241
+  },
+  {
+   "name": "compiled\\reanim\\finalwave.reanim.compiled",
+   "old": 291,
+   "new": 291
+  },
+  {
+   "name": "compiled\\reanim\\firepea.reanim.compiled",
+   "old": 1248,
+   "new": 1537
+  },
+  {
+   "name": "compiled\\reanim\\fumeshroom.reanim.compiled",
+   "old": 2666,
+   "new": 2621
+  },
+  {
+   "name": "compiled\\reanim\\garlic.reanim.compiled",
+   "old": 1335,
+   "new": 1339
+  },
+  {
+   "name": "compiled\\reanim\\gatlingpea.reanim.compiled",
+   "old": 7967,
+   "new": 12251
+  },
+  {
+   "name": "compiled\\reanim\\goldmagnet.reanim.compiled",
+   "old": 8297,
+   "new": 934
+  },
+  {
+   "name": "compiled\\reanim\\gravebuster.reanim.compiled",
+   "old": 4554,
+   "new": 2715
+  },
+  {
+   "name": "compiled\\reanim\\hammer.reanim.compiled",
+   "old": 796,
+   "new": 7843
+  },
+  {
+   "name": "compiled\\reanim\\hypnoshroom.reanim.compiled",
+   "old": 2433,
+   "new": 2429
+  },
+  {
+   "name": "compiled\\reanim\\iceshroom.reanim.compiled",
+   "old": 863,
+   "new": 862
+  },
+  {
+   "name": "compiled\\reanim\\imitater.reanim.compiled",
+   "old": 4696,
+   "new": 4701
+  },
+  {
+   "name": "compiled\\reanim\\jalapeno.reanim.compiled",
+   "old": 2682,
+   "new": 2676
+  },
+  {
+   "name": "compiled\\reanim\\lawnmower.reanim.compiled",
+   "old": 3257,
+   "new": 3262
+  },
+  {
+   "name": "compiled\\reanim\\lawnmoweredzombie.reanim.compiled",
+   "old": 205,
+   "new": 206
+  },
+  {
+   "name": "compiled\\reanim\\lilypad.reanim.compiled",
+   "old": 205,
+   "new": 203
+  },
+  {
+   "name": "compiled\\reanim\\loadbar_sprout.reanim.compiled",
+   "old": 1221,
+   "new": 1219
+  },
+  {
+   "name": "compiled\\reanim\\loadbar_zombiehead.reanim.compiled",
+   "old": 2175,
+   "new": 2173
+  },
+  {
+   "name": "compiled\\reanim\\magnetshroom.reanim.compiled",
+   "old": 8502,
+   "new": 8509
+  },
+  {
+   "name": "compiled\\reanim\\marigold.reanim.compiled",
+   "old": 4074,
+   "new": 4064
+  },
+  {
+   "name": "compiled\\reanim\\melonpult.reanim.compiled",
+   "old": 7677,
+   "new": 7686
+  },
+  {
+   "name": "compiled\\reanim\\peashooter.reanim.compiled",
+   "old": 9595,
+   "new": 9657
+  },
+  {
+   "name": "compiled\\reanim\\peashootersingle.reanim.compiled",
+   "old": 6229,
+   "new": 6264
+  },
+  {
+   "name": "compiled\\reanim\\plantern.reanim.compiled",
+   "old": 3519,
+   "new": 71345
+  },
+  {
+   "name": "compiled\\reanim\\portal_circle.reanim.compiled",
+   "old": 1160,
+   "new": 1155
+  },
+  {
+   "name": "compiled\\reanim\\portal_square.reanim.compiled",
+   "old": 1337,
+   "new": 1337
+  },
+  {
+   "name": "compiled\\reanim\\pot.reanim.compiled",
+   "old": 1418,
+   "new": 1422
+  },
+  {
+   "name": "compiled\\reanim\\potatomine.reanim.compiled",
+   "old": 3152,
+   "new": 3151
+  },
+  {
+   "name": "compiled\\reanim\\puff.reanim.compiled",
+   "old": 296,
+   "new": 296
+  },
+  {
+   "name": "compiled\\reanim\\puffshroom.reanim.compiled",
+   "old": 1937,
+   "new": 1934
+  },
+  {
+   "name": "compiled\\reanim\\pumpkin.reanim.compiled",
+   "old": 494,
+   "new": 496
+  },
+  {
+   "name": "compiled\\reanim\\rain_circle.reanim.compiled",
+   "old": 640,
+   "new": 639
+  },
+  {
+   "name": "compiled\\reanim\\rain_splash.reanim.compiled",
+   "old": 235,
+   "new": 234
+  },
+  {
+   "name": "compiled\\reanim\\rake.reanim.compiled",
+   "old": 362,
+   "new": 363
+  },
+  {
+   "name": "compiled\\reanim\\roofcleaner.reanim.compiled",
+   "old": 890,
+   "new": 888
+  },
+  {
+   "name": "compiled\\reanim\\scaredyshroom.reanim.compiled",
+   "old": 7114,
+   "new": 14682
+  },
+  {
+   "name": "compiled\\reanim\\seashroom.reanim.compiled",
+   "old": 3925,
+   "new": 3926
+  },
+  {
+   "name": "compiled\\reanim\\selectorscreen.reanim.compiled",
+   "old": 21915,
+   "new": 21911
+  },
+  {
+   "name": "compiled\\reanim\\slotmachine.reanim.compiled",
+   "old": 472,
+   "new": 470
+  },
+  {
+   "name": "compiled\\reanim\\snowpea.reanim.compiled",
+   "old": 7563,
+   "new": 8313
+  },
+  {
+   "name": "compiled\\reanim\\sodroll.reanim.compiled",
+   "old": 1506,
+   "new": 1509
+  },
+  {
+   "name": "compiled\\reanim\\spikerock.reanim.compiled",
+   "old": 4420,
+   "new": 5546
+  },
+  {
+   "name": "compiled\\reanim\\splash.reanim.compiled",
+   "old": 1632,
+   "new": 1630
+  },
+  {
+   "name": "compiled\\reanim\\splitpea.reanim.compiled",
+   "old": 6587,
+   "new": 8983
+  },
+  {
+   "name": "compiled\\reanim\\squash.reanim.compiled",
+   "old": 2920,
+   "new": 2919
+  },
+  {
+   "name": "compiled\\reanim\\starfruit.reanim.compiled",
+   "old": 2488,
+   "new": 2486
+  },
+  {
+   "name": "compiled\\reanim\\startreadysetplant.reanim.compiled",
+   "old": 369,
+   "new": 366
+  },
+  {
+   "name": "compiled\\reanim\\stinky.reanim.compiled",
+   "old": 3320,
+   "new": 3318
+  },
+  {
+   "name": "compiled\\reanim\\sun.reanim.compiled",
+   "old": 643,
+   "new": 643
+  },
+  {
+   "name": "compiled\\reanim\\sunflower.reanim.compiled",
+   "old": 8612,
+   "new": 8614
+  },
+  {
+   "name": "compiled\\reanim\\sunshroom.reanim.compiled",
+   "old": 1834,
+   "new": 488
+  },
+  {
+   "name": "compiled\\reanim\\tallnut.reanim.compiled",
+   "old": 504,
+   "new": 501
+  },
+  {
+   "name": "compiled\\reanim\\tanglekelp.reanim.compiled",
+   "old": 3772,
+   "new": 3872
+  },
+  {
+   "name": "compiled\\reanim\\textfadeon.reanim.compiled",
+   "old": 455,
+   "new": 1211
+  },
+  {
+   "name": "compiled\\reanim\\threepeater.reanim.compiled",
+   "old": 11111,
+   "new": 11100
+  },
+  {
+   "name": "compiled\\reanim\\torchwood.reanim.compiled",
+   "old": 1540,
+   "new": 1403
+  },
+  {
+   "name": "compiled\\reanim\\treefood.reanim.compiled",
+   "old": 535,
+   "new": 535
+  },
+  {
+   "name": "compiled\\reanim\\treeofwisdom.reanim.compiled",
+   "old": 19536,
+   "new": 19424
+  },
+  {
+   "name": "compiled\\reanim\\treeofwisdomclouds.reanim.compiled",
+   "old": 8577,
+   "new": 8574
+  },
+  {
+   "name": "compiled\\reanim\\twinsunflower.reanim.compiled",
+   "old": 5282,
+   "new": 5280
+  },
+  {
+   "name": "compiled\\reanim\\umbrellaleaf.reanim.compiled",
+   "old": 3130,
+   "new": 3133
+  },
+  {
+   "name": "compiled\\reanim\\wallnut.reanim.compiled",
+   "old": 933,
+   "new": 33276
+  },
+  {
+   "name": "compiled\\reanim\\wintermelon.reanim.compiled",
+   "old": 8087,
+   "new": 8089
+  },
+  {
+   "name": "compiled\\reanim\\z.reanim.compiled",
+   "old": 422,
+   "new": 423
+  },
+  {
+   "name": "compiled\\reanim\\zengarden_bugspray.reanim.compiled",
+   "old": 661,
+   "new": 664
+  },
+  {
+   "name": "compiled\\reanim\\zengarden_fertilizer.reanim.compiled",
+   "old": 504,
+   "new": 504
+  },
+  {
+   "name": "compiled\\reanim\\zengarden_phonograph.reanim.compiled",
+   "old": 981,
+   "new": 983
+  },
+  {
+   "name": "compiled\\reanim\\zengarden_sprout.reanim.compiled",
+   "old": 3315,
+   "new": 1116
+  },
+  {
+   "name": "compiled\\reanim\\zengarden_wateringcan.reanim.compiled",
+   "old": 939,
+   "new": 942
+  },
+  {
+   "name": "compiled\\reanim\\zombie.reanim.compiled",
+   "old": 92602,
+   "new": 92879
+  },
+  {
+   "name": "compiled\\reanim\\zombie_balloon.reanim.compiled",
+   "old": 27844,
+   "new": 24930
+  },
+  {
+   "name": "compiled\\reanim\\zombie_bobsled.reanim.compiled",
+   "old": 29720,
+   "new": 31941
+  },
+  {
+   "name": "compiled\\reanim\\zombie_boss.reanim.compiled",
+   "old": 118565,
+   "new": 167644
+  },
+  {
+   "name": "compiled\\reanim\\zombie_boss_driver.reanim.compiled",
+   "old": 17545,
+   "new": 17541
+  },
+  {
+   "name": "compiled\\reanim\\zombie_boss_fireball.reanim.compiled",
+   "old": 3059,
+   "new": 2987
+  },
+  {
+   "name": "compiled\\reanim\\zombie_boss_iceball.reanim.compiled",
+   "old": 5826,
+   "new": 5765
+  },
+  {
+   "name": "compiled\\reanim\\zombie_bungi.reanim.compiled",
+   "old": 9848,
+   "new": 1165
+  },
+  {
+   "name": "compiled\\reanim\\zombie_catapult.reanim.compiled",
+   "old": 16490,
+   "new": 2851
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred.reanim.compiled",
+   "old": 1791,
+   "new": 1790
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred_catapult.reanim.compiled",
+   "old": 1565,
+   "new": 1569
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred_digger.reanim.compiled",
+   "old": 1797,
+   "new": 1794
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred_gargantuar.reanim.compiled",
+   "old": 1524,
+   "new": 1524
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred_imp.reanim.compiled",
+   "old": 1256,
+   "new": 1250
+  },
+  {
+   "name": "compiled\\reanim\\zombie_charred_zamboni.reanim.compiled",
+   "old": 1729,
+   "new": 1732
+  },
+  {
+   "name": "compiled\\reanim\\zombie_credits_conehead.reanim.compiled",
+   "old": 5222,
+   "new": 5206
+  },
+  {
+   "name": "compiled\\reanim\\zombie_credits_dance.reanim.compiled",
+   "old": 86406,
+   "new": 86385
+  },
+  {
+   "name": "compiled\\reanim\\zombie_credits_screendoor.reanim.compiled",
+   "old": 4827,
+   "new": 19884
+  },
+  {
+   "name": "compiled\\reanim\\zombie_dancer.reanim.compiled",
+   "old": 18559,
+   "new": 38316
+  },
+  {
+   "name": "compiled\\reanim\\zombie_digger.reanim.compiled",
+   "old": 30327,
+   "new": 29304
+  },
+  {
+   "name": "compiled\\reanim\\zombie_dolphinrider.reanim.compiled",
+   "old": 43160,
+   "new": 62289
+  },
+  {
+   "name": "compiled\\reanim\\zombie_flagpole.reanim.compiled",
+   "old": 414,
+   "new": 578
+  },
+  {
+   "name": "compiled\\reanim\\zombie_football.reanim.compiled",
+   "old": 17407,
+   "new": 14037
+  },
+  {
+   "name": "compiled\\reanim\\zombie_gargantuar.reanim.compiled",
+   "old": 56385,
+   "new": 54511
+  },
+  {
+   "name": "compiled\\reanim\\zombie_hand.reanim.compiled",
+   "old": 5872,
+   "new": 5871
+  },
+  {
+   "name": "compiled\\reanim\\zombie_imp.reanim.compiled",
+   "old": 16682,
+   "new": 95083
+  },
+  {
+   "name": "compiled\\reanim\\zombie_jackbox.reanim.compiled",
+   "old": 14938,
+   "new": 85343
+  },
+  {
+   "name": "compiled\\reanim\\zombie_jackson.reanim.compiled",
+   "old": 25251,
+   "new": 16295
+  },
+  {
+   "name": "compiled\\reanim\\zombie_ladder.reanim.compiled",
+   "old": 33264,
+   "new": 44809
+  },
+  {
+   "name": "compiled\\reanim\\zombie_paper.reanim.compiled",
+   "old": 29398,
+   "new": 30179
+  },
+  {
+   "name": "compiled\\reanim\\zombie_pogo.reanim.compiled",
+   "old": 28389,
+   "new": 28829
+  },
+  {
+   "name": "compiled\\reanim\\zombie_polevaulter.reanim.compiled",
+   "old": 38462,
+   "new": 45248
+  },
+  {
+   "name": "compiled\\reanim\\zombie_snorkle.reanim.compiled",
+   "old": 34080,
+   "new": 36108
+  },
+  {
+   "name": "compiled\\reanim\\zombie_surprise.reanim.compiled",
+   "old": 250,
+   "new": 249
+  },
+  {
+   "name": "compiled\\reanim\\zombie_yeti.reanim.compiled",
+   "old": 15195,
+   "new": 15199
+  },
+  {
+   "name": "compiled\\reanim\\zombie_zamboni.reanim.compiled",
+   "old": 11445,
+   "new": 19091
+  },
+  {
+   "name": "images\\almanac_groundroof.jpg",
+   "old": 7124,
+   "new": 16489
+  },
+  {
+   "name": "images\\almanac_indexback.jpg",
+   "old": 45871,
+   "new": 87689
+  },
+  {
+   "name": "images\\almanac_plantback.jpg",
+   "old": 71700,
+   "new": 92293
+  },
+  {
+   "name": "images\\almanac_plantcard.png",
+   "old": 29887,
+   "new": 41552
+  },
+  {
+   "name": "images\\almanac_zombieback.jpg",
+   "old": 40490,
+   "new": 87395
+  },
+  {
+   "name": "images\\background1.jpg",
+   "old": 171907,
+   "new": 332375
+  },
+  {
+   "name": "images\\background1_gameover_mask.png",
+   "old": 22809,
+   "new": 18401
+  },
+  {
+   "name": "images\\background1unsodded.jpg",
+   "old": 114292,
+   "new": 284595
+  },
+  {
+   "name": "images\\background2_gameover_mask.png",
+   "old": 19791,
+   "new": 14493
+  },
+  {
+   "name": "images\\background_mushroomgarden.jpg",
+   "old": 122229,
+   "new": 192818
+  },
+  {
+   "name": "images\\blank_.gif",
+   "old": 97,
+   "new": 1099
+  },
+  {
+   "name": "images\\bug_spray.png",
+   "old": 4904,
+   "new": 4953
+  },
+  {
+   "name": "images\\bungeecord.png",
+   "old": 1181,
+   "new": 132
+  },
+  {
+   "name": "images\\bungeetarget.png",
+   "old": 8909,
+   "new": 8239
+  },
+  {
+   "name": "images\\button_down_left.png",
+   "old": 1866,
+   "new": 1522
+  },
+  {
+   "name": "images\\button_down_middle.png",
+   "old": 1327,
+   "new": 851
+  },
+  {
+   "name": "images\\button_down_right.png",
+   "old": 1718,
+   "new": 1902
+  },
+  {
+   "name": "images\\button_left.png",
+   "old": 1896,
+   "new": 1669
+  },
+  {
+   "name": "images\\button_middle.png",
+   "old": 1342,
+   "new": 925
+  },
+  {
+   "name": "images\\button_right.png",
+   "old": 1710,
+   "new": 2030
+  },
+  {
+   "name": "images\\carkeys.png",
+   "old": 6255,
+   "new": 7576
+  },
+  {
+   "name": "images\\challenge_background.jpg",
+   "old": 143129,
+   "new": 179851
+  },
+  {
+   "name": "images\\challenge_thumbnails.jpg",
+   "old": 36789,
+   "new": 57841
+  },
+  {
+   "name": "images\\challenge_window.png",
+   "old": 5039,
+   "new": 13601
+  },
+  {
+   "name": "images\\challenge_window_highlight.png",
+   "old": 5336,
+   "new": 13689
+  },
+  {
+   "name": "images\\cobcannon_target.png",
+   "old": 7020,
+   "new": 8290
+  },
+  {
+   "name": "images\\coinbank.png",
+   "old": 3399,
+   "new": 3209
+  },
+  {
+   "name": "images\\conveyorbelt_backdrop.png",
+   "old": 5901,
+   "new": 4043
+  },
+  {
+   "name": "images\\dialog_bigbottomleft.png",
+   "old": 6343,
+   "new": 7610
+  },
+  {
+   "name": "images\\dialog_bigbottommiddle.png",
+   "old": 3207,
+   "new": 4533
+  },
+  {
+   "name": "images\\dialog_bigbottomright.png",
+   "old": 7366,
+   "new": 15271
+  },
+  {
+   "name": "images\\dialog_bottomleft.png",
+   "old": 6043,
+   "new": 6273
+  },
+  {
+   "name": "images\\dialog_bottommiddle.png",
+   "old": 3127,
+   "new": 3442
+  },
+  {
+   "name": "images\\dialog_bottomright.png",
+   "old": 6380,
+   "new": 11011
+  },
+  {
+   "name": "images\\dialog_centerleft.png",
+   "old": 1959,
+   "new": 2136
+  },
+  {
+   "name": "images\\dialog_centermiddle.png",
+   "old": 367,
+   "new": 647
+  },
+  {
+   "name": "images\\dialog_centerright.png",
+   "old": 2148,
+   "new": 3319
+  },
+  {
+   "name": "images\\dialog_header.png",
+   "old": 12221,
+   "new": 14391
+  },
+  {
+   "name": "images\\dialog_topleft.png",
+   "old": 5704,
+   "new": 6129
+  },
+  {
+   "name": "images\\dialog_topmiddle.png",
+   "old": 2760,
+   "new": 3159
+  },
+  {
+   "name": "images\\dialog_topright.png",
+   "old": 6384,
+   "new": 7189
+  },
+  {
+   "name": "images\\fertilizer.png",
+   "old": 8629,
+   "new": 8274
+  },
+  {
+   "name": "images\\flagmeter.png",
+   "old": 1262,
+   "new": 1560
+  },
+  {
+   "name": "images\\flagmeterparts.png",
+   "old": 2415,
+   "new": 3976
+  },
+  {
+   "name": "images\\fog_.jpg",
+   "old": 40068,
+   "new": 68520
+  },
+  {
+   "name": "images\\ice.png",
+   "old": 8085,
+   "new": 172
+  },
+  {
+   "name": "images\\ice_cap.png",
+   "old": 2321,
+   "new": 34559
+  },
+  {
+   "name": "images\\icetrap.png",
+   "old": 4238,
+   "new": 4952
+  },
+  {
+   "name": "images\\icetrap_particles.png",
+   "old": 1906,
+   "new": 4982
+  },
+  {
+   "name": "images\\imitaterseed.png",
+   "old": 4150,
+   "new": 11629
+  },
+  {
+   "name": "images\\imitaterseeddisabled.png",
+   "old": 2783,
+   "new": 9658
+  },
+  {
+   "name": "images\\loadbar_dirt.png",
+   "old": 24616,
+   "new": 20602
+  },
+  {
+   "name": "images\\loadbar_grass.png",
+   "old": 14264,
+   "new": 10544
+  },
+  {
+   "name": "images\\minigame_trophy.png",
+   "old": 3893,
+   "new": 4780
+  },
+  {
+   "name": "images\\moneybag.png",
+   "old": 11435,
+   "new": 9457
+  },
+  {
+   "name": "images\\moneybag_hi_res.png",
+   "old": 36427,
+   "new": 29513
+  },
+  {
+   "name": "images\\night_grave_graphic.png",
+   "old": 12265,
+   "new": 10361
+  },
+  {
+   "name": "images\\options_backtogamebutton0.png",
+   "old": 33361,
+   "new": 53799
+  },
+  {
+   "name": "images\\options_backtogamebutton2.png",
+   "old": 32439,
+   "new": 52050
+  },
+  {
+   "name": "images\\packet_plants.png",
+   "old": 33885,
+   "new": 31742
+  },
+  {
+   "name": "images\\phonograph.png",
+   "old": 6050,
+   "new": 6783
+  },
+  {
+   "name": "images\\plantspeechbubble.png",
+   "old": 1170,
+   "new": 139
+  },
+  {
+   "name": "images\\pool_caustic_effect.jpg",
+   "old": 11240,
+   "new": 33173
+  },
+  {
+   "name": "images\\pool_shading_.jpg",
+   "old": 8370,
+   "new": 13964
+  },
+  {
+   "name": "images\\popcap_logo.jpg",
+   "old": 22569,
+   "new": 27243
+  },
+  {
+   "name": "images\\present.png",
+   "old": 8754,
+   "new": 10356
+  },
+  {
+   "name": "images\\presentopen.png",
+   "old": 14183,
+   "new": 10551
+  },
+  {
+   "name": "images\\projectile_star.png",
+   "old": 1808,
+   "new": 2859
+  },
+  {
+   "name": "images\\projectilecactus.png",
+   "old": 985,
+   "new": 1018
+  },
+  {
+   "name": "images\\projectilepea.png",
+   "old": 1371,
+   "new": 1483
+  },
+  {
+   "name": "images\\projectilesnowpea.png",
+   "old": 1779,
+   "new": 2761
+  },
+  {
+   "name": "images\\scary_pot.png",
+   "old": 74749,
+   "new": 57930
+  },
+  {
+   "name": "images\\seedbank.png",
+   "old": 12610,
+   "new": 62968
+  },
+  {
+   "name": "images\\seedpacket_larger.png",
+   "old": 16676,
+   "new": 13281
+  },
+  {
+   "name": "images\\seedpacketsilhouette.png",
+   "old": 225,
+   "new": 336
+  },
+  {
+   "name": "images\\seeds.png",
+   "old": 43985,
+   "new": 51265
+  },
+  {
+   "name": "images\\shovel.png",
+   "old": 4201,
+   "new": 9670
+  },
+  {
+   "name": "images\\shovel_hi_res.png",
+   "old": 12962,
+   "new": 13659
+  },
+  {
+   "name": "images\\shovelbank.png",
+   "old": 4589,
+   "new": 12300
+  },
+  {
+   "name": "images\\store_aquariumgardenicon.png",
+   "old": 6813,
+   "new": 10767
+  },
+  {
+   "name": "images\\store_car_.png",
+   "old": 17147,
+   "new": 2313
+  },
+  {
+   "name": "images\\store_car_night.png",
+   "old": 7658,
+   "new": 587
+  },
+  {
+   "name": "images\\store_carclosed_night.png",
+   "old": 19395,
+   "new": 37868
+  },
+  {
+   "name": "images\\store_mushroomgardenicon.png",
+   "old": 8791,
+   "new": 9614
+  },
+  {
+   "name": "images\\store_treeofwisdomicon.png",
+   "old": 6420,
+   "new": 9930
+  },
+  {
+   "name": "images\\sunbank.png",
+   "old": 9847,
+   "new": 9199
+  },
+  {
+   "name": "images\\sunflower_trophy.png",
+   "old": 107337,
+   "new": 126780
+  },
+  {
+   "name": "images\\survival_thumbnails.jpg",
+   "old": 22252,
+   "new": 42528
+  },
+  {
+   "name": "images\\titlescreen.jpg",
+   "old": 127259,
+   "new": 146483
+  },
+  {
+   "name": "images\\tombstone_mounds.png",
+   "old": 72452,
+   "new": 60322
+  },
+  {
+   "name": "images\\trophy.png",
+   "old": 8534,
+   "new": 7678
+  },
+  {
+   "name": "images\\trophy_hi_res.png",
+   "old": 26412,
+   "new": 27779
+  },
+  {
+   "name": "images\\waterdrop.png",
+   "old": 1101,
+   "new": 1462
+  },
+  {
+   "name": "images\\wateringcan.png",
+   "old": 7550,
+   "new": 5825
+  },
+  {
+   "name": "images\\wateringcangold.png",
+   "old": 7565,
+   "new": 5934
+  },
+  {
+   "name": "images\\zen_gardenglove.png",
+   "old": 6295,
+   "new": 6108
+  },
+  {
+   "name": "images\\zen_moneysign.png",
+   "old": 5297,
+   "new": 5502
+  },
+  {
+   "name": "images\\zen_need_icons.png",
+   "old": 4986,
+   "new": 12045
+  },
+  {
+   "name": "images\\zen_nextgarden.png",
+   "old": 3964,
+   "new": 3733
+  },
+  {
+   "name": "images\\zen_wheelbarrow.png",
+   "old": 7707,
+   "new": 7325
+  },
+  {
+   "name": "images\\zombie_bobsled_inside.png",
+   "old": 6185,
+   "new": 9407
+  },
+  {
+   "name": "particles\\daisy.png",
+   "old": 3635,
+   "new": 4327
+  },
+  {
+   "name": "particles\\imitaterclouds.png",
+   "old": 35646,
+   "new": 45136
+  },
+  {
+   "name": "particles\\imitaterpuffs.png",
+   "old": 20202,
+   "new": 4876
+  },
+  {
+   "name": "particles\\pea_particles.png",
+   "old": 688,
+   "new": 920
+  },
+  {
+   "name": "particles\\pea_splats.png",
+   "old": 3990,
+   "new": 17385
+  },
+  {
+   "name": "particles\\poolsparkly.png",
+   "old": 820,
+   "new": 761
+  },
+  {
+   "name": "particles\\snowflakes.png",
+   "old": 1630,
+   "new": 1595
+  },
+  {
+   "name": "particles\\star_particles.png",
+   "old": 685,
+   "new": 128
+  },
+  {
+   "name": "particles\\star_splats.png",
+   "old": 4088,
+   "new": 139
+  },
+  {
+   "name": "particles\\zombie_boss_fireball_particles.png",
+   "old": 17159,
+   "new": 38059
+  },
+  {
+   "name": "particles\\zombiebackupdancerhead.png",
+   "old": 9532,
+   "new": 6508
+  },
+  {
+   "name": "properties\\resources.xml",
+   "old": 40964,
+   "new": 41354
+  },
+  {
+   "name": "reanim\\cabbagepult_basket.png",
+   "old": 4770,
+   "new": 5292
+  },
+  {
+   "name": "reanim\\cabbagepult_basket_overlay.png",
+   "old": 3742,
+   "new": 3546
+  },
+  {
+   "name": "reanim\\cabbagepult_cabbage.png",
+   "old": 2058,
+   "new": 4667
+  },
+  {
+   "name": "reanim\\cabbagepult_head.png",
+   "old": 4883,
+   "new": 5923
+  },
+  {
+   "name": "reanim\\cactus_arm1_2.png",
+   "old": 1264,
+   "new": 1435
+  },
+  {
+   "name": "reanim\\caltrop_horn1.png",
+   "old": 1216,
+   "new": 1034
+  },
+  {
+   "name": "reanim\\caltrop_horn2.png",
+   "old": 1186,
+   "new": 982
+  },
+  {
+   "name": "reanim\\caltrop_horn3.png",
+   "old": 1005,
+   "new": 765
+  },
+  {
+   "name": "reanim\\caltrop_horn4.png",
+   "old": 1222,
+   "new": 738
+  },
+  {
+   "name": "reanim\\cherrybomb_left1.png",
+   "old": 3224,
+   "new": 5895
+  },
+  {
+   "name": "reanim\\cherrybomb_left3.png",
+   "old": 4186,
+   "new": 6939
+  },
+  {
+   "name": "reanim\\cherrybomb_right1.png",
+   "old": 2682,
+   "new": 5409
+  },
+  {
+   "name": "reanim\\cherrybomb_right3.png",
+   "old": 4147,
+   "new": 6865
+  },
+  {
+   "name": "reanim\\chomper_insidemouth.png",
+   "old": 4383,
+   "new": 7457
+  },
+  {
+   "name": "reanim\\chomper_spike.png",
+   "old": 836,
+   "new": 619
+  },
+  {
+   "name": "reanim\\chomper_stem1.png",
+   "old": 603,
+   "new": 521
+  },
+  {
+   "name": "reanim\\chomper_stem2.png",
+   "old": 1769,
+   "new": 1423
+  },
+  {
+   "name": "reanim\\chomper_stem3.png",
+   "old": 432,
+   "new": 329
+  },
+  {
+   "name": "reanim\\chomper_stomach.png",
+   "old": 2849,
+   "new": 6541
+  },
+  {
+   "name": "reanim\\chomper_topjaw.png",
+   "old": 6236,
+   "new": 6763
+  },
+  {
+   "name": "reanim\\chomper_underjaw.png",
+   "old": 10981,
+   "new": 4717
+  },
+  {
+   "name": "reanim\\coin_gold_dollar.png",
+   "old": 4246,
+   "new": 4468
+  },
+  {
+   "name": "reanim\\coin_silver_dollar.png",
+   "old": 2662,
+   "new": 2228
+  },
+  {
+   "name": "reanim\\cornpult_body.png",
+   "old": 6569,
+   "new": 7380
+  },
+  {
+   "name": "reanim\\cornpult_butter.png",
+   "old": 3865,
+   "new": 3229
+  },
+  {
+   "name": "reanim\\cornpult_butter_splat.png",
+   "old": 4486,
+   "new": 3594
+  },
+  {
+   "name": "reanim\\cornpult_kernal.png",
+   "old": 1188,
+   "new": 5523
+  },
+  {
+   "name": "reanim\\crazydave_beard.png",
+   "old": 25942,
+   "new": 8246
+  },
+  {
+   "name": "reanim\\crazydave_body2.png",
+   "old": 87320,
+   "new": 37309
+  },
+  {
+   "name": "reanim\\crazydave_head.png",
+   "old": 46297,
+   "new": 47762
+  },
+  {
+   "name": "reanim\\crazydave_pot.png",
+   "old": 18726,
+   "new": 6239
+  },
+  {
+   "name": "reanim\\crazydave_zombie_arm1.png",
+   "old": 33886,
+   "new": 11998
+  },
+  {
+   "name": "reanim\\crazydave_zombie_arm2.png",
+   "old": 35116,
+   "new": 22148
+  },
+  {
+   "name": "reanim\\crazydave_zombie_head1.png",
+   "old": 34903,
+   "new": 11951
+  },
+  {
+   "name": "reanim\\crazydave_zombie_rope.png",
+   "old": 1096,
+   "new": 494
+  },
+  {
+   "name": "reanim\\doomshroom_body.png",
+   "old": 3824,
+   "new": 7277
+  },
+  {
+   "name": "reanim\\doomshroom_head1.png",
+   "old": 6146,
+   "new": 10156
+  },
+  {
+   "name": "reanim\\doomshroom_head2.png",
+   "old": 8106,
+   "new": 12585
+  },
+  {
+   "name": "reanim\\doomshroom_head3.png",
+   "old": 11225,
+   "new": 15893
+  },
+  {
+   "name": "reanim\\doomshroom_sleepinghead.png",
+   "old": 5892,
+   "new": 9954
+  },
+  {
+   "name": "reanim\\fumeshroom_head.png",
+   "old": 9427,
+   "new": 10218
+  },
+  {
+   "name": "reanim\\fumeshroom_spout.png",
+   "old": 815,
+   "new": 638
+  },
+  {
+   "name": "reanim\\fumeshroom_tip.png",
+   "old": 1314,
+   "new": 1028
+  },
+  {
+   "name": "reanim\\gatlingpea_blink1.png",
+   "old": 1713,
+   "new": 1347
+  },
+  {
+   "name": "reanim\\gatlingpea_blink2.png",
+   "old": 1625,
+   "new": 1196
+  },
+  {
+   "name": "reanim\\gatlingpea_head.png",
+   "old": 6980,
+   "new": 6468
+  },
+  {
+   "name": "reanim\\gatlingpea_helmet.png",
+   "old": 9544,
+   "new": 11668
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth.png",
+   "old": 5109,
+   "new": 4078
+  },
+  {
+   "name": "reanim\\gatlingpea_mouth_overlay.png",
+   "old": 3953,
+   "new": 3026
+  },
+  {
+   "name": "reanim\\gloomshroom_blink1.png",
+   "old": 3390,
+   "new": 6287
+  },
+  {
+   "name": "reanim\\gloomshroom_blink2.png",
+   "old": 3294,
+   "new": 6272
+  },
+  {
+   "name": "reanim\\gloomshroom_face1.png",
+   "old": 6985,
+   "new": 10564
+  },
+  {
+   "name": "reanim\\gloomshroom_face2.png",
+   "old": 7011,
+   "new": 10607
+  },
+  {
+   "name": "reanim\\gloomshroom_head.png",
+   "old": 8622,
+   "new": 12293
+  },
+  {
+   "name": "reanim\\goldmagnet_head1.png",
+   "old": 16285,
+   "new": 19221
+  },
+  {
+   "name": "reanim\\hypnoshroom_head.png",
+   "old": 7505,
+   "new": 10438
+  },
+  {
+   "name": "reanim\\iceshroom_body.png",
+   "old": 4971,
+   "new": 7885
+  },
+  {
+   "name": "reanim\\iceshroom_head.png",
+   "old": 10821,
+   "new": 13141
+  },
+  {
+   "name": "reanim\\melonpult_body.png",
+   "old": 5480,
+   "new": 8184
+  },
+  {
+   "name": "reanim\\melonpult_melon.png",
+   "old": 5383,
+   "new": 7972
+  },
+  {
+   "name": "reanim\\peashooter_head.png",
+   "old": 6753,
+   "new": 9283
+  },
+  {
+   "name": "reanim\\peashooter_lips.png",
+   "old": 2958,
+   "new": 5711
+  },
+  {
+   "name": "reanim\\peashooter_mouth.png",
+   "old": 3324,
+   "new": 5940
+  },
+  {
+   "name": "reanim\\plantern_body.png",
+   "old": 9925,
+   "new": 12068
+  },
+  {
+   "name": "reanim\\potatomine_mashed.png",
+   "old": 17788,
+   "new": 40853
+  },
+  {
+   "name": "reanim\\puffshroom_head.png",
+   "old": 6527,
+   "new": 7312
+  },
+  {
+   "name": "reanim\\pumpkin_back.png",
+   "old": 5736,
+   "new": 7034
+  },
+  {
+   "name": "reanim\\pumpkin_damage1.png",
+   "old": 14974,
+   "new": 13792
+  },
+  {
+   "name": "reanim\\pumpkin_damage2.png",
+   "old": 15055,
+   "new": 14802
+  },
+  {
+   "name": "reanim\\pumpkin_damage3.png",
+   "old": 15536,
+   "new": 14812
+  },
+  {
+   "name": "reanim\\pumpkin_front.png",
+   "old": 14392,
+   "new": 14691
+  },
+  {
+   "name": "reanim\\scaredyshroom_head.png",
+   "old": 5094,
+   "new": 12383
+  },
+  {
+   "name": "reanim\\scaredyshroom_stem.png",
+   "old": 1656,
+   "new": 3142
+  },
+  {
+   "name": "reanim\\selectorscreen_almanac_key_shadow.png",
+   "old": 2458,
+   "new": 2319
+  },
+  {
+   "name": "reanim\\selectorscreen_almanac_shadow.png",
+   "old": 1239,
+   "new": 236
+  },
+  {
+   "name": "reanim\\selectorscreen_bg.jpg",
+   "old": 1241,
+   "new": 2448
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_center.jpg",
+   "old": 26901,
+   "new": 58772
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_center_.png",
+   "old": 16021,
+   "new": 27733
+  },
+  {
+   "name": "reanim\\selectorscreen_leaf1.png",
+   "old": 3756,
+   "new": 1656
+  },
+  {
+   "name": "reanim\\selectorscreen_leaf2.png",
+   "old": 2164,
+   "new": 1403
+  },
+  {
+   "name": "reanim\\selectorscreen_leaf3.png",
+   "old": 5691,
+   "new": 2828
+  },
+  {
+   "name": "reanim\\selectorscreen_leaf4.png",
+   "old": 2906,
+   "new": 1789
+  },
+  {
+   "name": "reanim\\selectorscreen_leaf5.png",
+   "old": 2127,
+   "new": 1391
+  },
+  {
+   "name": "reanim\\selectorscreen_leaves.png",
+   "old": 22849,
+   "new": 29839
+  },
+  {
+   "name": "reanim\\snowpea_head.png",
+   "old": 5569,
+   "new": 8497
+  },
+  {
+   "name": "reanim\\snowpea_mouth.png",
+   "old": 2900,
+   "new": 5660
+  },
+  {
+   "name": "reanim\\sodrollcap.png",
+   "old": 8272,
+   "new": 7446
+  },
+  {
+   "name": "reanim\\spikerock_body.png",
+   "old": 7126,
+   "new": 10471
+  },
+  {
+   "name": "reanim\\starfruit_body.png",
+   "old": 9682,
+   "new": 17171
+  },
+  {
+   "name": "reanim\\stinky_antenna.png",
+   "old": 915,
+   "new": 547
+  },
+  {
+   "name": "reanim\\stinky_body.png",
+   "old": 3414,
+   "new": 2213
+  },
+  {
+   "name": "reanim\\stinky_shell.png",
+   "old": 5395,
+   "new": 2990
+  },
+  {
+   "name": "reanim\\stinky_tail.png",
+   "old": 1245,
+   "new": 719
+  },
+  {
+   "name": "reanim\\stinky_turn1.png",
+   "old": 8271,
+   "new": 5755
+  },
+  {
+   "name": "reanim\\stinky_turn2.png",
+   "old": 7646,
+   "new": 6349
+  },
+  {
+   "name": "reanim\\stinky_turn3.png",
+   "old": 6149,
+   "new": 6215
+  },
+  {
+   "name": "reanim\\stinky_turn4.png",
+   "old": 4538,
+   "new": 5024
+  },
+  {
+   "name": "reanim\\stinky_turn5.png",
+   "old": 4128,
+   "new": 3951
+  },
+  {
+   "name": "reanim\\stinky_turn6.png",
+   "old": 5864,
+   "new": 5228
+  },
+  {
+   "name": "reanim\\stinky_turn7.png",
+   "old": 7410,
+   "new": 5766
+  },
+  {
+   "name": "reanim\\stinky_turn8.png",
+   "old": 7608,
+   "new": 5668
+  },
+  {
+   "name": "reanim\\tanglekelp_body.png",
+   "old": 14222,
+   "new": 23351
+  },
+  {
+   "name": "reanim\\torchwood_fire1a.png",
+   "old": 3715,
+   "new": 20030
+  },
+  {
+   "name": "reanim\\torchwood_fire1b.png",
+   "old": 5318,
+   "new": 24186
+  },
+  {
+   "name": "reanim\\torchwood_fire1c.png",
+   "old": 4102,
+   "new": 18674
+  },
+  {
+   "name": "reanim\\tree_bg.jpg",
+   "old": 9346,
+   "new": 35143
+  },
+  {
+   "name": "reanim\\treefood.png",
+   "old": 8417,
+   "new": 8801
+  },
+  {
+   "name": "reanim\\treefood2.png",
+   "old": 8254,
+   "new": 8724
+  },
+  {
+   "name": "reanim\\treefood3.png",
+   "old": 8196,
+   "new": 9059
+  },
+  {
+   "name": "reanim\\treefood4.png",
+   "old": 8626,
+   "new": 9827
+  },
+  {
+   "name": "reanim\\wintermelon_basket.png",
+   "old": 7811,
+   "new": 10410
+  },
+  {
+   "name": "reanim\\wintermelon_basket_overlay.png",
+   "old": 6299,
+   "new": 8946
+  },
+  {
+   "name": "reanim\\wintermelon_blink1.png",
+   "old": 1288,
+   "new": 4305
+  },
+  {
+   "name": "reanim\\wintermelon_blink2.png",
+   "old": 1332,
+   "new": 4289
+  },
+  {
+   "name": "reanim\\wintermelon_melon.png",
+   "old": 5751,
+   "new": 8765
+  },
+  {
+   "name": "reanim\\wintermelon_projectile.png",
+   "old": 4879,
+   "new": 8228
+  },
+  {
+   "name": "reanim\\zengarden_bugspray_bottle.png",
+   "old": 5027,
+   "new": 4915
+  },
+  {
+   "name": "reanim\\zengarden_fertilize_bag1.png",
+   "old": 8591,
+   "new": 7887
+  },
+  {
+   "name": "reanim\\zengarden_fertilizer_bag2.png",
+   "old": 8780,
+   "new": 8113
+  },
+  {
+   "name": "reanim\\zengarden_fertilizer_bag3.png",
+   "old": 8892,
+   "new": 8248
+  },
+  {
+   "name": "reanim\\zengarden_fertilizer_bag4.png",
+   "old": 9386,
+   "new": 8243
+  },
+  {
+   "name": "reanim\\zombie_balloon_pop1.png",
+   "old": 6443,
+   "new": 46598
+  },
+  {
+   "name": "reanim\\zombie_balloon_pop2.png",
+   "old": 2905,
+   "new": 41607
+  },
+  {
+   "name": "reanim\\zombie_balloon_top.png",
+   "old": 7220,
+   "new": 9594
+  },
+  {
+   "name": "reanim\\zombie_bobsled_body1.png",
+   "old": 3575,
+   "new": 5725
+  },
+  {
+   "name": "reanim\\zombie_bobsled_innerarm_lower.png",
+   "old": 767,
+   "new": 1443
+  },
+  {
+   "name": "reanim\\zombie_bobsled_innerarm_upper.png",
+   "old": 858,
+   "new": 1661
+  },
+  {
+   "name": "reanim\\zombie_bobsled_innerleg_lower.png",
+   "old": 1373,
+   "new": 1666
+  },
+  {
+   "name": "reanim\\zombie_bobsled_innerleg_upper.png",
+   "old": 1144,
+   "new": 1475
+  },
+  {
+   "name": "reanim\\zombie_bobsled_newhead.png",
+   "old": 5784,
+   "new": 7602
+  },
+  {
+   "name": "reanim\\zombie_body.png",
+   "old": 4885,
+   "new": 4590
+  },
+  {
+   "name": "reanim\\zombie_boss_foot.png",
+   "old": 76162,
+   "new": 116528
+  },
+  {
+   "name": "reanim\\zombie_boss_foot_damage1.png",
+   "old": 78385,
+   "new": 90856
+  },
+  {
+   "name": "reanim\\zombie_boss_foot_damage2.png",
+   "old": 80182,
+   "new": 94732
+  },
+  {
+   "name": "reanim\\zombie_boss_head.png",
+   "old": 65743,
+   "new": 92159
+  },
+  {
+   "name": "reanim\\zombie_boss_head_damage1.png",
+   "old": 66827,
+   "new": 78982
+  },
+  {
+   "name": "reanim\\zombie_boss_head_damage2.png",
+   "old": 70691,
+   "new": 81105
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_finger.png",
+   "old": 10369,
+   "new": 10594
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_fingerrope.png",
+   "old": 11321,
+   "new": 11794
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_hand.png",
+   "old": 21215,
+   "new": 29220
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_lower.png",
+   "old": 50918,
+   "new": 57726
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_thumb1.png",
+   "old": 6169,
+   "new": 6541
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_thumb2.png",
+   "old": 8348,
+   "new": 9319
+  },
+  {
+   "name": "reanim\\zombie_boss_innerarm_upper.png",
+   "old": 53285,
+   "new": 84851
+  },
+  {
+   "name": "reanim\\zombie_boss_innerjaw.png",
+   "old": 465,
+   "new": 798
+  },
+  {
+   "name": "reanim\\zombie_boss_innerleg_upper.png",
+   "old": 34021,
+   "new": 54461
+  },
+  {
+   "name": "reanim\\zombie_boss_jaw.png",
+   "old": 36259,
+   "new": 42058
+  },
+  {
+   "name": "reanim\\zombie_boss_jaw_damage1.png",
+   "old": 36632,
+   "new": 31169
+  },
+  {
+   "name": "reanim\\zombie_boss_jaw_damage2.png",
+   "old": 37329,
+   "new": 31006
+  },
+  {
+   "name": "reanim\\zombie_boss_leg_lower.png",
+   "old": 70464,
+   "new": 99615
+  },
+  {
+   "name": "reanim\\zombie_boss_legbits.png",
+   "old": 17922,
+   "new": 21961
+  },
+  {
+   "name": "reanim\\zombie_boss_lowerbody.png",
+   "old": 52798,
+   "new": 110829
+  },
+  {
+   "name": "reanim\\zombie_boss_neck.jpg",
+   "old": 17389,
+   "new": 23666
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_finger1.png",
+   "old": 7280,
+   "new": 8284
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_finger2.png",
+   "old": 16305,
+   "new": 16166
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_hand.png",
+   "old": 44205,
+   "new": 50358
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_hand_damage1.png",
+   "old": 45620,
+   "new": 50295
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_hand_damage2.png",
+   "old": 47540,
+   "new": 53523
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_lower.png",
+   "old": 41528,
+   "new": 44774
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_thumb1.png",
+   "old": 6028,
+   "new": 6309
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_thumb2.png",
+   "old": 13865,
+   "new": 11072
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_thumb_damage1.png",
+   "old": 13658,
+   "new": 11712
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_thumb_damage2.png",
+   "old": 12076,
+   "new": 11056
+  },
+  {
+   "name": "reanim\\zombie_boss_outerarm_upper.png",
+   "old": 86621,
+   "new": 109486
+  },
+  {
+   "name": "reanim\\zombie_boss_outerleg_upper.png",
+   "old": 55134,
+   "new": 67669
+  },
+  {
+   "name": "reanim\\zombie_boss_upperbody.jpg",
+   "old": 31344,
+   "new": 62936
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_body.png",
+   "old": 4925,
+   "new": 6189
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_brain.png",
+   "old": 6091,
+   "new": 4761
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_face.png",
+   "old": 5005,
+   "new": 3719
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_face2.png",
+   "old": 4980,
+   "new": 4874
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_innerhand.png",
+   "old": 2556,
+   "new": 2204
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_lowerarm.png",
+   "old": 3085,
+   "new": 1774
+  },
+  {
+   "name": "reanim\\zombie_bossdriver_upperarm.png",
+   "old": 2217,
+   "new": 1359
+  },
+  {
+   "name": "reanim\\zombie_bucket1.png",
+   "old": 6094,
+   "new": 7040
+  },
+  {
+   "name": "reanim\\zombie_bucket2.png",
+   "old": 6145,
+   "new": 6699
+  },
+  {
+   "name": "reanim\\zombie_bucket3.png",
+   "old": 5685,
+   "new": 5967
+  },
+  {
+   "name": "reanim\\zombie_catapult_basketball.png",
+   "old": 1932,
+   "new": 1821
+  },
+  {
+   "name": "reanim\\zombie_catapult_siding.png",
+   "old": 3133,
+   "new": 2742
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult1.png",
+   "old": 3698,
+   "new": 8694
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult2.png",
+   "old": 6408,
+   "new": 15589
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult3.png",
+   "old": 7789,
+   "new": 19198
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult4.png",
+   "old": 7701,
+   "new": 21055
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult5.png",
+   "old": 7134,
+   "new": 25010
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult6.png",
+   "old": 5731,
+   "new": 26474
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult7.png",
+   "old": 5410,
+   "new": 28122
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult8.png",
+   "old": 4917,
+   "new": 29290
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult9.png",
+   "old": 3034,
+   "new": 18150
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult_blink1.png",
+   "old": 613,
+   "new": 146
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult_blink2.png",
+   "old": 306,
+   "new": 131
+  },
+  {
+   "name": "reanim\\zombie_charred_catapult_head.png",
+   "old": 1642,
+   "new": 247
+  },
+  {
+   "name": "reanim\\zombie_cone1.png",
+   "old": 3809,
+   "new": 4894
+  },
+  {
+   "name": "reanim\\zombie_cone2.png",
+   "old": 4609,
+   "new": 5162
+  },
+  {
+   "name": "reanim\\zombie_cone3.png",
+   "old": 5028,
+   "new": 5635
+  },
+  {
+   "name": "reanim\\zombie_digger_hardhat.png",
+   "old": 5311,
+   "new": 5348
+  },
+  {
+   "name": "reanim\\zombie_digger_hardhat2.png",
+   "old": 5499,
+   "new": 5661
+  },
+  {
+   "name": "reanim\\zombie_digger_hardhat3.png",
+   "old": 4598,
+   "new": 4127
+  },
+  {
+   "name": "reanim\\zombie_digger_pickaxe.png",
+   "old": 3893,
+   "new": 3437
+  },
+  {
+   "name": "reanim\\zombie_flag1.png",
+   "old": 6987,
+   "new": 88708
+  },
+  {
+   "name": "reanim\\zombie_flag3.png",
+   "old": 7509,
+   "new": 6564
+  },
+  {
+   "name": "reanim\\zombie_flaghand.png",
+   "old": 1408,
+   "new": 1382
+  },
+  {
+   "name": "reanim\\zombie_football_helmet.png",
+   "old": 8214,
+   "new": 5705
+  },
+  {
+   "name": "reanim\\zombie_football_helmet2.png",
+   "old": 8646,
+   "new": 5826
+  },
+  {
+   "name": "reanim\\zombie_football_helmet3.png",
+   "old": 9087,
+   "new": 7931
+  },
+  {
+   "name": "reanim\\zombie_football_leftarm_eatinghand.png",
+   "old": 1989,
+   "new": 1839
+  },
+  {
+   "name": "reanim\\zombie_football_leftarm_hand.png",
+   "old": 2146,
+   "new": 1777
+  },
+  {
+   "name": "reanim\\zombie_football_leftleg_foot.png",
+   "old": 1779,
+   "new": 2098
+  },
+  {
+   "name": "reanim\\zombie_football_outerarm_eatinghand.png",
+   "old": 1822,
+   "new": 1807
+  },
+  {
+   "name": "reanim\\zombie_football_rightarm_hand.png",
+   "old": 2063,
+   "new": 1908
+  },
+  {
+   "name": "reanim\\zombie_football_rightleg_foot.png",
+   "old": 2140,
+   "new": 2680
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody.png",
+   "old": 12169,
+   "new": 11856
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody2.png",
+   "old": 5643,
+   "new": 4170
+  },
+  {
+   "name": "reanim\\zombie_football_upperbody3.png",
+   "old": 5416,
+   "new": 3853
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_body1.png",
+   "old": 19539,
+   "new": 23729
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_body1_2.png",
+   "old": 20287,
+   "new": 24155
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_body1_3.png",
+   "old": 20360,
+   "new": 25048
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_duckxing.png",
+   "old": 12834,
+   "new": 13653
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_innerarm_lower.png",
+   "old": 3755,
+   "new": 4179
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_innerarm_thumb.png",
+   "old": 1454,
+   "new": 1367
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_innerarm_upper.png",
+   "old": 4673,
+   "new": 5739
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_innerleg_lower.png",
+   "old": 3354,
+   "new": 3794
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_innerleg_upper.png",
+   "old": 2499,
+   "new": 3524
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_outerarm_hand.png",
+   "old": 3648,
+   "new": 3946
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_outerarm_lower.png",
+   "old": 5770,
+   "new": 5937
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_outerarm_upper.png",
+   "old": 4986,
+   "new": 4742
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_outerleg_lower.png",
+   "old": 3226,
+   "new": 3680
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_outerleg_upper.png",
+   "old": 2384,
+   "new": 2955
+  },
+  {
+   "name": "reanim\\zombie_gargantuar_trashcan1.png",
+   "old": 4101,
+   "new": 4101
+  },
+  {
+   "name": "reanim\\zombie_glasses.png",
+   "old": 1167,
+   "new": 1292
+  },
+  {
+   "name": "reanim\\zombie_hand_arm.png",
+   "old": 9612,
+   "new": 14094
+  },
+  {
+   "name": "reanim\\zombie_hand_rock 7.png",
+   "old": 2780,
+   "new": 2840
+  },
+  {
+   "name": "reanim\\zombie_hand_rock1.png",
+   "old": 4831,
+   "new": 4261
+  },
+  {
+   "name": "reanim\\zombie_hand_rock2.png",
+   "old": 3308,
+   "new": 2811
+  },
+  {
+   "name": "reanim\\zombie_hand_rock3.png",
+   "old": 4345,
+   "new": 4391
+  },
+  {
+   "name": "reanim\\zombie_hand_rock4.png",
+   "old": 4425,
+   "new": 4147
+  },
+  {
+   "name": "reanim\\zombie_hand_rock5.png",
+   "old": 3762,
+   "new": 3501
+  },
+  {
+   "name": "reanim\\zombie_hand_rock6.png",
+   "old": 2918,
+   "new": 2603
+  },
+  {
+   "name": "reanim\\zombie_jackbox_body1.png",
+   "old": 10367,
+   "new": 7531
+  },
+  {
+   "name": "reanim\\zombie_jackbox_body2.png",
+   "old": 3314,
+   "new": 6678
+  },
+  {
+   "name": "reanim\\zombie_jackbox_box.png",
+   "old": 6220,
+   "new": 7809
+  },
+  {
+   "name": "reanim\\zombie_jackbox_head.png",
+   "old": 6732,
+   "new": 10475
+  },
+  {
+   "name": "reanim\\zombie_jackbox_jaw.png",
+   "old": 1150,
+   "new": 1152
+  },
+  {
+   "name": "reanim\\zombie_ladder_1.png",
+   "old": 8207,
+   "new": 9056
+  },
+  {
+   "name": "reanim\\zombie_ladder_1_damage1.png",
+   "old": 8477,
+   "new": 9162
+  },
+  {
+   "name": "reanim\\zombie_ladder_1_damage2.png",
+   "old": 8718,
+   "new": 9032
+  },
+  {
+   "name": "reanim\\zombie_ladder_2.png",
+   "old": 9926,
+   "new": 8015
+  },
+  {
+   "name": "reanim\\zombie_ladder_3.png",
+   "old": 4893,
+   "new": 5650
+  },
+  {
+   "name": "reanim\\zombie_ladder_4.png",
+   "old": 9863,
+   "new": 8687
+  },
+  {
+   "name": "reanim\\zombie_ladder_5.png",
+   "old": 9408,
+   "new": 9250
+  },
+  {
+   "name": "reanim\\zombie_ladder_body.png",
+   "old": 5424,
+   "new": 5178
+  },
+  {
+   "name": "reanim\\zombie_ladder_hammer.png",
+   "old": 2755,
+   "new": 2221
+  },
+  {
+   "name": "reanim\\zombie_ladder_innerarm_lower.png",
+   "old": 1159,
+   "new": 1245
+  },
+  {
+   "name": "reanim\\zombie_ladder_innerarm_upper.png",
+   "old": 1296,
+   "new": 1003
+  },
+  {
+   "name": "reanim\\zombie_ladder_outerarm_lower.png",
+   "old": 1816,
+   "new": 1176
+  },
+  {
+   "name": "reanim\\zombie_ladder_outerarm_upper.png",
+   "old": 1613,
+   "new": 1789
+  },
+  {
+   "name": "reanim\\zombie_ladder_outerarm_upper2.png",
+   "old": 1816,
+   "new": 1788
+  },
+  {
+   "name": "reanim\\zombie_outerarm_lower.png",
+   "old": 1302,
+   "new": 1134
+  },
+  {
+   "name": "reanim\\zombie_outerarm_screendoor.png",
+   "old": 3903,
+   "new": 3111
+  },
+  {
+   "name": "reanim\\zombie_paper_body.png",
+   "old": 5446,
+   "new": 8420
+  },
+  {
+   "name": "reanim\\zombie_paper_glasses.png",
+   "old": 1472,
+   "new": 1272
+  },
+  {
+   "name": "reanim\\zombie_paper_hands.png",
+   "old": 7932,
+   "new": 2068
+  },
+  {
+   "name": "reanim\\zombie_paper_leftarm_lower.png",
+   "old": 2947,
+   "new": 2778
+  },
+  {
+   "name": "reanim\\zombie_paper_leftarm_upper.png",
+   "old": 1700,
+   "new": 2796
+  },
+  {
+   "name": "reanim\\zombie_paper_leftarm_upper2.png",
+   "old": 1822,
+   "new": 2734
+  },
+  {
+   "name": "reanim\\zombie_paper_paper1.png",
+   "old": 10411,
+   "new": 41303
+  },
+  {
+   "name": "reanim\\zombie_paper_paper2.png",
+   "old": 10683,
+   "new": 41671
+  },
+  {
+   "name": "reanim\\zombie_paper_paper3.png",
+   "old": 10828,
+   "new": 40343
+  },
+  {
+   "name": "reanim\\zombie_paper_rightarm_lower.png",
+   "old": 2234,
+   "new": 2522
+  },
+  {
+   "name": "reanim\\zombie_paper_rightarm_upper.png",
+   "old": 1669,
+   "new": 1457
+  },
+  {
+   "name": "reanim\\zombie_polevaulter_body2.png",
+   "old": 2647,
+   "new": 2329
+  },
+  {
+   "name": "reanim\\zombie_screendoor1.png",
+   "old": 17251,
+   "new": 17974
+  },
+  {
+   "name": "reanim\\zombie_screendoor2.png",
+   "old": 17645,
+   "new": 17673
+  },
+  {
+   "name": "reanim\\zombie_screendoor3.png",
+   "old": 16765,
+   "new": 18430
+  },
+  {
+   "name": "reanim\\zombie_snorkle_head.png",
+   "old": 7173,
+   "new": 7483
+  },
+  {
+   "name": "reanim\\zombie_snorkle_head3.png",
+   "old": 6273,
+   "new": 6519
+  },
+  {
+   "name": "reanim\\zombie_snorkle_head4.png",
+   "old": 5981,
+   "new": 6024
+  },
+  {
+   "name": "reanim\\zombie_snorkle_headwater.png",
+   "old": 7179,
+   "new": 7432
+  },
+  {
+   "name": "reanim\\zombie_snorkle_innerarm_upper.png",
+   "old": 1690,
+   "new": 1869
+  },
+  {
+   "name": "reanim\\zombie_snorkle_outerarm_upper.png",
+   "old": 2884,
+   "new": 1590
+  },
+  {
+   "name": "reanim\\zombie_tie.png",
+   "old": 1327,
+   "new": 1400
+  },
+  {
+   "name": "reanim\\zombie_zamboni_1.png",
+   "old": 22758,
+   "new": 29788
+  },
+  {
+   "name": "reanim\\zombie_zamboni_1_damage1.png",
+   "old": 24524,
+   "new": 31275
+  },
+  {
+   "name": "reanim\\zombie_zamboni_1_damage2.png",
+   "old": 27622,
+   "new": 32126
+  },
+  {
+   "name": "reanim\\zombie_zamboni_2.png",
+   "old": 17185,
+   "new": 19265
+  },
+  {
+   "name": "reanim\\zombie_zamboni_2_damage1.png",
+   "old": 17514,
+   "new": 19402
+  },
+  {
+   "name": "reanim\\zombie_zamboni_2_damage2.png",
+   "old": 17634,
+   "new": 19625
+  },
+  {
+   "name": "reanim\\zombie_zamboni_3.png",
+   "old": 6427,
+   "new": 10787
+  },
+  {
+   "name": "reanim\\zombie_zamboni_4.png",
+   "old": 5720,
+   "new": 6412
+  },
+  {
+   "name": "reanim\\zombie_zamboni_wheel.png",
+   "old": 4920,
+   "new": 5237
+  },
+  {
+   "name": "reanim\\zombie_zamboni_wheel_flat.png",
+   "old": 5335,
+   "new": 5318
+  },
+  {
+   "name": "reanim\\zombie_zambonidriver_outerarm_hand.png",
+   "old": 1783,
+   "new": 2034
+  },
+  {
+   "name": "reanim\\zombieswonscreen.png",
+   "old": 105,
+   "new": 176
+  },
+  {
+   "name": "sounds\\basketball.ogg",
+   "old": 11433,
+   "new": 82612
+  },
+  {
+   "name": "sounds\\bigchomp.ogg",
+   "old": 11680,
+   "new": 23247
+  },
+  {
+   "name": "sounds\\jackinthebox.ogg",
+   "old": 68790,
+   "new": 128179
+  },
+  {
+   "name": "sounds\\kernelpult.ogg",
+   "old": 6047,
+   "new": 9823
+  },
+  {
+   "name": "sounds\\kernelpult2.ogg",
+   "old": 8295,
+   "new": 23247
+  },
+  {
+   "name": "sounds\\zombiesonyourlawn.ogg",
+   "old": 1612125,
+   "new": 1277783
+  }
+ ],
+ "removed": [
+  {
+   "name": "eata\\_houseofterror16.png",
+   "size": 6836
+  },
+  {
+   "name": "eata\\briannetod12.txt",
+   "size": 7092
+  },
+  {
+   "name": "eata\\briannetod16.txt",
+   "size": 7092
+  },
+  {
+   "name": "eata\\briannetod32.txt",
+   "size": 7593
+  },
+  {
+   "name": "eata\\briannetod32black.txt",
+   "size": 7093
+  },
+  {
+   "name": "eata\\continuumbold14.txt",
+   "size": 4234
+  },
+  {
+   "name": "eata\\continuumbold14outback.txt",
+   "size": 4241
+  },
+  {
+   "name": "eata\\dwarventodcraft12.txt",
+   "size": 7544
+  },
+  {
+   "name": "eata\\dwarventodcraft15.txt",
+   "size": 7564
+  },
+  {
+   "name": "eata\\dwarventodcraft18.txt",
+   "size": 7585
+  },
+  {
+   "name": "eata\\dwarventodcraft18brightgreeninset.txt",
+   "size": 7601
+  },
+  {
+   "name": "eata\\dwarventodcraft18greeninset.txt",
+   "size": 7595
+  },
+  {
+   "name": "eata\\dwarventodcraft18yellow.txt",
+   "size": 7591
+  },
+  {
+   "name": "eata\\dwarventodcraft24.txt",
+   "size": 7595
+  },
+  {
+   "name": "eata\\dwarventodcraft36brightgreeninset.txt",
+   "size": 7622
+  },
+  {
+   "name": "eata\\dwarventodcraft36greeninset.txt",
+   "size": 7616
+  },
+  {
+   "name": "eata\\houseofterror16.txt",
+   "size": 7563
+  },
+  {
+   "name": "eata\\houseofterror20.txt",
+   "size": 7559
+  },
+  {
+   "name": "eata\\houseofterror28.png",
+   "size": 25936
+  },
+  {
+   "name": "eata\\houseofterror28.txt",
+   "size": 7096
+  },
+  {
+   "name": "eata\\pico129.txt",
+   "size": 7085
+  },
+  {
+   "name": "eata\\pix118bold.txt",
+   "size": 7087
+  },
+  {
+   "name": "images\\almanac_groundday.jpg",
+   "size": 9827
+  },
+  {
+   "name": "images\\almanac_groundice.jpg",
+   "size": 10597
+  },
+  {
+   "name": "images\\almanac_groundnight.jpg",
+   "size": 5335
+  },
+  {
+   "name": "images\\almanac_groundnightpool.jpg",
+   "size": 6426
+  },
+  {
+   "name": "images\\almanac_groundpool.jpg",
+   "size": 9821
+  },
+  {
+   "name": "images\\aquarium1.jpg",
+   "size": 130127
+  },
+  {
+   "name": "images\\awardscreen_back.jpg",
+   "size": 159592
+  },
+  {
+   "name": "images\\background2.jpg",
+   "size": 113678
+  },
+  {
+   "name": "images\\background3.jpg",
+   "size": 207780
+  },
+  {
+   "name": "images\\background4.jpg",
+   "size": 199263
+  },
+  {
+   "name": "images\\background5.jpg",
+   "size": 169536
+  },
+  {
+   "name": "images\\background6boss.jpg",
+   "size": 188356
+  },
+  {
+   "name": "images\\background_greenhouse.jpg",
+   "size": 159856
+  },
+  {
+   "name": "images\\options_menuback_.png",
+   "size": 11019
+  },
+  {
+   "name": "images\\pool.jpg",
+   "size": 44527
+  },
+  {
+   "name": "images\\pool_base.jpg",
+   "size": 36213
+  },
+  {
+   "name": "images\\pool_base_night.jpg",
+   "size": 31230
+  },
+  {
+   "name": "images\\pool_night.jpg",
+   "size": 36964
+  },
+  {
+   "name": "images\\pool_shading.jpg",
+   "size": 1738
+  },
+  {
+   "name": "images\\pool_shading_night.jpg",
+   "size": 1740
+  },
+  {
+   "name": "images\\sod1row.jpg",
+   "size": 27035
+  },
+  {
+   "name": "images\\sod1row_.png",
+   "size": 6727
+  },
+  {
+   "name": "images\\sod3row.jpg",
+   "size": 64043
+  },
+  {
+   "name": "images\\sod3row_.png",
+   "size": 8610
+  },
+  {
+   "name": "images\\store_background.jpg",
+   "size": 149019
+  },
+  {
+   "name": "images\\store_backgroundnight.jpg",
+   "size": 33181
+  },
+  {
+   "name": "images\\store_carclosed.jpg",
+   "size": 24860
+  },
+  {
+   "name": "images\\store_carclosed_.png",
+   "size": 14813
+  },
+  {
+   "name": "images\\tombstones_.png",
+   "size": 17326
+  },
+  {
+   "name": "images\\zombienote.jpg",
+   "size": 10759
+  },
+  {
+   "name": "images\\zombienote_.png",
+   "size": 9454
+  },
+  {
+   "name": "jmages\\almanac.png",
+   "size": 8190
+  },
+  {
+   "name": "jmages\\credits_zombienote.png",
+   "size": 20765
+  },
+  {
+   "name": "jmages\\flagmeterlevelprogress.png",
+   "size": 393
+  },
+  {
+   "name": "jmages\\options_menuback.jpg",
+   "size": 15693
+  },
+  {
+   "name": "jmages\\pvz_logo.jpg",
+   "size": 27160
+  },
+  {
+   "name": "jmages\\pvz_logo_.png",
+   "size": 12919
+  },
+  {
+   "name": "jmages\\selectorscreen_almanac.png",
+   "size": 12717
+  },
+  {
+   "name": "jmages\\selectorscreen_almanachighlight.png",
+   "size": 13193
+  },
+  {
+   "name": "jmages\\selectorscreen_help1.png",
+   "size": 2106
+  },
+  {
+   "name": "jmages\\selectorscreen_help2.png",
+   "size": 2021
+  },
+  {
+   "name": "jmages\\selectorscreen_options1.png",
+   "size": 4455
+  },
+  {
+   "name": "jmages\\selectorscreen_options2.png",
+   "size": 4250
+  },
+  {
+   "name": "jmages\\selectorscreen_quit1.png",
+   "size": 2348
+  },
+  {
+   "name": "jmages\\selectorscreen_quit2.png",
+   "size": 2230
+  },
+  {
+   "name": "jmages\\selectorscreen_store.png",
+   "size": 10934
+  },
+  {
+   "name": "jmages\\selectorscreen_storehighlight.png",
+   "size": 11377
+  },
+  {
+   "name": "jmages\\selectorscreen_zengarden.png",
+   "size": 27335
+  },
+  {
+   "name": "jmages\\selectorscreen_zengardenhighlight.png",
+   "size": 27854
+  },
+  {
+   "name": "jmages\\store_nextbutton.png",
+   "size": 15164
+  },
+  {
+   "name": "jmages\\store_nextbuttonhighlight.png",
+   "size": 13597
+  },
+  {
+   "name": "jmages\\store_prevbutton.png",
+   "size": 10696
+  },
+  {
+   "name": "jmages\\store_prevbuttonhighlight.png",
+   "size": 10435
+  },
+  {
+   "name": "jmages\\store_sign.png",
+   "size": 76779
+  },
+  {
+   "name": "jmages\\tombstones.jpg",
+   "size": 24997
+  },
+  {
+   "name": "jmages\\zenshopbutton.png",
+   "size": 7894
+  },
+  {
+   "name": "jmages\\zenshopbutton_highlight.png",
+   "size": 7892
+  },
+  {
+   "name": "jmages\\zombie_bobsled1.png",
+   "size": 30596
+  },
+  {
+   "name": "jmages\\zombie_bobsled2.png",
+   "size": 34722
+  },
+  {
+   "name": "jmages\\zombie_bobsled3.png",
+   "size": 35167
+  },
+  {
+   "name": "jmages\\zombie_bobsled4.png",
+   "size": 44281
+  },
+  {
+   "name": "jmages\\zombiefinalnote.png",
+   "size": 16018
+  },
+  {
+   "name": "jmages\\zombienote1.png",
+   "size": 15301
+  },
+  {
+   "name": "jmages\\zombienote2.png",
+   "size": 18730
+  },
+  {
+   "name": "jmages\\zombienote3.png",
+   "size": 23265
+  },
+  {
+   "name": "jmages\\zombienote4.png",
+   "size": 22356
+  },
+  {
+   "name": "jmages\\zombienotehelp.png",
+   "size": 20390
+  },
+  {
+   "name": "qarticles\\doom.png",
+   "size": 3110
+  },
+  {
+   "name": "qarticles\\explosionpowie.png",
+   "size": 3453
+  },
+  {
+   "name": "qarticles\\explosionspudow.png",
+   "size": 4778
+  },
+  {
+   "name": "qarticles\\pow.png",
+   "size": 13924
+  },
+  {
+   "name": "qarticles\\sproing.png",
+   "size": 11003
+  },
+  {
+   "name": "qroperties\\lawnstrings.txt",
+   "size": 82216
+  },
+  {
+   "name": "reanim\\ac_runactivecontent.js",
+   "size": 8321
+  },
+  {
+   "name": "reanim\\crazydave_body1.jpg",
+   "size": 13976
+  },
+  {
+   "name": "reanim\\crazydave_body1_.png",
+   "size": 10384
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_left.jpg",
+   "size": 21749
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_left_.png",
+   "size": 12047
+  },
+  {
+   "name": "reanim\\selectorscreen_bg_right_.png",
+   "size": 9938
+  },
+  {
+   "name": "reanim\\sunflower.swf",
+   "size": 32
+  },
+  {
+   "name": "reanim\\tree_grass.jpg",
+   "size": 11993
+  },
+  {
+   "name": "reanim\\tree_grass_.png",
+   "size": 4853
+  },
+  {
+   "name": "seanim\\credits_mtv.png",
+   "size": 17735
+  },
+  {
+   "name": "seanim\\credits_wearetheundead.jpg",
+   "size": 22077
+  },
+  {
+   "name": "seanim\\credits_wearetheundead_.png",
+   "size": 6887
+  },
+  {
+   "name": "seanim\\finalwave.png",
+   "size": 4630
+  },
+  {
+   "name": "seanim\\selectorscreen_adventure_button.png",
+   "size": 33680
+  },
+  {
+   "name": "seanim\\selectorscreen_adventure_highlight.png",
+   "size": 34827
+  },
+  {
+   "name": "seanim\\selectorscreen_bg_right.jpg",
+   "size": 27527
+  },
+  {
+   "name": "seanim\\selectorscreen_challenges_button.png",
+   "size": 27663
+  },
+  {
+   "name": "seanim\\selectorscreen_challenges_highlight.png",
+   "size": 27973
+  },
+  {
+   "name": "seanim\\selectorscreen_startadventure_button1.png",
+   "size": 35440
+  },
+  {
+   "name": "seanim\\selectorscreen_startadventure_highlight.png",
+   "size": 36006
+  },
+  {
+   "name": "seanim\\selectorscreen_survival_button.png",
+   "size": 37273
+  },
+  {
+   "name": "seanim\\selectorscreen_survival_highlight.png",
+   "size": 38903
+  },
+  {
+   "name": "seanim\\selectorscreen_vasebreaker_button.png",
+   "size": 30184
+  },
+  {
+   "name": "seanim\\selectorscreen_vasebreaker_highlight.png",
+   "size": 31846
+  },
+  {
+   "name": "seanim\\selectorscreen_woodsign1.png",
+   "size": 33311
+  },
+  {
+   "name": "seanim\\selectorscreen_woodsign2.png",
+   "size": 20179
+  },
+  {
+   "name": "seanim\\selectorscreen_woodsign2_press.png",
+   "size": 19918
+  },
+  {
+   "name": "seanim\\startplant.png",
+   "size": 4239
+  },
+  {
+   "name": "seanim\\startready.png",
+   "size": 3535
+  },
+  {
+   "name": "seanim\\startset.png",
+   "size": 2253
+  },
+  {
+   "name": "seanim\\zombieswon.jpg",
+   "size": 44302
+  },
+  {
+   "name": "seanim\\zombieswon_.png",
+   "size": 33747
+  }
+ ]
+}

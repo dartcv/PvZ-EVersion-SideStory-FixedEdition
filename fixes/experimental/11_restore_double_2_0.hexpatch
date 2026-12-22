@@ -1,0 +1,2 @@
+# Restore the shared double constant 2.0 at 0x6793C8 (currently 3.66, used by 40+ unrelated sites).
+0x2793c8 0000000000000040
